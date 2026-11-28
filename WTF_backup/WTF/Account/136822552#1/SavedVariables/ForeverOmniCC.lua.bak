@@ -1,0 +1,136 @@
+
+ForeverOmniCCDB = {
+["navOpen"] = {
+["NAV_THEMES"] = true,
+},
+["profiles"] = {
+["Default"] = {
+["alerts"] = {
+["enabled"] = true,
+["combatOnly"] = true,
+["opacity"] = 0.8,
+["scale"] = 1,
+["spells"] = {
+["ROGUE"] = {
+["Gouge"] = {
+["screen"] = false,
+["glow"] = false,
+},
+},
+["WARRIOR"] = {
+["Thunder Clap"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["War Stomp"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Charge"] = {
+["screen"] = false,
+["glow"] = false,
+},
+},
+},
+["overlay"] = true,
+["glow"] = true,
+},
+["text"] = {
+["mmss"] = 0,
+["styles"] = {
+["seconds"] = {
+["scale"] = 1.2,
+["b"] = 0.2,
+["g"] = 0.9,
+["r"] = 1,
+},
+["minutes"] = {
+["scale"] = 1,
+["b"] = 1,
+["g"] = 1,
+["r"] = 1,
+},
+["soon"] = {
+["scale"] = 1.4,
+["b"] = 0.1,
+["g"] = 0.15,
+["r"] = 1,
+},
+["hours"] = {
+["scale"] = 0.8,
+["b"] = 0.7,
+["g"] = 0.7,
+["r"] = 0.7,
+},
+["charging"] = {
+["scale"] = 0.8,
+["b"] = 0.3,
+["g"] = 1,
+["r"] = 0.8,
+},
+["controlled"] = {
+["scale"] = 1.2,
+["b"] = 0.8,
+["g"] = 0.4,
+["r"] = 1,
+},
+},
+["warn"] = 10,
+["scale"] = 1,
+["minDuration"] = 2,
+["where"] = {
+["items"] = true,
+["nameplates"] = true,
+["other"] = true,
+["actions"] = true,
+["auras"] = true,
+},
+["minSize"] = 0.5,
+["native"] = true,
+["swipe"] = true,
+["zones"] = {
+},
+["tenths"] = 3,
+["soon"] = 5,
+["finishMin"] = 10,
+["enabled"] = true,
+["controlNumbers"] = true,
+["outline"] = "thin",
+["font"] = "default",
+["y"] = 0,
+["x"] = 0,
+["colors"] = true,
+["anchor"] = "CENTER",
+["bling"] = true,
+["fit"] = true,
+["swipeOpacity"] = 1,
+["finish"] = "shine",
+},
+["defaultsVersion"] = 2,
+["debuffs"] = {
+["enabled"] = true,
+["point"] = {
+["y"] = 180,
+["x"] = 0,
+["point"] = "CENTER",
+},
+["max"] = 8,
+["exactTime"] = true,
+["onlyMine"] = true,
+["size"] = 44,
+["plateSize"] = 30,
+["mode"] = "plates",
+["gameScale"] = 2,
+["plateOffset"] = 6,
+},
+},
+},
+["minimap"] = {
+["hide"] = true,
+},
+["language"] = "en",
+["chars"] = {
+["Baby - ?"] = "Default",
+["Aox - ?"] = "Default",
+},
+}

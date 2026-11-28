@@ -1,1 +1,15 @@
 Version: 1
+Frame: ForeverOmniCCOptions
+FrameLevel: 1
+Anchor: RIGHT
+X: -171
+Y: 87
+W: 760
+H: 600
+Frame: SettingsPanel
+FrameLevel: 1
+Anchor: CENTER
+X: 0
+Y: 104
+W: 920
+H: 724

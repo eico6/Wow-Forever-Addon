@@ -28,3 +28,7 @@ Blizzard_CompactRaidFrames: enabled
 ForeverAurasCompanion: enabled
 Bagnon_GuildBank: enabled
 Bagnon_Bank: enabled
+BagBrother: enabled
+Bagnon: enabled
+Bagnon_Config: enabled
+ForeverOmniCC: enabled

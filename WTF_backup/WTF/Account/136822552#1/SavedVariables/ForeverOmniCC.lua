@@ -5,6 +5,7 @@ ForeverOmniCCDB = {
 },
 ["chars"] = {
 ["Aox - ?"] = "Default",
+["Baby - ?"] = "Default",
 },
 ["minimap"] = {
 ["hide"] = true,
@@ -13,10 +14,12 @@ ForeverOmniCCDB = {
 ["profiles"] = {
 ["Default"] = {
 ["alerts"] = {
-["enabled"] = true,
+["enabled"] = false,
 ["combatOnly"] = true,
 ["glow"] = true,
 ["scale"] = 1,
+["opacity"] = 0.8,
+["overlay"] = true,
 ["spells"] = {
 ["WARRIOR"] = {
 ["Thunder Clap"] = {
@@ -32,9 +35,13 @@ ForeverOmniCCDB = {
 ["glow"] = false,
 },
 },
+["ROGUE"] = {
+["Gouge"] = {
+["screen"] = false,
+["glow"] = false,
 },
-["overlay"] = true,
-["opacity"] = 0.8,
+},
+},
 },
 ["text"] = {
 ["mmss"] = 0,
@@ -97,10 +104,10 @@ ForeverOmniCCDB = {
 ["swipeOpacity"] = 1,
 ["controlNumbers"] = true,
 ["fit"] = true,
-["colors"] = true,
+["bling"] = true,
 ["y"] = 0,
 ["font"] = "default",
-["bling"] = true,
+["colors"] = true,
 ["anchor"] = "CENTER",
 ["x"] = 0,
 ["outline"] = "thin",
@@ -109,7 +116,7 @@ ForeverOmniCCDB = {
 },
 ["defaultsVersion"] = 2,
 ["debuffs"] = {
-["enabled"] = true,
+["enabled"] = false,
 ["point"] = {
 ["y"] = 180,
 ["x"] = 0,

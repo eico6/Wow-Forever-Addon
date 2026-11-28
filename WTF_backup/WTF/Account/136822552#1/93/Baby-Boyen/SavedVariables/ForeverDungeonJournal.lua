@@ -8,31 +8,6 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["trackerSlots"] = {
 },
-["hearthSpot"] = {
-["y"] = 0.2314058542251587,
-["mapID"] = 2521,
-["name"] = "Thendal Village",
-["x"] = 0.4281456470489502,
-["v"] = 2,
-},
-["arrowDone"] = {
-},
-["arrowChains"] = {
-},
-["runTracker"] = {
-},
-["rpgKills"] = {
-},
-["rpgQuests"] = {
-},
-["hiddenDungeons"] = {
-},
-["journalMode"] = "gamer",
-["runLog"] = {
-["nextID"] = 1,
-["runs"] = {
-},
-},
 ["lootFilter"] = {
 ["armorTypes"] = {
 },
@@ -44,9 +19,34 @@ ForeverDungeonJournalCharacterDB = {
 ["matchAll"] = true,
 ["resists"] = {
 },
+["classOnly"] = false,
+["enabled"] = false,
 ["weaponTypes"] = {
 },
-["enabled"] = false,
-["classOnly"] = false,
+},
+["arrowDone"] = {
+},
+["hearthSpot"] = {
+["y"] = 0.4329895973205566,
+["mapID"] = 2521,
+["name"] = "Shen'dar Village",
+["x"] = 0.4306191205978394,
+["v"] = 2,
+},
+["rpgKills"] = {
+},
+["runTracker"] = {
+},
+["rpgQuests"] = {
+},
+["hiddenDungeons"] = {
+},
+["journalMode"] = "gamer",
+["runLog"] = {
+["nextID"] = 1,
+["runs"] = {
+},
+},
+["arrowChains"] = {
 },
 }

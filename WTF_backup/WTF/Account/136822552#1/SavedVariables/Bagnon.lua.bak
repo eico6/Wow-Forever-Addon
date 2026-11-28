@@ -19,28 +19,28 @@ Bagnon_Sets = {
 ["activeRules"] = {
 ["sidebar"] = "all",
 },
-["bagBreak"] = 1,
-["spacing"] = 2,
+["partialFirst"] = false,
+["bagToggle"] = false,
 ["serverSort"] = true,
 ["options"] = false,
+["reverseBags"] = false,
+["money"] = true,
+["skin"] = "Bagnonium",
+["itemScale"] = 1,
+["y"] = 219.5962982177734,
+["bagBreak"] = 0,
+["x"] = -209.1933826158211,
+["search"] = false,
+["broker"] = false,
+["reverseSlots"] = false,
+["brokerObject"] = "DetailsStreamer",
 ["color"] = {
 0,
 0,
 0,
 0.5,
 },
-["money"] = true,
-["brokerObject"] = "DetailsStreamer",
-["itemScale"] = 1,
-["skin"] = "Bagnonium",
-["y"] = 196.9699401855469,
-["x"] = -256.8692859361336,
-["search"] = false,
-["broker"] = false,
-["reverseSlots"] = false,
-["reverseBags"] = false,
-["bagToggle"] = false,
-["partialFirst"] = false,
+["spacing"] = 2,
 },
 ["vault"] = {
 ["color"] = {
@@ -82,7 +82,7 @@ Bagnon_Sets = {
 ["x"] = 754.343505859375,
 },
 ["bank"] = {
-["y"] = 532.3181762695312,
+["y"] = -532.3181241458472,
 ["rules"] = {
 ["sidebar"] = {
 "all",
@@ -93,7 +93,7 @@ Bagnon_Sets = {
 "miscellaneous",
 },
 },
-["point"] = "BOTTOMLEFT",
+["point"] = "TOPLEFT",
 ["borderColor"] = {
 },
 ["color"] = {
@@ -107,44 +107,45 @@ Bagnon_Sets = {
 ["color"] = {
 ["quiver"] = {
 },
-["herb"] = {
+["account"] = {
 },
-["normal"] = {
+["enchant"] = {
 },
 ["soul"] = {
 },
-["leather"] = {
+["reagent"] = {
 },
 ["mine"] = {
 },
-["gem"] = {
+["engineer"] = {
 },
 ["inscribe"] = {
 },
-["reagent"] = {
+["fridge"] = {
 },
-["engineer"] = {
+["gem"] = {
 },
 ["key"] = {
 },
 ["tackle"] = {
 },
-["fridge"] = {
+["leather"] = {
 },
-["enchant"] = {
+["normal"] = {
 },
-["account"] = {
+["herb"] = {
 },
 },
 ["countCurrency"] = true,
 ["profiles"] = {
 },
-["locked"] = false,
-["customRules"] = {
-},
-["slotBackground"] = 2,
-["countPerFaction"] = true,
-["glowAlpha"] = 0.25,
+["countItems"] = false,
 ["display"] = {
 },
+["customRules"] = {
+},
+["locked"] = false,
+["glowAlpha"] = 0.1,
+["countPerFaction"] = true,
+["slotBackground"] = 2,
 }
