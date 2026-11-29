@@ -54,4 +54,6 @@ CHATTYNATOR_COMMAND_HISTORY = {
 "/s glhfd",
 "/s gl hf",
 "/questie",
+"/cc",
+"/wa",
 }

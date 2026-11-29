@@ -19,28 +19,28 @@ Bagnon_Sets = {
 ["activeRules"] = {
 ["sidebar"] = "all",
 },
-["partialFirst"] = false,
-["bagToggle"] = false,
-["serverSort"] = true,
-["options"] = false,
-["reverseBags"] = false,
-["money"] = true,
-["skin"] = "Bagnonium",
-["itemScale"] = 1,
-["y"] = 219.5962982177734,
-["bagBreak"] = 0,
-["x"] = -209.1933826158211,
-["search"] = false,
-["broker"] = false,
-["reverseSlots"] = false,
-["brokerObject"] = "DetailsStreamer",
+["spacing"] = 2,
 ["color"] = {
 0,
 0,
 0,
 0.5,
 },
-["spacing"] = 2,
+["serverSort"] = true,
+["options"] = false,
+["brokerObject"] = "DetailsStreamer",
+["money"] = true,
+["skin"] = "Bagnonium",
+["itemScale"] = 1,
+["bagBreak"] = 0,
+["y"] = 219.5962982177734,
+["x"] = -209.1933826158211,
+["search"] = false,
+["broker"] = false,
+["reverseSlots"] = false,
+["reverseBags"] = false,
+["bagToggle"] = false,
+["partialFirst"] = false,
 },
 ["vault"] = {
 ["color"] = {
@@ -107,33 +107,33 @@ Bagnon_Sets = {
 ["color"] = {
 ["quiver"] = {
 },
-["account"] = {
+["herb"] = {
 },
-["enchant"] = {
+["normal"] = {
 },
 ["soul"] = {
 },
-["reagent"] = {
+["inscribe"] = {
 },
 ["mine"] = {
 },
-["engineer"] = {
+["gem"] = {
 },
-["inscribe"] = {
+["leather"] = {
 },
 ["fridge"] = {
 },
-["gem"] = {
+["engineer"] = {
 },
 ["key"] = {
 },
 ["tackle"] = {
 },
-["leather"] = {
+["reagent"] = {
 },
-["normal"] = {
+["enchant"] = {
 },
-["herb"] = {
+["account"] = {
 },
 },
 ["countCurrency"] = true,
@@ -145,7 +145,7 @@ Bagnon_Sets = {
 ["customRules"] = {
 },
 ["locked"] = false,
-["glowAlpha"] = 0.1,
 ["countPerFaction"] = true,
+["glowAlpha"] = 0.1,
 ["slotBackground"] = 2,
 }

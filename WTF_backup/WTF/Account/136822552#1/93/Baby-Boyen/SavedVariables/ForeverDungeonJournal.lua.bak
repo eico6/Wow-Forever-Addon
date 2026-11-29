@@ -13,10 +13,10 @@ ForeverDungeonJournalCharacterDB = {
 ["arrowDone"] = {
 },
 ["hearthSpot"] = {
-["y"] = 0.4329895973205566,
+["y"] = 0.4329326748847961,
 ["mapID"] = 2521,
 ["name"] = "Shen'dar Village",
-["x"] = 0.4306191205978394,
+["x"] = 0.4305994510650635,
 ["v"] = 2,
 },
 ["runTracker"] = {
