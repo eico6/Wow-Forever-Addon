@@ -3,20 +3,24 @@ ForeverOmniCCDB = {
 ["navOpen"] = {
 ["NAV_THEMES"] = true,
 },
+["chars"] = {
+["Aox - ?"] = "Default",
+["Baby - ?"] = "Default",
+},
+["minimap"] = {
+["hide"] = true,
+},
+["language"] = "en",
 ["profiles"] = {
 ["Default"] = {
 ["alerts"] = {
 ["enabled"] = false,
 ["combatOnly"] = true,
-["opacity"] = 0.8,
+["glow"] = true,
 ["scale"] = 1,
+["opacity"] = 0.8,
+["overlay"] = true,
 ["spells"] = {
-["ROGUE"] = {
-["Gouge"] = {
-["screen"] = false,
-["glow"] = false,
-},
-},
 ["WARRIOR"] = {
 ["Thunder Clap"] = {
 ["screen"] = false,
@@ -31,9 +35,13 @@ ForeverOmniCCDB = {
 ["glow"] = false,
 },
 },
+["ROGUE"] = {
+["Gouge"] = {
+["screen"] = false,
+["glow"] = false,
 },
-["overlay"] = true,
-["glow"] = true,
+},
+},
 },
 ["debuffs"] = {
 ["enabled"] = false,
@@ -45,11 +53,11 @@ ForeverOmniCCDB = {
 ["max"] = 8,
 ["exactTime"] = true,
 ["onlyMine"] = true,
-["size"] = 44,
+["plateOffset"] = 6,
 ["plateSize"] = 30,
 ["mode"] = "plates",
 ["gameScale"] = 2,
-["plateOffset"] = 6,
+["size"] = 44,
 },
 ["defaultsVersion"] = 3,
 ["text"] = {
@@ -57,39 +65,39 @@ ForeverOmniCCDB = {
 ["styles"] = {
 ["seconds"] = {
 ["scale"] = 1.2,
-["b"] = 0.2,
-["g"] = 0.9,
 ["r"] = 1,
+["g"] = 0.9,
+["b"] = 0.2,
 },
 ["minutes"] = {
 ["scale"] = 1,
-["b"] = 1,
-["g"] = 1,
 ["r"] = 1,
+["g"] = 1,
+["b"] = 1,
 },
 ["soon"] = {
 ["scale"] = 1.4,
-["b"] = 0.1,
-["g"] = 0.15,
 ["r"] = 1,
+["g"] = 0.15,
+["b"] = 0.1,
 },
 ["hours"] = {
 ["scale"] = 0.8,
-["b"] = 0.7,
-["g"] = 0.7,
 ["r"] = 0.7,
+["g"] = 0.7,
+["b"] = 0.7,
 },
 ["charging"] = {
 ["scale"] = 0.8,
-["b"] = 0.3,
-["g"] = 1,
 ["r"] = 0.8,
+["g"] = 1,
+["b"] = 0.3,
 },
 ["controlled"] = {
 ["scale"] = 1.2,
-["b"] = 0.8,
-["g"] = 0.4,
 ["r"] = 1,
+["g"] = 0.4,
+["b"] = 0.8,
 },
 },
 ["warn"] = 10,
@@ -110,17 +118,17 @@ ForeverOmniCCDB = {
 ["tenths"] = 2,
 ["soon"] = 5,
 ["finishMin"] = 10,
-["enabled"] = true,
+["swipeOpacity"] = 1,
 ["controlNumbers"] = true,
-["outline"] = "thin",
-["font"] = "default",
+["fit"] = true,
+["bling"] = true,
 ["y"] = 0,
-["x"] = 0,
+["font"] = "default",
 ["colors"] = true,
 ["anchor"] = "CENTER",
-["bling"] = true,
-["fit"] = true,
-["swipeOpacity"] = 1,
+["x"] = 0,
+["outline"] = "thin",
+["enabled"] = true,
 ["finish"] = "shine",
 },
 ["pulse"] = {
@@ -147,18 +155,10 @@ ForeverOmniCCDB = {
 ["glow"] = true,
 ["known"] = {
 },
-["combatOnly"] = true,
-["pulse"] = true,
 ["before"] = 10,
+["pulse"] = true,
+["combatOnly"] = true,
 },
 },
-},
-["minimap"] = {
-["hide"] = true,
-},
-["language"] = "en",
-["chars"] = {
-["Baby - ?"] = "Default",
-["Aox - ?"] = "Default",
 },
 }

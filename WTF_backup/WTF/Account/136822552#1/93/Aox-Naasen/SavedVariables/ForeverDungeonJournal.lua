@@ -4,21 +4,7 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["favouriteItems"] = {
 },
-["lootFilter"] = {
-["armorTypes"] = {
-},
-["stats"] = {
-},
-["recipes"] = false,
-["schools"] = {
-},
-["matchAll"] = true,
-["resists"] = {
-},
-["weaponTypes"] = {
-},
-["enabled"] = false,
-["classOnly"] = false,
+["rpgQuests"] = {
 },
 ["trackedDungeons"] = {
 },
@@ -52,6 +38,20 @@ ForeverDungeonJournalCharacterDB = {
 ["runs"] = {
 },
 },
-["rpgQuests"] = {
+["lootFilter"] = {
+["armorTypes"] = {
+},
+["stats"] = {
+},
+["recipes"] = false,
+["schools"] = {
+},
+["matchAll"] = true,
+["resists"] = {
+},
+["classOnly"] = false,
+["enabled"] = false,
+["weaponTypes"] = {
+},
 },
 }
