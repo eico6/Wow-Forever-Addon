@@ -140,12 +140,12 @@ Bagnon_Sets = {
 ["profiles"] = {
 },
 ["countItems"] = false,
-["slotBackground"] = 2,
-["customRules"] = {
-},
 ["display"] = {
 },
+["customRules"] = {
+},
+["locked"] = false,
 ["glowAlpha"] = 0.1,
 ["countPerFaction"] = true,
-["locked"] = false,
+["slotBackground"] = 2,
 }

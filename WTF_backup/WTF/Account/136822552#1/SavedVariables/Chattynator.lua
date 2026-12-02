@@ -20,9 +20,10 @@ CHATTYNATOR_CONFIG = {
 ["force_tab_overflow"] = false,
 ["hide_last_names"] = false,
 ["item_icons"] = false,
-["remove_old_messages"] = true,
-["applied_message_ids"] = true,
+["show_timestamp_separator"] = false,
 ["applied_player_table_5"] = true,
+["applied_message_ids"] = true,
+["remove_old_messages"] = true,
 ["chat_colors"] = {
 ["CHANNEL12"] = {
 ["b"] = 0.7529412508010864,
@@ -339,12 +340,12 @@ CHATTYNATOR_CONFIG = {
 ["g"] = 0.501960813999176,
 ["r"] = 0.7529412508010864,
 },
-["GUILD_DISCORD"] = {
-["b"] = 1,
-["g"] = 0.4941176772117615,
-["r"] = 0.4470588564872742,
-},
 ["CHANNEL18"] = {
+["b"] = 0.7529412508010864,
+["g"] = 0.7529412508010864,
+["r"] = 1,
+},
+["CHANNEL_Services"] = {
 ["b"] = 0.7529412508010864,
 ["g"] = 0.7529412508010864,
 ["r"] = 1,
@@ -459,10 +460,10 @@ CHATTYNATOR_CONFIG = {
 ["g"] = 0.4980392456054688,
 ["r"] = 1,
 },
-["CHANNEL_Services"] = {
-["b"] = 0.7529412508010864,
-["g"] = 0.7529412508010864,
-["r"] = 1,
+["GUILD_DISCORD"] = {
+["b"] = 1,
+["g"] = 0.4941176772117615,
+["r"] = 0.4470588564872742,
 },
 ["ENCOUNTER_EVENT"] = {
 ["b"] = 0,
@@ -525,19 +526,76 @@ CHATTYNATOR_CONFIG = {
 ["r"] = 1,
 },
 },
-["message_font_outline"] = "none",
+["edit_box_height"] = 32,
 ["reduce_redundant_text"] = false,
 ["keep_edit_box_visible"] = false,
 ["class_colors"] = true,
-["edit_box_height"] = 32,
+["windows"] = {
+{
+["position"] = {
+"TOPLEFT",
+"UIParent",
+"TOPLEFT",
+0,
+-812.9312744140625,
+},
+["tabs"] = {
+{
+["tabColor"] = "06a1ff",
+["channels"] = {
+},
+["whispersTemp"] = {
+},
+["addons"] = {
+},
+["isTemporary"] = false,
+["invert"] = true,
+["name"] = "GENERAL",
+["groups"] = {
+["PET_BATTLE_COMBAT_LOG"] = false,
+["COMBAT_MISC_INFO"] = false,
+["COMBAT_XP_GAIN"] = false,
+["OPENING"] = false,
+["VOICE_TEXT"] = false,
+["PET_INFO"] = false,
+["TRADESKILLS"] = false,
+},
+["backgroundColor"] = "1a1a1a",
+["filters"] = {
+},
+},
+{
+["tabColor"] = "c97c48",
+["channels"] = {
+},
+["whispersTemp"] = {
+},
+["custom"] = "combat_log",
+["name"] = "COMBAT_LOG",
+["isTemporary"] = false,
+["groups"] = {
+},
+["addons"] = {
+},
+["backgroundColor"] = "262626",
+["filters"] = {
+},
+},
+},
+["size"] = {
+523.434814453125,
+295.3533325195313,
+},
+},
+},
 ["timestamp_on_right"] = false,
 ["show_font_shadow"] = true,
 ["disabled_skins"] = {
 },
 ["whisper_sounds"] = "first",
 ["show_buttons"] = "hover",
-["enable_smooth_scrolling_combat"] = false,
 ["link_urls"] = true,
+["enable_smooth_scrolling_combat"] = false,
 ["skins"] = {
 ["blizzard"] = {
 ["tab_transparency"] = 0,
@@ -578,87 +636,30 @@ CHATTYNATOR_CONFIG = {
 ["edit_box_separator_gap"] = false,
 },
 },
-["timestamp_format"] = " ",
-["edit_box_position"] = "bottom",
 ["show_tabs_1"] = "hover",
+["edit_box_position"] = "bottom",
 ["store_messages"] = true,
 ["enable_combat_messages"] = false,
 ["edit_box_width"] = 430,
 ["tab_flash_on"] = "all",
 ["show_level"] = false,
 ["fade_completely"] = true,
+["timestamp_format"] = " ",
 ["current_skin"] = "blizzard",
 ["message_font_size"] = 16,
 ["button_position"] = "outside_left",
 ["timestamp_spacing"] = 0,
 ["new_whisper_new_tab"] = 0,
-["windows"] = {
-{
-["position"] = {
-"TOPLEFT",
-"UIParent",
-"TOPLEFT",
-0,
--812.9312744140625,
-},
-["tabs"] = {
-{
-["tabColor"] = "06a1ff",
-["channels"] = {
-},
-["whispersTemp"] = {
-},
-["addons"] = {
-},
-["isTemporary"] = false,
-["invert"] = true,
-["name"] = "GENERAL",
-["groups"] = {
-["COMBAT_MISC_INFO"] = false,
-["OPENING"] = false,
-["COMBAT_XP_GAIN"] = false,
-["PET_BATTLE_COMBAT_LOG"] = false,
-["VOICE_TEXT"] = false,
-["PET_INFO"] = false,
-["TRADESKILLS"] = false,
-},
-["backgroundColor"] = "1a1a1a",
-["filters"] = {
-},
-},
-{
-["tabColor"] = "c97c48",
-["channels"] = {
-},
-["whispersTemp"] = {
-},
-["custom"] = "combat_log",
-["name"] = "COMBAT_LOG",
-["isTemporary"] = false,
-["groups"] = {
-},
-["addons"] = {
-},
-["backgroundColor"] = "262626",
-["filters"] = {
-},
-},
-},
-["size"] = {
-523.434814453125,
-295.3533325195313,
-},
-},
-},
+["message_font_outline"] = "none",
 ["line_spacing_2"] = 0,
 ["show_combat_log"] = true,
 ["edit_box_vertical_offset"] = 0,
-["show_timestamp_separator"] = false,
+["hide_last_names_2"] = "none",
 },
 },
 }
 CHATTYNATOR_MESSAGE_LOG = {
-["cleanIndex"] = 2937,
+["cleanIndex"] = 4241,
 ["current"] = {
 {
 ["recordedBy"] = "Aox-Naasen",
@@ -57931,8 +57932,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -57949,8 +57950,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -57964,8 +57965,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -57986,8 +57987,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58008,8 +58009,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58023,8 +58024,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58045,8 +58046,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58060,8 +58061,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58075,8 +58076,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -58093,8 +58094,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "|Hplayer:Baby Boyen|h[Baby Boyen]|h",
 },
-["type"] = "PING",
 ["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
 },
 ["color"] = {
 ["b"] = 1,
@@ -58111,8 +58112,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -58129,8 +58130,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -58144,8 +58145,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -58166,8 +58167,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58188,8 +58189,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58203,8 +58204,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58218,8 +58219,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -58240,8 +58241,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58262,8 +58263,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58277,8 +58278,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58299,8 +58300,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58321,8 +58322,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58343,8 +58344,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58365,8 +58366,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58387,8 +58388,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58402,8 +58403,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58424,8 +58425,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58439,8 +58440,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58454,8 +58455,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58472,8 +58473,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -58494,8 +58495,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58516,8 +58517,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58531,8 +58532,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58549,8 +58550,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Skypriest Aanders",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -58567,8 +58568,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "High Priestess Lorthuna",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -58585,8 +58586,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Skypriest Aanders",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -58603,8 +58604,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "High Priestess Lorthuna",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -58621,8 +58622,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Skypriest Aanders",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -58636,8 +58637,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58658,8 +58659,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58680,8 +58681,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58702,8 +58703,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58724,8 +58725,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58746,8 +58747,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58768,8 +58769,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -58790,8 +58791,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58805,8 +58806,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58820,8 +58821,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58835,8 +58836,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58857,8 +58858,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58879,8 +58880,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58894,8 +58895,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -58916,8 +58917,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58938,8 +58939,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58953,8 +58954,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -58975,8 +58976,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -58990,8 +58991,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59012,8 +59013,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59027,8 +59028,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59049,8 +59050,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59071,8 +59072,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59086,8 +59087,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59108,8 +59109,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59123,8 +59124,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59145,8 +59146,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59167,8 +59168,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59182,8 +59183,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59204,8 +59205,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59226,8 +59227,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59241,8 +59242,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59263,8 +59264,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59285,8 +59286,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59300,8 +59301,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59322,8 +59323,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59337,8 +59338,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59359,8 +59360,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59374,8 +59375,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59396,8 +59397,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59411,8 +59412,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59433,8 +59434,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59455,8 +59456,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59477,8 +59478,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59499,8 +59500,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59521,8 +59522,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59543,8 +59544,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59565,8 +59566,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59580,8 +59581,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59602,8 +59603,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59624,8 +59625,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59646,8 +59647,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59661,8 +59662,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59683,8 +59684,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59698,8 +59699,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59713,8 +59714,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59735,8 +59736,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59757,8 +59758,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59779,8 +59780,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59801,8 +59802,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59823,8 +59824,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59838,8 +59839,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59860,8 +59861,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59882,8 +59883,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59904,8 +59905,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59926,8 +59927,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59948,8 +59949,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -59963,8 +59964,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -59985,8 +59986,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60000,8 +60001,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60015,8 +60016,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60030,8 +60031,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60052,8 +60053,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60074,8 +60075,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60096,8 +60097,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60118,8 +60119,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60140,8 +60141,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60162,8 +60163,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60184,8 +60185,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60206,8 +60207,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60228,8 +60229,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "SHAMAN",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60250,8 +60251,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60272,8 +60273,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60294,8 +60295,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "SHAMAN",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60316,8 +60317,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60338,8 +60339,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60360,8 +60361,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60378,8 +60379,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Skypriest Aanders",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -60393,8 +60394,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60415,8 +60416,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "HUNTER",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60437,8 +60438,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60459,8 +60460,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "HUNTER",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60481,8 +60482,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "SHAMAN",
 ["level"] = 9,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -60503,8 +60504,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60525,8 +60526,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60547,8 +60548,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60569,8 +60570,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -60591,8 +60592,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "HUNTER",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60613,8 +60614,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -60635,8 +60636,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "HUNTER",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60657,8 +60658,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "HUNTER",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60675,8 +60676,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Skypriest Aanders",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -60690,8 +60691,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60712,8 +60713,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "HUNTER",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60727,8 +60728,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60749,8 +60750,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60771,8 +60772,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60793,8 +60794,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "HUNTER",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60815,8 +60816,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "HUNTER",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60837,8 +60838,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60859,8 +60860,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60881,8 +60882,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60903,8 +60904,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "HUNTER",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60925,8 +60926,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "HUNTER",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60943,8 +60944,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Skypriest Aanders",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -60958,8 +60959,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -60973,8 +60974,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -60995,8 +60996,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61017,8 +61018,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -61039,8 +61040,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -61061,8 +61062,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -61083,8 +61084,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -61101,8 +61102,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Skypriest Aanders",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -61116,8 +61117,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61131,8 +61132,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -61153,8 +61154,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61175,8 +61176,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61190,8 +61191,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61205,8 +61206,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61227,8 +61228,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "HUNTER",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61249,8 +61250,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "HUNTER",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61271,8 +61272,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61293,8 +61294,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61315,8 +61316,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61337,8 +61338,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61359,8 +61360,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61374,8 +61375,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61389,8 +61390,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61407,8 +61408,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -61422,8 +61423,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -61440,8 +61441,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -61462,8 +61463,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61484,8 +61485,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61506,8 +61507,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61521,8 +61522,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61543,8 +61544,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61565,8 +61566,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61587,8 +61588,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61602,8 +61603,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61617,8 +61618,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -61639,8 +61640,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61654,8 +61655,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -61676,8 +61677,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61698,8 +61699,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61713,8 +61714,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61728,8 +61729,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -61743,8 +61744,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -61758,8 +61759,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -61780,8 +61781,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61802,8 +61803,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61824,8 +61825,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61842,8 +61843,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -61857,8 +61858,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61879,8 +61880,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61894,8 +61895,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61909,8 +61910,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -61931,8 +61932,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61953,8 +61954,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61975,8 +61976,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -61997,8 +61998,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62012,8 +62013,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62027,8 +62028,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -62042,8 +62043,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -62057,8 +62058,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -62075,8 +62076,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -62097,8 +62098,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62112,8 +62113,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62134,8 +62135,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62156,8 +62157,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62178,8 +62179,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62193,8 +62194,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62215,8 +62216,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62230,8 +62231,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -62248,8 +62249,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -62270,8 +62271,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62292,8 +62293,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62307,8 +62308,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62325,8 +62326,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -62347,8 +62348,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62362,8 +62363,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62377,8 +62378,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -62399,8 +62400,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62414,8 +62415,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62436,8 +62437,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62451,8 +62452,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -62469,8 +62470,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -62487,8 +62488,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -62509,8 +62510,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62531,8 +62532,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62546,8 +62547,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62564,8 +62565,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -62586,8 +62587,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62601,8 +62602,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62623,8 +62624,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62645,8 +62646,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62667,8 +62668,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62689,8 +62690,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62704,8 +62705,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62726,8 +62727,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62748,8 +62749,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62770,8 +62771,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62785,8 +62786,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62807,8 +62808,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62829,8 +62830,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62844,8 +62845,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62859,8 +62860,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -62881,8 +62882,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62903,8 +62904,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62918,8 +62919,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62936,8 +62937,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -62958,8 +62959,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62973,8 +62974,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -62991,8 +62992,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -63006,8 +63007,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -63028,8 +63029,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63043,8 +63044,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -63058,8 +63059,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63076,8 +63077,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -63098,8 +63099,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63113,8 +63114,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63135,8 +63136,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63157,8 +63158,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63179,8 +63180,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63194,8 +63195,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63216,8 +63217,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63231,8 +63232,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63246,8 +63247,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -63268,8 +63269,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63290,8 +63291,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63312,8 +63313,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63334,8 +63335,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63356,8 +63357,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63378,8 +63379,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63400,8 +63401,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63422,8 +63423,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63437,8 +63438,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63459,8 +63460,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63481,8 +63482,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63499,8 +63500,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Commander Cyclas",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -63514,8 +63515,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -63529,8 +63530,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -63551,8 +63552,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63566,8 +63567,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63588,8 +63589,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63610,8 +63611,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63625,8 +63626,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63643,8 +63644,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -63665,8 +63666,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63687,8 +63688,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63702,8 +63703,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63724,8 +63725,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63746,8 +63747,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63768,8 +63769,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63790,8 +63791,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63805,8 +63806,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -63827,8 +63828,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63849,8 +63850,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63871,8 +63872,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63886,8 +63887,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -63908,8 +63909,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -63923,8 +63924,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -63938,8 +63939,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -63956,8 +63957,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Al'Aketh Stormcaller",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -63978,8 +63979,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 8,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64000,8 +64001,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -64022,8 +64023,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64037,8 +64038,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64052,8 +64053,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64067,8 +64068,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64089,8 +64090,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64111,8 +64112,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64133,8 +64134,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64155,8 +64156,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64170,8 +64171,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -64192,8 +64193,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64214,8 +64215,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64229,8 +64230,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -64251,8 +64252,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64273,8 +64274,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64295,8 +64296,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64310,8 +64311,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -64332,8 +64333,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64354,8 +64355,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64376,8 +64377,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64398,8 +64399,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64420,8 +64421,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PALADIN",
 ["level"] = 20,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -64438,8 +64439,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Sirocca \"Swimmers\" Starfeather",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -64456,8 +64457,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Donaal Downbreeze",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -64474,8 +64475,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Sirocca \"Swimmers\" Starfeather",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -64492,8 +64493,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Sirocca \"Swimmers\" Starfeather",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -64510,8 +64511,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Alvarion Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -64528,8 +64529,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Alvarion Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -64546,8 +64547,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Alvarion Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -64564,8 +64565,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Alvarion Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -64582,8 +64583,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Alvarion Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -64600,8 +64601,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Alvarion Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -64618,8 +64619,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Alvarion Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -64640,8 +64641,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64662,8 +64663,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64677,8 +64678,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -64699,8 +64700,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64714,8 +64715,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -64736,8 +64737,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64751,8 +64752,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -64766,8 +64767,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64781,8 +64782,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64796,8 +64797,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64818,8 +64819,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64833,8 +64834,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -64855,8 +64856,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64870,8 +64871,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -64885,8 +64886,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -64907,8 +64908,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64929,8 +64930,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64951,8 +64952,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -64973,8 +64974,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -64995,8 +64996,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -65017,8 +65018,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65039,8 +65040,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65061,8 +65062,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65083,8 +65084,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65105,8 +65106,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65127,8 +65128,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65149,8 +65150,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65171,8 +65172,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65189,8 +65190,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ayessa Dawnsinger",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65207,8 +65208,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ayessa Dawnsinger",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65225,8 +65226,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ayessa Dawnsinger",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65243,8 +65244,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ayessa Dawnsinger",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65261,8 +65262,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ayessa Dawnsinger",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65279,8 +65280,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ayessa Dawnsinger",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65297,8 +65298,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Endaria Mistgaze",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65315,8 +65316,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ayessa Dawnsinger",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65333,8 +65334,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ayessa Dawnsinger",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65355,8 +65356,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "SHAMAN",
 ["level"] = 11,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -65373,8 +65374,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ayessa Dawnsinger",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65391,8 +65392,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ayessa Dawnsinger",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65409,8 +65410,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Riaani Nightwind",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65427,8 +65428,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Riaani Nightwind",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65445,8 +65446,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Riaani Nightwind",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65463,8 +65464,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Riaani Nightwind",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65481,8 +65482,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Riaani Nightwind",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65499,8 +65500,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Riaani Nightwind",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -65517,8 +65518,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Vuldren Alpha",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -65539,8 +65540,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65561,8 +65562,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65583,8 +65584,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65605,8 +65606,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65620,8 +65621,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -65642,8 +65643,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65664,8 +65665,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65686,8 +65687,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65708,8 +65709,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65730,8 +65731,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65752,8 +65753,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65774,8 +65775,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65796,8 +65797,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65811,8 +65812,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -65833,8 +65834,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65855,8 +65856,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65877,8 +65878,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65899,8 +65900,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65917,8 +65918,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Windsong Crawler",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -65939,8 +65940,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65961,8 +65962,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -65983,8 +65984,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66005,8 +66006,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66023,8 +66024,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -66045,8 +66046,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66060,8 +66061,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66078,8 +66079,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Windsong Crawler",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -66100,8 +66101,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66122,8 +66123,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66144,8 +66145,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66166,8 +66167,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -66184,8 +66185,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Unknown",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -66206,8 +66207,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66228,8 +66229,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "HUNTER",
 ["level"] = 10,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -66250,8 +66251,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "HUNTER",
 ["level"] = 10,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -66268,8 +66269,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -66286,8 +66287,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -66304,8 +66305,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -66322,8 +66323,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -66340,8 +66341,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -66362,8 +66363,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66384,8 +66385,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66399,8 +66400,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66417,8 +66418,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Hungry Bandit",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -66439,8 +66440,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66461,8 +66462,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66483,8 +66484,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66505,8 +66506,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66527,8 +66528,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66549,8 +66550,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66564,8 +66565,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -66582,8 +66583,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Hungry Bandit",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -66600,8 +66601,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ferauu the Bludgeon",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -66618,8 +66619,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -66640,8 +66641,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66662,8 +66663,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66684,8 +66685,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66699,8 +66700,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66717,8 +66718,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ferauu the Bludgeon",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -66739,8 +66740,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66754,8 +66755,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66772,8 +66773,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -66794,8 +66795,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66812,8 +66813,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -66830,8 +66831,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -66852,8 +66853,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66870,8 +66871,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -66888,8 +66889,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -66910,8 +66911,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66932,8 +66933,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66950,8 +66951,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Hungry Bandit",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -66972,8 +66973,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66987,8 +66988,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67009,8 +67010,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67024,8 +67025,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67046,8 +67047,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67064,8 +67065,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Hungry Bandit",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67086,8 +67087,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67104,8 +67105,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Hungry Bandit",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67126,8 +67127,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67141,8 +67142,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67163,8 +67164,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67185,8 +67186,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67207,8 +67208,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67229,8 +67230,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67251,8 +67252,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67273,8 +67274,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67295,8 +67296,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67313,8 +67314,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Hungry Bandit",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67335,8 +67336,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67350,8 +67351,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -67368,8 +67369,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ferauu the Bludgeon",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67390,8 +67391,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67412,8 +67413,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67430,8 +67431,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ferauu the Bludgeon",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -67448,8 +67449,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -67466,8 +67467,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ferauu the Bludgeon",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -67484,8 +67485,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67502,8 +67503,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -67520,8 +67521,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67538,8 +67539,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67556,8 +67557,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -67578,8 +67579,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67600,8 +67601,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67622,8 +67623,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67644,8 +67645,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67662,8 +67663,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Hungry Bandit",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67684,8 +67685,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67699,8 +67700,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67721,8 +67722,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67743,8 +67744,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67758,8 +67759,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67780,8 +67781,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67798,8 +67799,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Hungry Bandit",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67820,8 +67821,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67842,8 +67843,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67864,8 +67865,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67886,8 +67887,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67908,8 +67909,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67930,8 +67931,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67952,8 +67953,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67974,8 +67975,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67989,8 +67990,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68011,8 +68012,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68033,8 +68034,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68055,8 +68056,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68077,8 +68078,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68099,8 +68100,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68121,8 +68122,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68139,8 +68140,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -68161,8 +68162,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68179,8 +68180,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -68201,8 +68202,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68219,8 +68220,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -68237,8 +68238,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -68259,8 +68260,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68281,8 +68282,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68296,8 +68297,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68318,8 +68319,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68340,8 +68341,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68355,8 +68356,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68377,8 +68378,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68392,8 +68393,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68407,8 +68408,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68422,8 +68423,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68437,8 +68438,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68459,8 +68460,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68481,8 +68482,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68503,8 +68504,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68525,8 +68526,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "SHAMAN",
 ["level"] = 10,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -68547,8 +68548,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68569,8 +68570,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68591,8 +68592,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68613,8 +68614,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68635,8 +68636,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68657,8 +68658,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68672,8 +68673,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68687,8 +68688,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68702,8 +68703,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68717,8 +68718,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68732,8 +68733,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68754,8 +68755,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68776,8 +68777,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68798,8 +68799,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68820,8 +68821,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68842,8 +68843,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68864,8 +68865,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68886,8 +68887,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68901,8 +68902,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68923,8 +68924,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68945,8 +68946,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68967,8 +68968,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68989,8 +68990,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69011,8 +69012,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69033,8 +69034,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69055,8 +69056,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69077,8 +69078,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69099,8 +69100,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69121,8 +69122,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69143,8 +69144,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69165,8 +69166,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69183,8 +69184,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -69201,8 +69202,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -69219,8 +69220,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -69237,8 +69238,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -69255,8 +69256,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -69273,8 +69274,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -69295,8 +69296,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69317,8 +69318,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69339,8 +69340,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69361,8 +69362,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69383,8 +69384,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69405,8 +69406,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69427,8 +69428,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69449,8 +69450,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69471,8 +69472,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69493,8 +69494,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69515,8 +69516,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69537,8 +69538,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69552,8 +69553,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69567,8 +69568,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -69589,8 +69590,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69604,8 +69605,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -69619,8 +69620,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -69641,8 +69642,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69663,8 +69664,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69685,8 +69686,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69707,8 +69708,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69729,8 +69730,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69744,8 +69745,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -69766,8 +69767,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69788,8 +69789,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69803,8 +69804,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -69825,8 +69826,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69847,8 +69848,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69862,8 +69863,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -69884,8 +69885,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 9,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69906,8 +69907,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -69921,8 +69922,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -69939,8 +69940,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -69957,8 +69958,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -69975,8 +69976,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -69993,8 +69994,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -70011,8 +70012,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -70033,8 +70034,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70051,8 +70052,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -70066,8 +70067,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -70088,8 +70089,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70110,8 +70111,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70132,8 +70133,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70154,8 +70155,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70176,8 +70177,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70194,8 +70195,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -70216,8 +70217,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70238,8 +70239,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70260,8 +70261,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70278,8 +70279,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -70296,8 +70297,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -70314,8 +70315,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -70332,8 +70333,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -70350,8 +70351,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -70372,8 +70373,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70390,8 +70391,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -70405,8 +70406,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70420,8 +70421,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70435,8 +70436,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70457,8 +70458,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70479,8 +70480,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70501,8 +70502,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70516,8 +70517,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70538,8 +70539,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70556,8 +70557,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ferauu the Bludgeon",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -70574,8 +70575,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ferauu the Bludgeon",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -70592,8 +70593,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -70610,8 +70611,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ferauu the Bludgeon",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -70628,8 +70629,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -70646,8 +70647,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -70664,8 +70665,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -70682,8 +70683,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -70700,8 +70701,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -70722,8 +70723,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70737,8 +70738,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -70759,8 +70760,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70774,8 +70775,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -70796,8 +70797,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70811,8 +70812,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -70833,8 +70834,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70855,8 +70856,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70870,8 +70871,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -70892,8 +70893,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70914,8 +70915,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70929,8 +70930,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -70947,8 +70948,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -70969,8 +70970,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -70984,8 +70985,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71006,8 +71007,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71021,8 +71022,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71043,8 +71044,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71065,8 +71066,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71080,8 +71081,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71098,8 +71099,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -71120,8 +71121,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71135,8 +71136,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71153,8 +71154,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -71168,8 +71169,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71190,8 +71191,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71212,8 +71213,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71234,8 +71235,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71256,8 +71257,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71278,8 +71279,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71293,8 +71294,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71311,8 +71312,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -71326,8 +71327,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -71344,8 +71345,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Hungry Bandit",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -71366,8 +71367,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71381,8 +71382,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71396,8 +71397,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -71414,8 +71415,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -71436,8 +71437,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71451,8 +71452,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71469,8 +71470,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -71487,8 +71488,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -71505,8 +71506,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -71527,8 +71528,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71542,8 +71543,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71564,8 +71565,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71579,8 +71580,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71601,8 +71602,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71623,8 +71624,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71638,8 +71639,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71660,8 +71661,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71678,8 +71679,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -71696,8 +71697,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -71714,8 +71715,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -71736,8 +71737,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71758,8 +71759,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71773,8 +71774,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71791,8 +71792,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -71809,8 +71810,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -71824,8 +71825,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -71842,8 +71843,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -71864,8 +71865,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71879,8 +71880,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71901,8 +71902,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71923,8 +71924,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71945,8 +71946,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71960,8 +71961,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -71978,8 +71979,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -71996,8 +71997,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -72014,8 +72015,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -72036,8 +72037,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72058,8 +72059,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72073,8 +72074,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72095,8 +72096,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72117,8 +72118,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72139,8 +72140,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72154,8 +72155,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72172,8 +72173,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -72190,8 +72191,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -72212,8 +72213,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72227,8 +72228,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72249,8 +72250,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72264,8 +72265,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72282,8 +72283,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -72300,8 +72301,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -72322,8 +72323,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72344,8 +72345,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72359,8 +72360,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72381,8 +72382,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72396,8 +72397,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72414,8 +72415,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -72432,8 +72433,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -72454,8 +72455,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72476,8 +72477,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72498,8 +72499,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72513,8 +72514,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72535,8 +72536,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72550,8 +72551,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72572,8 +72573,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72594,8 +72595,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72612,8 +72613,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -72627,8 +72628,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72642,8 +72643,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72657,8 +72658,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72672,8 +72673,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72687,8 +72688,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72705,8 +72706,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -72720,8 +72721,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72735,8 +72736,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72750,8 +72751,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72772,8 +72773,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72794,8 +72795,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72809,8 +72810,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -72827,8 +72828,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -72845,8 +72846,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -72860,8 +72861,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72875,8 +72876,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72890,8 +72891,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72905,8 +72906,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72920,8 +72921,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72935,8 +72936,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72950,8 +72951,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72965,8 +72966,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -72983,8 +72984,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -73001,8 +73002,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -73019,8 +73020,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -73041,8 +73042,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73063,8 +73064,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73085,8 +73086,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73100,8 +73101,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73115,8 +73116,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73130,8 +73131,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73145,8 +73146,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73163,8 +73164,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -73178,8 +73179,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73200,8 +73201,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73215,8 +73216,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73237,8 +73238,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73252,8 +73253,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73274,8 +73275,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73289,8 +73290,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73304,8 +73305,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73319,8 +73320,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73337,8 +73338,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -73352,8 +73353,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73374,8 +73375,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73389,8 +73390,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73411,8 +73412,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73426,8 +73427,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73441,8 +73442,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73456,8 +73457,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73471,8 +73472,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73489,8 +73490,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -73511,8 +73512,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73526,8 +73527,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73541,8 +73542,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73556,8 +73557,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73574,8 +73575,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -73592,8 +73593,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -73607,8 +73608,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73629,8 +73630,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73644,8 +73645,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73666,8 +73667,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73688,8 +73689,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73706,8 +73707,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -73724,8 +73725,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -73742,8 +73743,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -73757,8 +73758,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73775,8 +73776,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -73793,8 +73794,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -73808,8 +73809,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73826,8 +73827,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -73841,8 +73842,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73856,8 +73857,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73871,8 +73872,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73886,8 +73887,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73904,8 +73905,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -73919,8 +73920,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -73937,8 +73938,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -73955,8 +73956,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Bandit Highwayman",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -73977,8 +73978,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -73999,8 +74000,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74014,8 +74015,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74036,8 +74037,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74058,8 +74059,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74080,8 +74081,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74102,8 +74103,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74117,8 +74118,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -74135,8 +74136,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Hungry Bandit",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74157,8 +74158,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74175,8 +74176,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ferauu the Bludgeon",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -74193,8 +74194,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -74211,8 +74212,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ferauu the Bludgeon",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -74229,8 +74230,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74247,8 +74248,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -74265,8 +74266,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74287,8 +74288,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74309,8 +74310,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74327,8 +74328,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74345,8 +74346,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -74367,8 +74368,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74389,8 +74390,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74407,8 +74408,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -74425,8 +74426,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ferauu the Bludgeon",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74443,8 +74444,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ferauu the Bludgeon",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -74461,8 +74462,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -74479,8 +74480,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ferauu the Bludgeon",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -74497,8 +74498,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74515,8 +74516,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -74533,8 +74534,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74551,8 +74552,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Malfunctioning Cyclone Construct",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74569,8 +74570,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Aamelia Windfield",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -74591,8 +74592,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74606,8 +74607,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74621,8 +74622,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74636,8 +74637,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74658,8 +74659,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74680,8 +74681,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74702,8 +74703,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74724,8 +74725,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74746,8 +74747,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74768,8 +74769,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74790,8 +74791,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74812,8 +74813,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74834,8 +74835,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74856,8 +74857,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74878,8 +74879,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74900,8 +74901,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -74915,8 +74916,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Baby-Boyen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -74937,8 +74938,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74959,8 +74960,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 10,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -74981,8 +74982,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "DRUID",
 ["level"] = 10,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -74992,6 +74993,8171 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["text"] = "|Hplayer:Baby Gurlen:1953:TEXT_EMOTE:|h|cffff7c0aBaby Gurlen|r|h falls asleep. Zzzzzzz.",
 ["id"] = "s0_3821",
 ["timestamp"] = 1795961094,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Windfury Wind Witch",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Windfury Wind Witch attempts to run away in fear!",
+["timestamp"] = 1796071308,
+["id"] = "s0_3822",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4751::::::::8:1491:::::::::|h[Windfury Talon]|h|r",
+["timestamp"] = 1796071310,
+["id"] = "s0_3823",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:3189::::::::8:1491:::::::::|h[Wood Chopper]|h|r",
+["timestamp"] = 1796071310,
+["id"] = "s0_3824",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 4 Copper",
+["timestamp"] = 1796071311,
+["id"] = "s0_3825",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Windfury Wind Witch",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Windfury Wind Witch attempts to run away in fear!",
+["timestamp"] = 1796071332,
+["id"] = "s0_3826",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:117::::::::8:1491:::::::::|h[Tough Jerky]|h|r",
+["timestamp"] = 1796071334,
+["id"] = "s0_3827",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 14 Copper",
+["timestamp"] = 1796071335,
+["id"] = "s0_3828",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Windfury Harpy",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Windfury Harpy attempts to run away in fear!",
+["timestamp"] = 1796071459,
+["id"] = "s0_3829",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::8:1491:::::::::|h[Linen Cloth]|h|rx2",
+["timestamp"] = 1796071463,
+["id"] = "s0_3830",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4775::::::::8:1491:::::::::|h[Cracked Bill]|h|r",
+["timestamp"] = 1796071463,
+["id"] = "s0_3831",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 5 Copper",
+["timestamp"] = 1796071463,
+["id"] = "s0_3832",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Windfury Harpy",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Windfury Harpy attempts to run away in fear!",
+["timestamp"] = 1796071477,
+["id"] = "s0_3833",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4751::::::::8:1491:::::::::|h[Windfury Talon]|h|r",
+["timestamp"] = 1796071481,
+["id"] = "s0_3834",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 9 Copper",
+["timestamp"] = 1796071482,
+["id"] = "s0_3835",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Maces has increased to 40.",
+["timestamp"] = 1796071513,
+["id"] = "s0_3836",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::8:1491:::::::::|h[Linen Cloth]|h|rx2",
+["timestamp"] = 1796071518,
+["id"] = "s0_3837",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 13 Copper",
+["timestamp"] = 1796071519,
+["id"] = "s0_3838",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Windfury Wind Witch",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Windfury Wind Witch attempts to run away in fear!",
+["timestamp"] = 1796071544,
+["id"] = "s0_3839",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::8:1491:::::::::|h[Linen Cloth]|h|r",
+["timestamp"] = 1796071546,
+["id"] = "s0_3840",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 6 Copper",
+["timestamp"] = 1796071547,
+["id"] = "s0_3841",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Windfury Harpy",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Windfury Harpy attempts to run away in fear!",
+["timestamp"] = 1796071572,
+["id"] = "s0_3842",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4751::::::::8:1491:::::::::|h[Windfury Talon]|h|r",
+["timestamp"] = 1796071577,
+["id"] = "s0_3843",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 10 Copper",
+["timestamp"] = 1796071578,
+["id"] = "s0_3844",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4805::::::::8:1491:::::::::|h[Flatland Cougar Femur]|h|r",
+["timestamp"] = 1796071755,
+["id"] = "s0_3845",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4769::::::::8:1491:::::::::|h[Trophy Swoop Quill]|h|r",
+["timestamp"] = 1796071788,
+["id"] = "s0_3846",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:7096::::::::8:1491:::::::::|h[Plucked Feather]|h|r",
+["timestamp"] = 1796071788,
+["id"] = "s0_3847",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4776::::::::8:1491:::::::::|h[Ruffled Feather]|h|r",
+["timestamp"] = 1796071797,
+["id"] = "s0_3848",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Defense has increased to 39.",
+["timestamp"] = 1796071837,
+["id"] = "s0_3849",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4769::::::::8:1491:::::::::|h[Trophy Swoop Quill]|h|r",
+["timestamp"] = 1796071899,
+["id"] = "s0_3850",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2672::::::::8:1491:::::::::|h[Stringy Wolf Meat]|h|r",
+["timestamp"] = 1796071945,
+["id"] = "s0_3851",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:3300::::::::8:1491:::::::::|h[Rabbit's Foot]|h|r",
+["timestamp"] = 1796071985,
+["id"] = "s0_3852",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::8:1491:::::::::|h[Linen Bandage]|h|r.",
+["timestamp"] = 1796072034,
+["id"] = "s0_3853",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in First Aid has increased to 25.",
+["timestamp"] = 1796072034,
+["id"] = "s0_3854",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::8:1491:::::::::|h[Linen Bandage]|h|r.",
+["timestamp"] = 1796072037,
+["id"] = "s0_3855",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in First Aid has increased to 26.",
+["timestamp"] = 1796072037,
+["id"] = "s0_3856",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2447::::::::8:1491:::::::::|h[Peacebloom]|h|r",
+["timestamp"] = 1796072053,
+["id"] = "s0_3857",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Novice Warrior",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Novice Warrior says: It will be done.",
+["timestamp"] = 1796072149,
+["id"] = "s0_3858",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Obhan Rockwalker",
+["sex"] = 3,
+["class"] = "SHAMAN",
+["level"] = 7,
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Obhan Rockwalker:75:TEXT_EMOTE:|h|cff0070ddObhan Rockwalker|r|h thanks Unstoppable Foorce.",
+["timestamp"] = 1796072183,
+["id"] = "s0_3859",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Unstoppable Foorce",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 12,
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Unstoppable Foorce:76:TEXT_EMOTE:|h|cffc69b6dUnstoppable Foorce|r|h blows Obhan Rockwalker a kiss.",
+["timestamp"] = 1796072195,
+["id"] = "s0_3860",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Unstoppable Foorce",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 12,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Unstoppable Foorce:77:SAY:|h[|cffc69b6dUnstoppable Foorce|r]|h says: enjoy",
+["timestamp"] = 1796072231,
+["id"] = "s0_3861",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Orc",
+["name"] = "Krihän Spiritroar",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 7,
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Krihän Spiritroar:78:TEXT_EMOTE:|h|cffc69b6dKrihän Spiritroar|r|h thanks Unstoppable Foorce.",
+["timestamp"] = 1796072235,
+["id"] = "s0_3862",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Cooking has increased to 18.",
+["timestamp"] = 1796073207,
+["id"] = "s0_3863",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:2679::::::::8:1491:::::::::|h[Charred Wolf Meat]|h|r.",
+["timestamp"] = 1796073207,
+["id"] = "s0_3864",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in First Aid has increased to 27.",
+["timestamp"] = 1796073214,
+["id"] = "s0_3865",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::8:1491:::::::::|h[Linen Bandage]|h|r.",
+["timestamp"] = 1796073214,
+["id"] = "s0_3866",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::8:1491:::::::::|h[Linen Bandage]|h|r.",
+["timestamp"] = 1796073217,
+["id"] = "s0_3867",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in First Aid has increased to 28.",
+["timestamp"] = 1796073217,
+["id"] = "s0_3868",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::8:1491:::::::::|h[Linen Bandage]|h|r.",
+["timestamp"] = 1796073220,
+["id"] = "s0_3869",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in First Aid has increased to 29.",
+["timestamp"] = 1796073220,
+["id"] = "s0_3870",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::8:1491:::::::::|h[Linen Bandage]|h|r.",
+["timestamp"] = 1796073223,
+["id"] = "s0_3871",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in First Aid has increased to 30.",
+["timestamp"] = 1796073223,
+["id"] = "s0_3872",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 8,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::8:1491:::::::::|h[Linen Bandage]|h|r.",
+["timestamp"] = 1796073226,
+["id"] = "s0_3873",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in First Aid has increased to 31.",
+["timestamp"] = 1796073226,
+["id"] = "s0_3874",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:157998|h[Cliff Runner Boots]|h|r has been added to your appearance collection.",
+["timestamp"] = 1796073293,
+["id"] = "s0_3875",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:157999|h[Plains Hunter Wristguards]|h|r has been added to your appearance collection.",
+["timestamp"] = 1796073293,
+["id"] = "s0_3876",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:4972::::::::9:1491::11:::::::|h[Cliff Runner Boots]|h|r",
+["timestamp"] = 1796073293,
+["id"] = "s0_3877",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:4496::::::::9:1491:::::::::|h[Small Brown Pouch]|h|r",
+["timestamp"] = 1796073362,
+["id"] = "s0_3878",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4814::::::::9:1491:::::::::|h[Discolored Fang]|h|r",
+["timestamp"] = 1796073493,
+["id"] = "s0_3879",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4802::::::::9:1491:::::::::|h[Cougar Claws]|h|r",
+["timestamp"] = 1796073493,
+["id"] = "s0_3880",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Maces has increased to 41.",
+["id"] = "s0_3881",
+["timestamp"] = 1796075086,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2672::::::::9:1491:::::::::|h[Stringy Wolf Meat]|h|r",
+["id"] = "s0_3882",
+["timestamp"] = 1796075090,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4814::::::::9:1491:::::::::|h[Discolored Fang]|h|r",
+["id"] = "s0_3883",
+["timestamp"] = 1796075113,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:8177::::::::9:1491:::::::::|h[Practice Sword]|h|r",
+["id"] = "s0_3884",
+["timestamp"] = 1796075113,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "|cffff80ff|Hitem:8177|h[Practice Sword]|h|r has been added to your appearance collection.",
+["id"] = "s0_3885",
+["timestamp"] = 1796075113,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Defense has increased to 40.",
+["id"] = "s0_3886",
+["timestamp"] = 1796075127,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Maces has increased to 42.",
+["id"] = "s0_3887",
+["timestamp"] = 1796075143,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2672::::::::9:1491:::::::::|h[Stringy Wolf Meat]|h|r",
+["id"] = "s0_3888",
+["timestamp"] = 1796075155,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Defense has increased to 41.",
+["id"] = "s0_3889",
+["timestamp"] = 1796075166,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4814::::::::9:1491:::::::::|h[Discolored Fang]|h|r",
+["id"] = "s0_3890",
+["timestamp"] = 1796075248,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4802::::::::9:1491:::::::::|h[Cougar Claws]|h|r",
+["id"] = "s0_3891",
+["timestamp"] = 1796075248,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4801::::::::9:1491:::::::::|h[Stalker Claws]|h|r",
+["id"] = "s0_3892",
+["timestamp"] = 1796075250,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2672::::::::9:1491:::::::::|h[Stringy Wolf Meat]|h|r",
+["id"] = "s0_3893",
+["timestamp"] = 1796075250,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:3299::::::::9:1491:::::::::|h[Fractured Canine]|h|r",
+["id"] = "s0_3894",
+["timestamp"] = 1796075250,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Maces has increased to 43.",
+["id"] = "s0_3895",
+["timestamp"] = 1796075265,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4802::::::::9:1491:::::::::|h[Cougar Claws]|h|r",
+["id"] = "s0_3896",
+["timestamp"] = 1796075312,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2672::::::::9:1491:::::::::|h[Stringy Wolf Meat]|h|r",
+["id"] = "s0_3897",
+["timestamp"] = 1796075332,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Defense has increased to 42.",
+["id"] = "s0_3898",
+["timestamp"] = 1796075363,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Galak Outrunner",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Galak Outrunner attempts to run away in fear!",
+["id"] = "s0_3899",
+["timestamp"] = 1796075372,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:14086::::::::9:1491:::::::::|h[Beaded Sandals]|h|r",
+["id"] = "s0_3900",
+["timestamp"] = 1796075376,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "|cffff80ff|Htransmogappearance:161220|h[Beaded Sandals]|h|r has been added to your appearance collection.",
+["id"] = "s0_3901",
+["timestamp"] = 1796075376,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 8 Copper",
+["id"] = "s0_3902",
+["timestamp"] = 1796075377,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Mining has increased to 19.",
+["id"] = "s0_3903",
+["timestamp"] = 1796075380,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_3904",
+["timestamp"] = 1796075381,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_3905",
+["timestamp"] = 1796075385,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_3906",
+["timestamp"] = 1796075389,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::9:1491:::::::::|h[Rough Stone]|h|rx2",
+["id"] = "s0_3907",
+["timestamp"] = 1796075390,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_3908",
+["timestamp"] = 1796075394,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::9:1491:::::::::|h[Rough Stone]|h|rx2",
+["id"] = "s0_3909",
+["timestamp"] = 1796075394,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Herak the Pillager",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["b"] = 0.6235294342041016,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "Herak the Pillager says: Vengeance will be ours!",
+["id"] = "s0_3910",
+["timestamp"] = 1796075414,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Herak the Pillager",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Herak the Pillager attempts to run away in fear!",
+["id"] = "s0_3911",
+["timestamp"] = 1796075454,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:286075::::::::9:1491:::::::::|h[Herak's Head]|h|r",
+["id"] = "s0_3912",
+["timestamp"] = 1796075459,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 11 Copper",
+["id"] = "s0_3913",
+["timestamp"] = 1796075460,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Herak the Pillager",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["b"] = 0.6235294342041016,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "Herak the Pillager says: Vengeance will be ours!",
+["id"] = "s0_3914",
+["timestamp"] = 1796075490,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "|Hplayer:Aox Naasen:256:SAY:|h[|cffc69b6dAox Naasen|r]|h says: ty",
+["id"] = "s0_3915",
+["timestamp"] = 1796075514,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY_LEADER",
+["type"] = "PARTY_LEADER",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.7843137979507446,
+["r"] = 0.4627451300621033,
+},
+["text"] = "|Hchannel:PARTY|h[Party Leader]|h |Hplayer:Netrom Cairne:257:PARTY:|h[|cffff7c0aNetrom Cairne|r]|h: sry 2 l8",
+["id"] = "s0_3916",
+["timestamp"] = 1796075516,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY_LEADER",
+["type"] = "PARTY_LEADER",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.7843137979507446,
+["r"] = 0.4627451300621033,
+},
+["text"] = "|Hchannel:PARTY|h[Party Leader]|h |Hplayer:Netrom Cairne:258:PARTY:|h[|cffff7c0aNetrom Cairne|r]|h: il wait til he resses",
+["id"] = "s0_3917",
+["timestamp"] = 1796075524,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY",
+["type"] = "PARTY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.6666666865348816,
+["r"] = 0.6666666865348816,
+},
+["text"] = "|Hchannel:PARTY|h[Party]|h |Hplayer:Aox Naasen:259:PARTY:|h[|cffc69b6dAox Naasen|r]|h: I got him",
+["id"] = "s0_3918",
+["timestamp"] = 1796075530,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Herak the Pillager",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["b"] = 0.6235294342041016,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "Herak the Pillager says: These plains will run red with tauren blood!",
+["id"] = "s0_3919",
+["timestamp"] = 1796075533,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "Your share of the loot is 2 Copper.",
+["id"] = "s0_3920",
+["timestamp"] = 1796075544,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY",
+["type"] = "PARTY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.6666666865348816,
+["r"] = 0.6666666865348816,
+},
+["text"] = "|Hchannel:PARTY|h[Party]|h |Hplayer:Aox Naasen:263:PARTY:|h[|cffc69b6dAox Naasen|r]|h: wait",
+["id"] = "s0_3921",
+["timestamp"] = 1796075549,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY",
+["type"] = "PARTY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.6666666865348816,
+["r"] = 0.6666666865348816,
+},
+["text"] = "|Hchannel:PARTY|h[Party]|h |Hplayer:Aox Naasen:264:PARTY:|h[|cffc69b6dAox Naasen|r]|h: there is rare",
+["id"] = "s0_3922",
+["timestamp"] = 1796075550,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY",
+["type"] = "PARTY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.6666666865348816,
+["r"] = 0.6666666865348816,
+},
+["text"] = "|Hchannel:PARTY|h[Party]|h |Hplayer:Aox Naasen:265:PARTY:|h[|cffc69b6dAox Naasen|r]|h: over here",
+["id"] = "s0_3923",
+["timestamp"] = 1796075557,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Stormherald Ukta",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Stormherald Ukta attempts to run away in fear!",
+["id"] = "s0_3924",
+["timestamp"] = 1796075579,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "Netrom Cairne receives loot: |cnIQ1:|Hitem:2589::::::::9:1491:::::::::|h[Linen Cloth]|h|rx2.",
+["id"] = "s0_3925",
+["timestamp"] = 1796075584,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "Netrom Cairne receives loot: |cnIQ1:|Hitem:828::::::::9:1491:::::::::|h[Small Blue Pouch]|h|r.",
+["id"] = "s0_3926",
+["timestamp"] = 1796075585,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "Netrom Cairne receives loot: |cnIQ0:|Hitem:1495::::::::9:1491:::::::::|h[Calico Shoes]|h|r.",
+["id"] = "s0_3927",
+["timestamp"] = 1796075585,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "Your share of the loot is 3 Copper.",
+["id"] = "s0_3928",
+["timestamp"] = 1796075585,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY_LEADER",
+["type"] = "PARTY_LEADER",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.7843137979507446,
+["r"] = 0.4627451300621033,
+},
+["text"] = "|Hchannel:PARTY|h[Party Leader]|h |Hplayer:Netrom Cairne:272:PARTY:|h[|cffff7c0aNetrom Cairne|r]|h: roll 4 bag",
+["id"] = "s0_3929",
+["timestamp"] = 1796075597,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Moro Longstrider",
+["sex"] = 2,
+["class"] = "SHAMAN",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_PARTY",
+["type"] = "PARTY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.6666666865348816,
+["r"] = 0.6666666865348816,
+},
+["text"] = "|Hchannel:PARTY|h[Party]|h |Hplayer:Moro Longstrider:274:PARTY:|h[|cff0070ddMoro Longstrider|r]|h: Pass",
+["id"] = "s0_3930",
+["timestamp"] = 1796075612,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY",
+["type"] = "PARTY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.6666666865348816,
+["r"] = 0.6666666865348816,
+},
+["text"] = "|Hchannel:PARTY|h[Party]|h |Hplayer:Aox Naasen:276:PARTY:|h[|cffc69b6dAox Naasen|r]|h: :D",
+["id"] = "s0_3931",
+["timestamp"] = 1796075620,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY",
+["type"] = "PARTY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.6666666865348816,
+["r"] = 0.6666666865348816,
+},
+["text"] = "|Hchannel:PARTY|h[Party]|h |Hplayer:Aox Naasen:277:PARTY:|h[|cffc69b6dAox Naasen|r]|h: ty so much",
+["id"] = "s0_3932",
+["timestamp"] = 1796075622,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Galak Outrunner",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Galak Outrunner attempts to run away in fear!",
+["id"] = "s0_3933",
+["timestamp"] = 1796075648,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Maces has increased to 44.",
+["id"] = "s0_3934",
+["timestamp"] = 1796075649,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "Netrom Cairne receives loot: |cnIQ1:|Hitem:117::::::::9:1491:::::::::|h[Tough Jerky]|h|r.",
+["id"] = "s0_3935",
+["timestamp"] = 1796075654,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "Netrom Cairne receives loot: |cnIQ0:|Hitem:1421::::::::9:1491:::::::::|h[Worn Hide Cloak]|h|r.",
+["id"] = "s0_3936",
+["timestamp"] = 1796075655,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "Your share of the loot is 2 Copper.",
+["id"] = "s0_3937",
+["timestamp"] = 1796075655,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:117::::::::9:1491:::::::::|h[Tough Jerky]|h|r",
+["id"] = "s0_3938",
+["timestamp"] = 1796075657,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "Your share of the loot is 3 Copper.",
+["id"] = "s0_3939",
+["timestamp"] = 1796075658,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "Your share of the loot is 3 Copper.",
+["id"] = "s0_3940",
+["timestamp"] = 1796075674,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Galak Centaur",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Galak Centaur attempts to run away in fear!",
+["id"] = "s0_3941",
+["timestamp"] = 1796075697,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Galak Centaur",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Galak Centaur attempts to run away in fear!",
+["id"] = "s0_3942",
+["timestamp"] = 1796075706,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Galak Centaur",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Galak Centaur attempts to run away in fear!",
+["id"] = "s0_3943",
+["timestamp"] = 1796075706,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Galak Centaur",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Galak Centaur attempts to run away in fear!",
+["id"] = "s0_3944",
+["timestamp"] = 1796075708,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Galak Centaur",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Galak Centaur attempts to run away in fear!",
+["id"] = "s0_3945",
+["timestamp"] = 1796075710,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "Netrom Cairne receives loot: |cnIQ1:|Hitem:117::::::::9:1491:::::::::|h[Tough Jerky]|h|r.",
+["id"] = "s0_3946",
+["timestamp"] = 1796075721,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "Netrom Cairne receives loot: |cnIQ1:|Hitem:2589::::::::9:1491:::::::::|h[Linen Cloth]|h|rx2.",
+["id"] = "s0_3947",
+["timestamp"] = 1796075721,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "Your share of the loot is 6 Copper.",
+["id"] = "s0_3948",
+["timestamp"] = 1796075722,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Moro Longstrider",
+["sex"] = 2,
+["class"] = "SHAMAN",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "Moro Longstrider receives loot: |cnIQ1:|Hitem:3642::::::::9:1491:::::::::|h[Ancestral Bracers]|h|r.",
+["id"] = "s0_3949",
+["timestamp"] = 1796075727,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "Your share of the loot is 1 Copper.",
+["id"] = "s0_3950",
+["timestamp"] = 1796075728,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Galak Outrunner",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Galak Outrunner attempts to run away in fear!",
+["id"] = "s0_3951",
+["timestamp"] = 1796075740,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY_LEADER",
+["type"] = "PARTY_LEADER",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.7843137979507446,
+["r"] = 0.4627451300621033,
+},
+["text"] = "|Hchannel:PARTY|h[Party Leader]|h |Hplayer:Netrom Cairne:305:PARTY:|h[|cffff7c0aNetrom Cairne|r]|h: gotta herb",
+["id"] = "s0_3952",
+["timestamp"] = 1796075743,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "Netrom Cairne receives loot: |cnIQ1:|Hitem:765::::::::9:1491:::::::::|h[Silverleaf]|h|rx2.",
+["id"] = "s0_3953",
+["timestamp"] = 1796075745,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "Netrom Cairne receives loot: |cnIQ1:|Hitem:2449::::::::9:1491:::::::::|h[Earthroot]|h|r.",
+["id"] = "s0_3954",
+["timestamp"] = 1796075762,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Defense has increased to 43.",
+["id"] = "s0_3955",
+["timestamp"] = 1796075780,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Galak Outrunner",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Galak Outrunner attempts to run away in fear!",
+["id"] = "s0_3956",
+["timestamp"] = 1796075780,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::9:1491:::::::::|h[Linen Cloth]|h|r",
+["id"] = "s0_3957",
+["timestamp"] = 1796075783,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:1429::::::::9:1491:::::::::|h[Patchwork Cloak]|h|r",
+["id"] = "s0_3958",
+["timestamp"] = 1796075783,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "Your share of the loot is 6 Copper.",
+["id"] = "s0_3959",
+["timestamp"] = 1796075783,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::9:1491:::::::::|h[Linen Cloth]|h|r",
+["id"] = "s0_3960",
+["timestamp"] = 1796075784,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "Your share of the loot is 4 Copper.",
+["id"] = "s0_3961",
+["timestamp"] = 1796075785,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "Your share of the loot is 2 Copper.",
+["id"] = "s0_3962",
+["timestamp"] = 1796075787,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Moro Longstrider",
+["sex"] = 2,
+["class"] = "SHAMAN",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_PARTY",
+["type"] = "PARTY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.6666666865348816,
+["r"] = 0.6666666865348816,
+},
+["text"] = "|Hchannel:PARTY|h[Party]|h |Hplayer:Moro Longstrider:320:PARTY:|h[|cff0070ddMoro Longstrider|r]|h: u got em all?",
+["id"] = "s0_3963",
+["timestamp"] = 1796075790,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY",
+["type"] = "PARTY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.6666666865348816,
+["r"] = 0.6666666865348816,
+},
+["text"] = "|Hchannel:PARTY|h[Party]|h |Hplayer:Aox Naasen:321:PARTY:|h[|cffc69b6dAox Naasen|r]|h: yay",
+["id"] = "s0_3964",
+["timestamp"] = 1796075793,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY",
+["type"] = "PARTY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.6666666865348816,
+["r"] = 0.6666666865348816,
+},
+["text"] = "|Hchannel:PARTY|h[Party]|h |Hplayer:Aox Naasen:322:PARTY:|h[|cffc69b6dAox Naasen|r]|h: thanks guys",
+["id"] = "s0_3965",
+["timestamp"] = 1796075795,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY",
+["type"] = "PARTY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.6666666865348816,
+["r"] = 0.6666666865348816,
+},
+["text"] = "|Hchannel:PARTY|h[Party]|h |Hplayer:Aox Naasen:323:PARTY:|h[|cffc69b6dAox Naasen|r]|h: got it",
+["id"] = "s0_3966",
+["timestamp"] = 1796075797,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "Netrom Cairne receives loot: |cnIQ1:|Hitem:765::::::::9:1491:::::::::|h[Silverleaf]|h|r.",
+["id"] = "s0_3967",
+["timestamp"] = 1796075800,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY_LEADER",
+["type"] = "PARTY_LEADER",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.7843137979507446,
+["r"] = 0.4627451300621033,
+},
+["text"] = "|Hchannel:PARTY|h[Party Leader]|h |Hplayer:Netrom Cairne:325:PARTY:|h[|cffff7c0aNetrom Cairne|r]|h: nice grp",
+["id"] = "s0_3968",
+["timestamp"] = 1796075803,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY_LEADER",
+["type"] = "PARTY_LEADER",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.7843137979507446,
+["r"] = 0.4627451300621033,
+},
+["text"] = "|Hchannel:PARTY|h[Party Leader]|h |Hplayer:Netrom Cairne:326:PARTY:|h[|cffff7c0aNetrom Cairne|r]|h: was fun",
+["id"] = "s0_3969",
+["timestamp"] = 1796075806,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Moro Longstrider",
+["sex"] = 2,
+["class"] = "SHAMAN",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_PARTY",
+["type"] = "PARTY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.6666666865348816,
+["r"] = 0.6666666865348816,
+},
+["text"] = "|Hchannel:PARTY|h[Party]|h |Hplayer:Moro Longstrider:328:PARTY:|h[|cff0070ddMoro Longstrider|r]|h: Take you both :D",
+["id"] = "s0_3970",
+["timestamp"] = 1796075812,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY",
+["type"] = "PARTY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.6666666865348816,
+["r"] = 0.6666666865348816,
+},
+["text"] = "|Hchannel:PARTY|h[Party]|h |Hplayer:Aox Naasen:329:PARTY:|h[|cffc69b6dAox Naasen|r]|h: yea good luck out there",
+["id"] = "s0_3971",
+["timestamp"] = 1796075813,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY",
+["type"] = "PARTY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.6666666865348816,
+["r"] = 0.6666666865348816,
+},
+["text"] = "|Hchannel:PARTY|h[Party]|h |Hplayer:Aox Naasen:331:PARTY:|h[|cffc69b6dAox Naasen|r]|h: 0/",
+["id"] = "s0_3972",
+["timestamp"] = 1796075822,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_PARTY_LEADER",
+["type"] = "PARTY_LEADER",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.7843137979507446,
+["r"] = 0.4627451300621033,
+},
+["text"] = "|Hchannel:PARTY|h[Party Leader]|h |Hplayer:Netrom Cairne:332:PARTY:|h[|cffff7c0aNetrom Cairne|r]|h: ty m8",
+["id"] = "s0_3973",
+["timestamp"] = 1796075823,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_WHISPER",
+["type"] = "WHISPER",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "|Hplayer:Netrom Cairne:334:WHISPER:NETROM CAIRNE|h[|cffff7c0aNetrom Cairne|r]|h whispers: wanna do the venrure co q?",
+["id"] = "s0_3974",
+["timestamp"] = 1796075842,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "Your share of the loot is 5 Copper.",
+["id"] = "s0_3975",
+["timestamp"] = 1796075849,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Netrom Cairne",
+["sex"] = 2,
+["class"] = "DRUID",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_WHISPER_INFORM",
+["type"] = "WHISPER",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "To |Hplayer:Netrom Cairne:337:WHISPER:NETROM CAIRNE|h[|cffff7c0aNetrom Cairne|r]|h: I'm good thanks",
+["id"] = "s0_3976",
+["timestamp"] = 1796075871,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Mining has increased to 20.",
+["id"] = "s0_3977",
+["timestamp"] = 1796075880,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_3978",
+["timestamp"] = 1796075881,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_3979",
+["timestamp"] = 1796075885,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_3980",
+["timestamp"] = 1796075890,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::9:1491:::::::::|h[Rough Stone]|h|r",
+["id"] = "s0_3981",
+["timestamp"] = 1796075890,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_3982",
+["timestamp"] = 1796075895,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "You wave at Netrom Cairne.",
+["id"] = "s0_3983",
+["timestamp"] = 1796075911,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4801::::::::9:1491:::::::::|h[Stalker Claws]|h|r",
+["id"] = "s0_3984",
+["timestamp"] = 1796075962,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4814::::::::9:1491:::::::::|h[Discolored Fang]|h|r",
+["id"] = "s0_3985",
+["timestamp"] = 1796075989,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4814::::::::9:1491:::::::::|h[Discolored Fang]|h|r",
+["id"] = "s0_3986",
+["timestamp"] = 1796076037,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:4834::::::::9:1491:::::::::|h[Venture Co. Documents]|h|r",
+["id"] = "s0_3987",
+["timestamp"] = 1796076063,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Venture Co. Taskmaster",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Venture Co. Taskmaster attempts to run away in fear!",
+["id"] = "s0_3988",
+["timestamp"] = 1796076079,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:2644::::::::9:1491:::::::::|h[Loose Chain Cloak]|h|r",
+["id"] = "s0_3989",
+["timestamp"] = 1796076083,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ2:|Hitem:8178::::::::9:1491:::1:12719::::::|h[Training Sword of the Whale]|h|r",
+["id"] = "s0_3990",
+["timestamp"] = 1796076083,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 4 Copper",
+["id"] = "s0_3991",
+["timestamp"] = 1796076084,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2672::::::::9:1491:::::::::|h[Stringy Wolf Meat]|h|r",
+["id"] = "s0_3992",
+["timestamp"] = 1796076136,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:3300::::::::9:1491:::::::::|h[Rabbit's Foot]|h|r",
+["id"] = "s0_3993",
+["timestamp"] = 1796076157,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2672::::::::9:1491:::::::::|h[Stringy Wolf Meat]|h|r",
+["id"] = "s0_3994",
+["timestamp"] = 1796076158,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2672::::::::9:1491:::::::::|h[Stringy Wolf Meat]|h|r",
+["id"] = "s0_3995",
+["timestamp"] = 1796076234,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4801::::::::9:1491:::::::::|h[Stalker Claws]|h|r",
+["id"] = "s0_3996",
+["timestamp"] = 1796076235,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4814::::::::9:1491:::::::::|h[Discolored Fang]|h|r",
+["id"] = "s0_3997",
+["timestamp"] = 1796076236,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4814::::::::9:1491:::::::::|h[Discolored Fang]|h|r",
+["id"] = "s0_3998",
+["timestamp"] = 1796076300,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Maces has increased to 45.",
+["id"] = "s0_3999",
+["timestamp"] = 1796076309,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Defense has increased to 44.",
+["id"] = "s0_4000",
+["timestamp"] = 1796076314,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2672::::::::9:1491:::::::::|h[Stringy Wolf Meat]|h|r",
+["id"] = "s0_4001",
+["timestamp"] = 1796076336,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:3300::::::::9:1491:::::::::|h[Rabbit's Foot]|h|r",
+["id"] = "s0_4002",
+["timestamp"] = 1796076336,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2447::::::::9:1491:::::::::|h[Peacebloom]|h|r",
+["id"] = "s0_4003",
+["timestamp"] = 1796076351,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bael'dun Digger",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bael'dun Digger attempts to run away in fear!",
+["id"] = "s0_4004",
+["timestamp"] = 1796076411,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bael'dun Appraiser",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bael'dun Appraiser attempts to run away in fear!",
+["id"] = "s0_4005",
+["timestamp"] = 1796076439,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4702::::::::9:1491:::::::::|h[Prospector's Pick]|h|r",
+["id"] = "s0_4006",
+["timestamp"] = 1796076441,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 8 Copper",
+["id"] = "s0_4007",
+["timestamp"] = 1796076442,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 31 Copper",
+["id"] = "s0_4008",
+["timestamp"] = 1796076469,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:118::::::::9:1491:::::::::|h[Minor Healing Potion]|h|rx2",
+["id"] = "s0_4009",
+["timestamp"] = 1796076470,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:1415::::::::9:1491:::::::::|h[Carpenter's Mallet]|h|r",
+["id"] = "s0_4010",
+["timestamp"] = 1796076472,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bael'dun Appraiser",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bael'dun Appraiser attempts to run away in fear!",
+["id"] = "s0_4011",
+["timestamp"] = 1796076501,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bael'dun Digger",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bael'dun Digger attempts to run away in fear!",
+["id"] = "s0_4012",
+["timestamp"] = 1796076516,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bael'dun Appraiser",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bael'dun Appraiser attempts to run away in fear!",
+["id"] = "s0_4013",
+["timestamp"] = 1796076518,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bael'dun Digger",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bael'dun Digger attempts to run away in fear!",
+["id"] = "s0_4014",
+["timestamp"] = 1796076526,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bael'dun Appraiser",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bael'dun Appraiser attempts to run away in fear!",
+["id"] = "s0_4015",
+["timestamp"] = 1796076551,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4702::::::::9:1491:::::::::|h[Prospector's Pick]|h|r",
+["id"] = "s0_4016",
+["timestamp"] = 1796076553,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::9:1491:::::::::|h[Linen Cloth]|h|r",
+["id"] = "s0_4017",
+["timestamp"] = 1796076553,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 8 Copper",
+["id"] = "s0_4018",
+["timestamp"] = 1796076554,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bael'dun Appraiser",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bael'dun Appraiser attempts to run away in fear!",
+["id"] = "s0_4019",
+["timestamp"] = 1796076554,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4702::::::::9:1491:::::::::|h[Prospector's Pick]|h|r",
+["id"] = "s0_4020",
+["timestamp"] = 1796076555,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:3013::::::::9:1491:::::::::|h[Scroll of Protection]|h|r",
+["id"] = "s0_4021",
+["timestamp"] = 1796076555,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 4 Copper",
+["id"] = "s0_4022",
+["timestamp"] = 1796076556,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4702::::::::9:1491:::::::::|h[Prospector's Pick]|h|r",
+["id"] = "s0_4023",
+["timestamp"] = 1796076557,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::9:1491:::::::::|h[Linen Cloth]|h|r",
+["id"] = "s0_4024",
+["timestamp"] = 1796076557,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 2 Copper",
+["id"] = "s0_4025",
+["timestamp"] = 1796076558,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bael'dun Digger",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bael'dun Digger attempts to run away in fear!",
+["id"] = "s0_4026",
+["timestamp"] = 1796076573,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::9:1491:::::::::|h[Linen Cloth]|h|rx2",
+["id"] = "s0_4027",
+["timestamp"] = 1796076578,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 2 Copper",
+["id"] = "s0_4028",
+["timestamp"] = 1796076579,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bael'dun Appraiser",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bael'dun Appraiser attempts to run away in fear!",
+["id"] = "s0_4029",
+["timestamp"] = 1796076609,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4702::::::::9:1491:::::::::|h[Prospector's Pick]|h|r",
+["id"] = "s0_4030",
+["timestamp"] = 1796076613,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 7 Copper",
+["id"] = "s0_4031",
+["timestamp"] = 1796076614,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:4703::::::::9:1491:::::::::|h[Broken Tools]|h|r",
+["id"] = "s0_4032",
+["timestamp"] = 1796076615,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:4703::::::::9:1491:::::::::|h[Broken Tools]|h|r",
+["id"] = "s0_4033",
+["timestamp"] = 1796076617,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:4703::::::::9:1491:::::::::|h[Broken Tools]|h|r",
+["id"] = "s0_4034",
+["timestamp"] = 1796076619,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:4703::::::::9:1491:::::::::|h[Broken Tools]|h|r",
+["id"] = "s0_4035",
+["timestamp"] = 1796076620,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:4703::::::::9:1491:::::::::|h[Broken Tools]|h|r",
+["id"] = "s0_4036",
+["timestamp"] = 1796076622,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Mining has increased to 21.",
+["id"] = "s0_4037",
+["timestamp"] = 1796076695,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_4038",
+["timestamp"] = 1796076696,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_4039",
+["timestamp"] = 1796076700,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::9:1491:::::::::|h[Rough Stone]|h|r",
+["id"] = "s0_4040",
+["timestamp"] = 1796076700,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "|cffff80ff|Htransmogappearance:157948|h[Rainwalker Boots]|h|r has been added to your appearance collection.",
+["id"] = "s0_4041",
+["timestamp"] = 1796076723,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "|cffff80ff|Htransmogappearance:157987|h[Sun-beaten Cloak]|h|r has been added to your appearance collection.",
+["id"] = "s0_4042",
+["timestamp"] = 1796076723,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:4958::::::::9:1491::11:::::::|h[Sun-beaten Cloak]|h|r",
+["id"] = "s0_4043",
+["timestamp"] = 1796076723,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Mining has increased to 22.",
+["id"] = "s0_4044",
+["timestamp"] = 1796076729,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_4045",
+["timestamp"] = 1796076730,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_4046",
+["timestamp"] = 1796076734,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::9:1491:::::::::|h[Rough Stone]|h|r",
+["id"] = "s0_4047",
+["timestamp"] = 1796076734,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4802::::::::9:1491:::::::::|h[Cougar Claws]|h|r",
+["id"] = "s0_4048",
+["timestamp"] = 1796076787,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4814::::::::9:1491:::::::::|h[Discolored Fang]|h|r",
+["id"] = "s0_4049",
+["timestamp"] = 1796076788,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4802::::::::9:1491:::::::::|h[Cougar Claws]|h|r",
+["id"] = "s0_4050",
+["timestamp"] = 1796076812,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4814::::::::9:1491:::::::::|h[Discolored Fang]|h|r",
+["id"] = "s0_4051",
+["timestamp"] = 1796076812,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "|Hplayer:Aox Naasen:475:SAY:|h[|cffc69b6dAox Naasen|r]|h says: yay",
+["id"] = "s0_4052",
+["timestamp"] = 1796076860,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "|Hplayer:Aox Naasen:476:SAY:|h[|cffc69b6dAox Naasen|r]|h says: !",
+["id"] = "s0_4053",
+["timestamp"] = 1796076861,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "|Hplayer:Aox Naasen:477:SAY:|h[|cffc69b6dAox Naasen|r]|h says: ty",
+["id"] = "s0_4054",
+["timestamp"] = 1796076865,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "|Hplayer:Aox Naasen:480:SAY:|h[|cffc69b6dAox Naasen|r]|h says: u saved me",
+["id"] = "s0_4055",
+["timestamp"] = 1796076870,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "|Hplayer:Aox Naasen:481:SAY:|h[|cffc69b6dAox Naasen|r]|h says: <3",
+["id"] = "s0_4056",
+["timestamp"] = 1796076871,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4801::::::::9:1491:::::::::|h[Stalker Claws]|h|r",
+["id"] = "s0_4057",
+["timestamp"] = 1796076873,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2672::::::::9:1491:::::::::|h[Stringy Wolf Meat]|h|r",
+["id"] = "s0_4058",
+["timestamp"] = 1796076873,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4802::::::::9:1491:::::::::|h[Cougar Claws]|h|r",
+["id"] = "s0_4059",
+["timestamp"] = 1796076874,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4813::::::::9:1491:::::::::|h[Small Leather Collar]|h|r",
+["id"] = "s0_4060",
+["timestamp"] = 1796076874,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4801::::::::9:1491:::::::::|h[Stalker Claws]|h|r",
+["id"] = "s0_4061",
+["timestamp"] = 1796076908,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2672::::::::9:1491:::::::::|h[Stringy Wolf Meat]|h|r",
+["id"] = "s0_4062",
+["timestamp"] = 1796076908,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4801::::::::9:1491:::::::::|h[Stalker Claws]|h|r",
+["id"] = "s0_4063",
+["timestamp"] = 1796076926,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:3300::::::::9:1491:::::::::|h[Rabbit's Foot]|h|r",
+["id"] = "s0_4064",
+["timestamp"] = 1796076926,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Mining has increased to 23.",
+["id"] = "s0_4065",
+["timestamp"] = 1796077023,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_4066",
+["timestamp"] = 1796077024,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::9:1491:::::::::|h[Rough Stone]|h|rx2",
+["id"] = "s0_4067",
+["timestamp"] = 1796077024,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_4068",
+["timestamp"] = 1796077028,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::9:1491:::::::::|h[Rough Stone]|h|r",
+["id"] = "s0_4069",
+["timestamp"] = 1796077028,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4813::::::::9:1491:::::::::|h[Small Leather Collar]|h|r",
+["id"] = "s0_4070",
+["timestamp"] = 1796077066,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Mining has increased to 24.",
+["id"] = "s0_4071",
+["timestamp"] = 1796077079,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_4072",
+["timestamp"] = 1796077080,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_4073",
+["timestamp"] = 1796077084,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::9:1491:::::::::|h[Rough Stone]|h|rx2",
+["id"] = "s0_4074",
+["timestamp"] = 1796077084,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Mining has increased to 25.",
+["id"] = "s0_4075",
+["timestamp"] = 1796077114,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_4076",
+["timestamp"] = 1796077115,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_4077",
+["timestamp"] = 1796077119,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::9:1491:::::::::|h[Copper Ore]|h|r",
+["id"] = "s0_4078",
+["timestamp"] = 1796077123,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::9:1491:::::::::|h[Rough Stone]|h|r",
+["id"] = "s0_4079",
+["timestamp"] = 1796077124,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bristleback Interloper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bristleback Interloper attempts to run away in fear!",
+["id"] = "s0_4080",
+["timestamp"] = 1796077170,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 3 Copper",
+["id"] = "s0_4081",
+["timestamp"] = 1796077173,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Elder Plainstrider",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Elder Plainstrider attempts to run away in fear!",
+["id"] = "s0_4082",
+["timestamp"] = 1796077384,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bristleback Interloper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bristleback Interloper attempts to run away in fear!",
+["id"] = "s0_4083",
+["timestamp"] = 1796077443,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 3 Copper",
+["id"] = "s0_4084",
+["timestamp"] = 1796077450,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bristleback Interloper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bristleback Interloper attempts to run away in fear!",
+["id"] = "s0_4085",
+["timestamp"] = 1796077492,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 9 Copper",
+["id"] = "s0_4086",
+["timestamp"] = 1796077496,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bristleback Interloper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bristleback Interloper attempts to run away in fear!",
+["id"] = "s0_4087",
+["timestamp"] = 1796077520,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 11 Copper",
+["id"] = "s0_4088",
+["timestamp"] = 1796077524,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bristleback Interloper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bristleback Interloper attempts to run away in fear!",
+["id"] = "s0_4089",
+["timestamp"] = 1796077558,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 9 Copper",
+["id"] = "s0_4090",
+["timestamp"] = 1796077562,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bristleback Interloper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bristleback Interloper attempts to run away in fear!",
+["id"] = "s0_4091",
+["timestamp"] = 1796077620,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::9:1491:::::::::|h[Linen Cloth]|h|r",
+["id"] = "s0_4092",
+["timestamp"] = 1796077625,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 4 Copper",
+["id"] = "s0_4093",
+["timestamp"] = 1796077626,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bristleback Interloper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bristleback Interloper attempts to run away in fear!",
+["id"] = "s0_4094",
+["timestamp"] = 1796077664,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 9,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:4563::::::::9:1491:::::::::|h[Billy Club]|h|r",
+["id"] = "s0_4095",
+["timestamp"] = 1796077673,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "|cffff80ff|Htransmogappearance:157807|h[Billy Club]|h|r has been added to your appearance collection.",
+["id"] = "s0_4096",
+["timestamp"] = 1796077673,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 11 Copper",
+["id"] = "s0_4097",
+["timestamp"] = 1796077674,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bristleback Interloper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bristleback Interloper attempts to run away in fear!",
+["id"] = "s0_4098",
+["timestamp"] = 1796077716,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 5 Copper",
+["id"] = "s0_4099",
+["timestamp"] = 1796077732,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bristleback Interloper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bristleback Interloper attempts to run away in fear!",
+["id"] = "s0_4100",
+["timestamp"] = 1796077739,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::10:1491:::::::::|h[Linen Cloth]|h|r",
+["id"] = "s0_4101",
+["timestamp"] = 1796077742,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 12 Copper",
+["id"] = "s0_4102",
+["timestamp"] = 1796077743,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Maces has increased to 46.",
+["id"] = "s0_4103",
+["timestamp"] = 1796077764,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bristleback Interloper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["b"] = 0.250980406999588,
+["g"] = 0.501960813999176,
+["r"] = 1,
+},
+["text"] = "Bristleback Interloper attempts to run away in fear!",
+["id"] = "s0_4104",
+["timestamp"] = 1796077766,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 1,
+["r"] = 1,
+},
+["text"] = "You loot 13 Copper",
+["id"] = "s0_4105",
+["timestamp"] = 1796077770,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::10:1491:::::::::|h[Linen Bandage]|h|r.",
+["id"] = "s0_4106",
+["timestamp"] = 1796077825,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in First Aid has increased to 32.",
+["id"] = "s0_4107",
+["timestamp"] = 1796077825,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::10:1491:::::::::|h[Linen Bandage]|h|r.",
+["id"] = "s0_4108",
+["timestamp"] = 1796077828,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::10:1491:::::::::|h[Linen Bandage]|h|r.",
+["id"] = "s0_4109",
+["timestamp"] = 1796077831,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::10:1491:::::::::|h[Linen Bandage]|h|r.",
+["id"] = "s0_4110",
+["timestamp"] = 1796077834,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in First Aid has increased to 33.",
+["id"] = "s0_4111",
+["timestamp"] = 1796077834,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in First Aid has increased to 34.",
+["id"] = "s0_4112",
+["timestamp"] = 1796077837,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::10:1491:::::::::|h[Linen Bandage]|h|r.",
+["id"] = "s0_4113",
+["timestamp"] = 1796077837,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::10:1491:::::::::|h[Linen Bandage]|h|r.",
+["id"] = "s0_4114",
+["timestamp"] = 1796077840,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in First Aid has increased to 35.",
+["id"] = "s0_4115",
+["timestamp"] = 1796077840,
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "[???] whispers: aoxen back at it",
+["timestamp"] = 1796243124,
+["id"] = "s0_4116",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER_INFORM",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "To [???]: aoxen back right on it!!",
+["timestamp"] = 1796243138,
+["id"] = "s0_4117",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:2679::::::::10:1491:::::::::|h[Charred Wolf Meat]|h|r.",
+["timestamp"] = 1796243215,
+["id"] = "s0_4118",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Cooking has increased to 19.",
+["timestamp"] = 1796243215,
+["id"] = "s0_4119",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:2679::::::::10:1491:::::::::|h[Charred Wolf Meat]|h|r.",
+["timestamp"] = 1796243218,
+["id"] = "s0_4120",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Cooking has increased to 20.",
+["timestamp"] = 1796243219,
+["id"] = "s0_4121",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:2679::::::::10:1491:::::::::|h[Charred Wolf Meat]|h|r.",
+["timestamp"] = 1796243222,
+["id"] = "s0_4122",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Cooking has increased to 21.",
+["timestamp"] = 1796243222,
+["id"] = "s0_4123",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:2679::::::::10:1491:::::::::|h[Charred Wolf Meat]|h|r.",
+["timestamp"] = 1796243224,
+["id"] = "s0_4124",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Cooking has increased to 22.",
+["timestamp"] = 1796243225,
+["id"] = "s0_4125",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:2679::::::::10:1491:::::::::|h[Charred Wolf Meat]|h|r.",
+["timestamp"] = 1796243228,
+["id"] = "s0_4126",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Cooking has increased to 23.",
+["timestamp"] = 1796243228,
+["id"] = "s0_4127",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:2679::::::::10:1491:::::::::|h[Charred Wolf Meat]|h|r.",
+["timestamp"] = 1796243231,
+["id"] = "s0_4128",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Cooking has increased to 24.",
+["timestamp"] = 1796243231,
+["id"] = "s0_4129",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:2679::::::::10:1491:::::::::|h[Charred Wolf Meat]|h|r.",
+["timestamp"] = 1796243234,
+["id"] = "s0_4130",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Cooking has increased to 25.",
+["timestamp"] = 1796243234,
+["id"] = "s0_4131",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:2679::::::::10:1491:::::::::|h[Charred Wolf Meat]|h|r.",
+["timestamp"] = 1796243237,
+["id"] = "s0_4132",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Cooking has increased to 26.",
+["timestamp"] = 1796243237,
+["id"] = "s0_4133",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:2679::::::::10:1491:::::::::|h[Charred Wolf Meat]|h|r.",
+["timestamp"] = 1796243240,
+["id"] = "s0_4134",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Cooking has increased to 27.",
+["timestamp"] = 1796243240,
+["id"] = "s0_4135",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:2679::::::::10:1491:::::::::|h[Charred Wolf Meat]|h|r.",
+["timestamp"] = 1796243243,
+["id"] = "s0_4136",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Cooking has increased to 28.",
+["timestamp"] = 1796243243,
+["id"] = "s0_4137",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER_INFORM",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "To [???]: koss e da å levla i wetlandsen?",
+["timestamp"] = 1796243259,
+["id"] = "s0_4138",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::10:1491:::::::::|h[Linen Bandage]|h|r.",
+["timestamp"] = 1796243268,
+["id"] = "s0_4139",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You create: |cnIQ1:|Hitem:1251::::::::10:1491:::::::::|h[Linen Bandage]|h|r.",
+["timestamp"] = 1796243272,
+["id"] = "s0_4140",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in First Aid has increased to 36.",
+["timestamp"] = 1796243272,
+["id"] = "s0_4141",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "[???] whispers: doing some excavation sites",
+["timestamp"] = 1796243295,
+["id"] = "s0_4142",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "[???] whispers: whatever that is",
+["timestamp"] = 1796243299,
+["id"] = "s0_4143",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER_INFORM",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "To [???]: ahh I see",
+["timestamp"] = 1796243348,
+["id"] = "s0_4144",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER_INFORM",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "To [???]: nicen",
+["timestamp"] = 1796243353,
+["id"] = "s0_4145",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:157995|h[Fortified Bindings]|h|r has been added to your appearance collection.",
+["timestamp"] = 1796243392,
+["id"] = "s0_4146",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:157996|h[Rough-hewn Kodo Leggings]|h|r has been added to your appearance collection.",
+["timestamp"] = 1796243392,
+["id"] = "s0_4147",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:4969::::::::10:1491::11:::::::|h[Fortified Bindings]|h|r",
+["timestamp"] = 1796243392,
+["id"] = "s0_4148",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Mull Thunderhorn",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Mull Thunderhorn draws power to him...",
+["timestamp"] = 1796243404,
+["id"] = "s0_4149",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:5415::::::::10:1491::11:::::::|h[Thunderhorn Cleansing Totem]|h|r",
+["timestamp"] = 1796243404,
+["id"] = "s0_4150",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Novice Warrior",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Novice Warrior says: May we both learn from this combat.",
+["timestamp"] = 1796243414,
+["id"] = "s0_4151",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Novice Warrior",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Novice Warrior says: Prepare yourself!",
+["timestamp"] = 1796243432,
+["id"] = "s0_4152",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Kyle the Frenzied",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Kyle the Frenzied howls in delight at the sight of his lunch!",
+["timestamp"] = 1796243496,
+["id"] = "s0_4153",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Defense has increased to 45.",
+["timestamp"] = 1796243686,
+["id"] = "s0_4154",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Venture Co. Taskmaster",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Venture Co. Taskmaster attempts to run away in fear!",
+["timestamp"] = 1796243694,
+["id"] = "s0_4155",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:159::::::::10:1491:::::::::|h[Refreshing Spring Water]|h|r",
+["timestamp"] = 1796243697,
+["id"] = "s0_4156",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 3 Copper",
+["timestamp"] = 1796243698,
+["id"] = "s0_4157",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:159::::::::10:1491:::::::::|h[Refreshing Spring Water]|h|r",
+["timestamp"] = 1796243714,
+["id"] = "s0_4158",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::10:1491:::::::::|h[Linen Cloth]|h|r",
+["timestamp"] = 1796243714,
+["id"] = "s0_4159",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 4 Copper",
+["timestamp"] = 1796243715,
+["id"] = "s0_4160",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Venture Co. Taskmaster",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Venture Co. Taskmaster attempts to run away in fear!",
+["timestamp"] = 1796243732,
+["id"] = "s0_4161",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::10:1491:::::::::|h[Linen Cloth]|h|r",
+["timestamp"] = 1796243744,
+["id"] = "s0_4162",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 3 Copper",
+["timestamp"] = 1796243745,
+["id"] = "s0_4163",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::10:1491:::::::::|h[Linen Cloth]|h|rx2",
+["timestamp"] = 1796243745,
+["id"] = "s0_4164",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 10 Copper",
+["timestamp"] = 1796243746,
+["id"] = "s0_4165",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Maces has increased to 47.",
+["timestamp"] = 1796243825,
+["id"] = "s0_4166",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4814::::::::10:1491:::::::::|h[Discolored Fang]|h|r",
+["timestamp"] = 1796243834,
+["id"] = "s0_4167",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Aox Naasen:138:SAY:|h[|cffc69b6dAox Naasen|r]|h says: omg ty",
+["timestamp"] = 1796243883,
+["id"] = "s0_4168",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Aox Naasen:139:SAY:|h[|cffc69b6dAox Naasen|r]|h says: haha",
+["timestamp"] = 1796243885,
+["id"] = "s0_4169",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:5203::::::::10:1491:::::::::|h[Flatland Prowler Claw]|h|r",
+["timestamp"] = 1796243889,
+["id"] = "s0_4170",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Meowmalade Grimhoof",
+["sex"] = 3,
+["class"] = "HUNTER",
+["level"] = 12,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Meowmalade Grimhoof:141:SAY:|h[|cffaad372Meowmalade Grimhoof|r]|h says: Haha! No worries!",
+["timestamp"] = 1796243889,
+["id"] = "s0_4171",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4814::::::::10:1491:::::::::|h[Discolored Fang]|h|r",
+["timestamp"] = 1796243889,
+["id"] = "s0_4172",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "You bow before Meowmalade Grimhoof.",
+["timestamp"] = 1796243892,
+["id"] = "s0_4173",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "You kneel before Meowmalade Grimhoof.",
+["timestamp"] = 1796243895,
+["id"] = "s0_4174",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Aox Naasen:145:SAY:|h[|cffc69b6dAox Naasen|r]|h says: ahh",
+["timestamp"] = 1796243900,
+["id"] = "s0_4175",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Defense has increased to 46.",
+["timestamp"] = 1796243902,
+["id"] = "s0_4176",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Aox Naasen:147:SAY:|h[|cffc69b6dAox Naasen|r]|h says: wow!",
+["timestamp"] = 1796243904,
+["id"] = "s0_4177",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Aox Naasen:148:SAY:|h[|cffc69b6dAox Naasen|r]|h says: THank u so much",
+["timestamp"] = 1796243912,
+["id"] = "s0_4178",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Meowmalade Grimhoof",
+["sex"] = 3,
+["class"] = "HUNTER",
+["level"] = 12,
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Meowmalade Grimhoof:149:TEXT_EMOTE:|h|cffaad372Meowmalade Grimhoof|r|h bows before you.",
+["timestamp"] = 1796243913,
+["id"] = "s0_4179",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Meowmalade Grimhoof",
+["sex"] = 3,
+["class"] = "HUNTER",
+["level"] = 12,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Meowmalade Grimhoof:150:SAY:|h[|cffaad372Meowmalade Grimhoof|r]|h says: Have fun!",
+["timestamp"] = 1796243915,
+["id"] = "s0_4180",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Aox Naasen:151:SAY:|h[|cffc69b6dAox Naasen|r]|h says: appreciate it so much",
+["timestamp"] = 1796243917,
+["id"] = "s0_4181",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "You wave at Meowmalade Grimhoof.",
+["timestamp"] = 1796243919,
+["id"] = "s0_4182",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:5203::::::::10:1491:::::::::|h[Flatland Prowler Claw]|h|r",
+["timestamp"] = 1796243926,
+["id"] = "s0_4183",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4813::::::::10:1491:::::::::|h[Small Leather Collar]|h|r",
+["timestamp"] = 1796243926,
+["id"] = "s0_4184",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:5203::::::::10:1491:::::::::|h[Flatland Prowler Claw]|h|r",
+["timestamp"] = 1796243929,
+["id"] = "s0_4185",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4814::::::::10:1491:::::::::|h[Discolored Fang]|h|r",
+["timestamp"] = 1796243929,
+["id"] = "s0_4186",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:5203::::::::10:1491:::::::::|h[Flatland Prowler Claw]|h|r",
+["timestamp"] = 1796244031,
+["id"] = "s0_4187",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4814::::::::10:1491:::::::::|h[Discolored Fang]|h|r",
+["timestamp"] = 1796244031,
+["id"] = "s0_4188",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Maces has increased to 48.",
+["timestamp"] = 1796244079,
+["id"] = "s0_4189",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ2:|Hitem:2075::::::::10:1491:::1:12724::::::|h[Priest's Mace of the Falcon]|h|r",
+["timestamp"] = 1796244099,
+["id"] = "s0_4190",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Aox Naasen:164:SAY:|h[|cffc69b6dAox Naasen|r]|h says: yay",
+["timestamp"] = 1796244100,
+["id"] = "s0_4191",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:156606|h[Priest's Mace]|h|r has been added to your appearance collection.",
+["timestamp"] = 1796244105,
+["id"] = "s0_4192",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:7097::::::::10:1491:::::::::|h[Leg Meat]|h|r",
+["timestamp"] = 1796244135,
+["id"] = "s0_4193",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2672::::::::10:1491:::::::::|h[Stringy Wolf Meat]|h|r",
+["timestamp"] = 1796244136,
+["id"] = "s0_4194",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Mining has increased to 26.",
+["timestamp"] = 1796244156,
+["id"] = "s0_4195",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::10:1491:::::::::|h[Copper Ore]|h|r",
+["timestamp"] = 1796244156,
+["id"] = "s0_4196",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::10:1491:::::::::|h[Rough Stone]|h|rx2",
+["timestamp"] = 1796244158,
+["id"] = "s0_4197",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::10:1491:::::::::|h[Copper Ore]|h|r",
+["timestamp"] = 1796244163,
+["id"] = "s0_4198",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::10:1491:::::::::|h[Rough Stone]|h|r",
+["timestamp"] = 1796244163,
+["id"] = "s0_4199",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Elder Plainstrider",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Elder Plainstrider attempts to run away in fear!",
+["timestamp"] = 1796244243,
+["id"] = "s0_4200",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:4757::::::::10:1491:::::::::|h[Cracked Egg Shells]|h|r",
+["timestamp"] = 1796244246,
+["id"] = "s0_4201",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Mining has increased to 27.",
+["timestamp"] = 1796244291,
+["id"] = "s0_4202",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::10:1491:::::::::|h[Copper Ore]|h|r",
+["timestamp"] = 1796244292,
+["id"] = "s0_4203",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::10:1491:::::::::|h[Rough Stone]|h|r",
+["timestamp"] = 1796244292,
+["id"] = "s0_4204",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::10:1491:::::::::|h[Copper Ore]|h|r",
+["timestamp"] = 1796244296,
+["id"] = "s0_4205",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::10:1491:::::::::|h[Rough Stone]|h|rx2",
+["timestamp"] = 1796244296,
+["id"] = "s0_4206",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Venture Co. Worker",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Venture Co. Worker attempts to run away in fear!",
+["timestamp"] = 1796244330,
+["id"] = "s0_4207",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Defense has increased to 47.",
+["timestamp"] = 1796244332,
+["id"] = "s0_4208",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::10:1491:::::::::|h[Linen Cloth]|h|r",
+["timestamp"] = 1796244335,
+["id"] = "s0_4209",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 12 Copper",
+["timestamp"] = 1796244336,
+["id"] = "s0_4210",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Venture Co. Worker",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Venture Co. Worker attempts to run away in fear!",
+["timestamp"] = 1796244339,
+["id"] = "s0_4211",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Maces has increased to 49.",
+["timestamp"] = 1796244340,
+["id"] = "s0_4212",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 9 Copper",
+["timestamp"] = 1796244342,
+["id"] = "s0_4213",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Venture Co. Worker",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Venture Co. Worker attempts to run away in fear!",
+["timestamp"] = 1796244373,
+["id"] = "s0_4214",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::10:1491:::::::::|h[Linen Cloth]|h|r",
+["timestamp"] = 1796244376,
+["id"] = "s0_4215",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 12 Copper",
+["timestamp"] = 1796244377,
+["id"] = "s0_4216",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Venture Co. Supervisor",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Venture Co. Supervisor attempts to run away in fear!",
+["timestamp"] = 1796244382,
+["id"] = "s0_4217",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Venture Co. Worker",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Venture Co. Worker attempts to run away in fear!",
+["timestamp"] = 1796244386,
+["id"] = "s0_4218",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:1411::::::::10:1491:::::::::|h[Withered Staff]|h|r",
+["timestamp"] = 1796244388,
+["id"] = "s0_4219",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Hitem:1411|h[Withered Staff]|h|r has been added to your appearance collection.",
+["timestamp"] = 1796244388,
+["id"] = "s0_4220",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 2 Copper",
+["timestamp"] = 1796244389,
+["id"] = "s0_4221",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 13 Copper",
+["timestamp"] = 1796244390,
+["id"] = "s0_4222",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:159::::::::10:1491:::::::::|h[Refreshing Spring Water]|h|r",
+["timestamp"] = 1796244411,
+["id"] = "s0_4223",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::10:1491:::::::::|h[Linen Cloth]|h|rx2",
+["timestamp"] = 1796244411,
+["id"] = "s0_4224",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:117::::::::10:1491:::::::::|h[Tough Jerky]|h|r",
+["timestamp"] = 1796244411,
+["id"] = "s0_4225",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ2:|Hitem:2842::::::::10:1491:::::::::|h[Silver Bar]|h|r",
+["timestamp"] = 1796244411,
+["id"] = "s0_4226",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 38 Copper",
+["timestamp"] = 1796244412,
+["id"] = "s0_4227",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Venture Co. Worker",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Venture Co. Worker attempts to run away in fear!",
+["timestamp"] = 1796244427,
+["id"] = "s0_4228",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 9 Copper",
+["timestamp"] = 1796244431,
+["id"] = "s0_4229",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Venture Co. Worker",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Venture Co. Worker attempts to run away in fear!",
+["timestamp"] = 1796244444,
+["id"] = "s0_4230",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 2 Copper",
+["timestamp"] = 1796244462,
+["id"] = "s0_4231",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 12 Copper",
+["timestamp"] = 1796244468,
+["id"] = "s0_4232",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "You loot 10 Copper",
+["timestamp"] = 1796244469,
+["id"] = "s0_4233",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Mining has increased to 28.",
+["timestamp"] = 1796244496,
+["id"] = "s0_4234",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::10:1491:::::::::|h[Copper Ore]|h|r",
+["timestamp"] = 1796244496,
+["id"] = "s0_4235",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::10:1491:::::::::|h[Copper Ore]|h|r",
+["timestamp"] = 1796244501,
+["id"] = "s0_4236",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::10:1491:::::::::|h[Rough Stone]|h|r",
+["timestamp"] = 1796244501,
+["id"] = "s0_4237",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2770::::::::10:1491:::::::::|h[Copper Ore]|h|r",
+["timestamp"] = 1796244516,
+["id"] = "s0_4238",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Tauren",
+["name"] = "Aox Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 10,
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2835::::::::10:1491:::::::::|h[Rough Stone]|h|r",
+["timestamp"] = 1796244516,
+["id"] = "s0_4239",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Defense has increased to 48.",
+["timestamp"] = 1796245657,
+["id"] = "s0_4240",
+},
+{
+["recordedBy"] = "Aox-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Defense has increased to 49.",
+["timestamp"] = 1796247820,
+["id"] = "s0_4241",
 },
 },
 ["version"] = 1,

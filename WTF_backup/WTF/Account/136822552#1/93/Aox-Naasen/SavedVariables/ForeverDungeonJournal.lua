@@ -4,15 +4,6 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["favouriteItems"] = {
 },
-["rpgOwner"] = {
-["class"] = "WARRIOR",
-["race"] = "Tauren",
-["faction"] = "Horde",
-},
-["trackedDungeons"] = {
-},
-["trackerSlots"] = {
-},
 ["lootFilter"] = {
 ["armorTypes"] = {
 },
@@ -28,6 +19,15 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["enabled"] = false,
 ["classOnly"] = false,
+},
+["trackedDungeons"] = {
+},
+["rpgOwner"] = {
+["class"] = "WARRIOR",
+["race"] = "Tauren",
+["faction"] = "Horde",
+},
+["trackerSlots"] = {
 },
 ["arrowDone"] = {
 },

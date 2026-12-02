@@ -4,19 +4,24 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["favouriteItems"] = {
 },
+["arrowChains"] = {
+},
 ["trackedDungeons"] = {
 },
-["trackerSlots"] = {
+["rpgOwner"] = {
+["class"] = "ROGUE",
+["race"] = "Skyborne",
+["faction"] = "Horde",
 },
-["arrowChains"] = {
+["trackerSlots"] = {
 },
 ["arrowDone"] = {
 },
 ["hearthSpot"] = {
-["y"] = 0.4329326748847961,
+["y"] = 0.727271318435669,
 ["mapID"] = 2521,
-["name"] = "Shen'dar Village",
-["x"] = 0.4305994510650635,
+["name"] = "Valanaar",
+["x"] = 0.6216968297958374,
 ["v"] = 2,
 },
 ["runTracker"] = {

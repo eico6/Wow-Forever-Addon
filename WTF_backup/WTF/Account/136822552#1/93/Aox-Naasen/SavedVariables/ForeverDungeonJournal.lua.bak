@@ -4,11 +4,16 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["favouriteItems"] = {
 },
+["rpgQuests"] = {
+},
 ["trackedDungeons"] = {
 },
-["trackerSlots"] = {
+["rpgOwner"] = {
+["class"] = "WARRIOR",
+["race"] = "Tauren",
+["faction"] = "Horde",
 },
-["rpgQuests"] = {
+["trackerSlots"] = {
 },
 ["arrowDone"] = {
 },

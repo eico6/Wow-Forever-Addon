@@ -1,4 +1,4 @@
-SET cameraDistanceMaxZoomFactor "2"
+SET cameraDistanceMaxZoomFactor "3.4"
 SET showTimestamps "%H:%M "
 SET playerIdentityDefaultChoices "v21###$##%h##%h##%h##%h"
 SET nameplateShowEnemies "1"
