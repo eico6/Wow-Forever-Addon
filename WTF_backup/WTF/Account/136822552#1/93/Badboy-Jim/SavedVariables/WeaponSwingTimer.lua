@@ -1,0 +1,41 @@
+
+character_core_settings = {
+["welcome_message"] = false,
+}
+character_player_settings = {
+["ooc_alpha"] = 0,
+["show_left_text"] = false,
+["y_offset"] = -159,
+["queued_g"] = 0.686274528503418,
+["height"] = 8,
+["show_right_text"] = false,
+["show_border"] = true,
+["main_g"] = 0.615686297416687,
+["width"] = 160,
+["queued_b"] = 0.1843137294054031,
+["main_b"] = 0.8039215803146362,
+["is_locked"] = true,
+["show_offhand"] = false,
+["main_r"] = 0.2078431397676468,
+}
+character_target_settings = {
+["ooc_alpha"] = 0,
+["show_left_text"] = false,
+["y_offset"] = -178,
+["height"] = 8,
+["show_right_text"] = false,
+["show_border"] = true,
+["show_offhand"] = false,
+["main_g"] = 0.294117659330368,
+["width"] = 160,
+["main_b"] = 0.07058823853731155,
+["is_locked"] = true,
+["main_r"] = 0.800000011920929,
+}
+character_hunter_settings = {
+["enabled"] = false,
+["is_locked"] = true,
+}
+character_castbar_settings = {
+["is_locked"] = true,
+}

@@ -31,9 +31,8 @@ _detalhes_database = {
 ["_ActorTable"] = {
 },
 },
-["raid_roster"] = {
-},
-["CombatStartedAt"] = 7315.197,
+["boss_hp"] = 1,
+["CombatStartedAt"] = 12070.922,
 ["tempo_start"] = 557701.541,
 ["last_events_tables"] = {
 },
@@ -44,8 +43,7 @@ _detalhes_database = {
 ["cleu_events"] = {
 ["n"] = 1,
 },
-["playerTalents"] = {
-},
+["playing_solo"] = true,
 ["totals"] = {
 0,
 0,
@@ -103,8 +101,8 @@ _detalhes_database = {
 ["enemy"] = "Unknown",
 ["trinketProcs"] = {
 },
-["TotalElapsedCombatTime"] = 69.30299999999988,
-["CombatEndedAt"] = 7384.5,
+["TotalElapsedCombatTime"] = 13.36499999999978,
+["CombatEndedAt"] = 12084.287,
 ["aura_timeline"] = {
 },
 ["compressed_charts"] = {
@@ -118,7 +116,8 @@ _detalhes_database = {
 ["is_challenge"] = false,
 ["spells_cast_timeline"] = {
 },
-["boss_hp"] = 1,
+["raid_roster"] = {
+},
 ["combat_counter"] = 24,
 ["player_last_events"] = {
 },
@@ -143,19 +142,20 @@ _detalhes_database = {
 ["start_time"] = 0,
 ["TimeData"] = {
 },
-["playing_solo"] = true,
+["playerTalents"] = {
+},
 },
 },
 },
 ["apocalypse_savedsegments"] = {
 },
 ["ocd_tracker"] = {
-["show_title"] = true,
+["enabled"] = false,
 ["current_cooldowns"] = {
 },
 ["lines_per_column"] = 12,
 ["group_frames"] = true,
-["show_options"] = false,
+["width"] = 120,
 ["frames"] = {
 ["defensive-raid"] = {
 },
@@ -170,11 +170,12 @@ _detalhes_database = {
 ["defensive-personal"] = {
 },
 },
-["width"] = 120,
+["show_options"] = false,
 ["ignored_cooldowns"] = {
 },
+["cooldowns"] = {
+},
 ["height"] = 18,
-["framme_locked"] = false,
 ["own_frame"] = {
 ["defensive-raid"] = false,
 ["ofensive"] = false,
@@ -182,13 +183,12 @@ _detalhes_database = {
 ["utility"] = false,
 ["defensive-personal"] = false,
 },
-["cooldowns"] = {
-},
+["framme_locked"] = false,
 ["show_conditions"] = {
 ["only_inside_instance"] = true,
 ["only_in_group"] = true,
 },
-["enabled"] = false,
+["show_title"] = true,
 ["filters"] = {
 ["itemutil"] = false,
 ["itempower"] = false,
@@ -209,15 +209,11 @@ _detalhes_database = {
 },
 ["arena_data_compressed"] = {
 },
-["character_data"] = {
-["logons"] = 24,
+["mythic_plus_log"] = {
 },
 ["arena_data_index_selected"] = 1,
-["coach"] = {
-["enabled"] = false,
-["welcome_panel_pos"] = {
-},
-["last_coach_name"] = false,
+["character_data"] = {
+["logons"] = 25,
 },
 ["local_instances_config"] = {
 {
@@ -255,9 +251,16 @@ _detalhes_database = {
 },
 },
 },
-["cached_roles"] = {
+["announce_damagerecord"] = {
+["enabled"] = true,
+["channel"] = "SELF",
 },
-["on_death_menu"] = false,
+["coach"] = {
+["enabled"] = false,
+["welcome_panel_pos"] = {
+},
+["last_coach_name"] = false,
+},
 ["announce_firsthit"] = {
 ["enabled"] = true,
 ["channel"] = "SELF",
@@ -266,10 +269,10 @@ _detalhes_database = {
 ["data_harvest_for_charsts"] = {
 ["players"] = {
 {
-["playerKey"] = "total",
-["combatObjectContainer"] = 1,
 ["name"] = "Damage of Each Individual Player",
 ["playerOnly"] = true,
+["playerKey"] = "total",
+["combatObjectContainer"] = 1,
 },
 },
 ["totals"] = {
@@ -289,39 +292,375 @@ _detalhes_database = {
 },
 ["last_instance_time"] = 0,
 ["active_profile"] = "EKTA",
-["last_day"] = "02",
-["last_realversion"] = 172,
+["last_day"] = "03",
+["on_death_menu"] = false,
 ["benchmark_db"] = {
 ["frame"] = {
 },
 },
-["announce_prepots"] = {
-["enabled"] = false,
-["channel"] = "SELF",
-["reverse"] = false,
-},
-["arena_data_headers"] = {
+["ignore_nicktag"] = false,
+["apocalypes_info"] = {
 },
 ["combat_log"] = {
 ["inverse_deathlog_overalldata"] = false,
-["merge_gemstones_1007"] = false,
 ["track_hunter_frenzy"] = false,
+["merge_gemstones_1007"] = false,
 ["merge_critical_heals"] = false,
 ["inverse_deathlog_raid"] = false,
 ["calc_evoker_damage"] = true,
 ["evoker_show_realtimedps"] = false,
 ["inverse_deathlog_mplus"] = false,
 },
-["cached_talents"] = {
+["damage_meter_sessions"] = {
+[83] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796252044,
+["sessionId"] = 83,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:54:04",
+["startUnixTime"] = 1796252031,
+["endTime"] = 11549.981,
+["sessionName"] = "Venture Co. Worker",
+["startDate"] = "23:53:51",
+["startTime"] = 11537.253,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Worker83",
+},
+[85] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796252130,
+["sessionId"] = 85,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:55:30",
+["startUnixTime"] = 1796252119,
+["endTime"] = 11636.276,
+["sessionName"] = "Venture Co. Supervisor",
+["startDate"] = "23:55:19",
+["startTime"] = 11625.424,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Supervisor85",
+},
+[87] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796252174,
+["sessionId"] = 87,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:56:14",
+["startUnixTime"] = 1796252158,
+["endTime"] = 11680.476,
+["sessionName"] = "Venture Co. Worker",
+["startDate"] = "23:55:58",
+["startTime"] = 11664.752,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Worker87",
+},
+[89] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796252243,
+["sessionId"] = 89,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:57:23",
+["startUnixTime"] = 1796252228,
+["endTime"] = 11749.135,
+["sessionName"] = "Venture Co. Worker",
+["startDate"] = "23:57:08",
+["startTime"] = 11733.944,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Worker89",
+},
+[91] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796252448,
+["sessionId"] = 91,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "00:00:48",
+["startUnixTime"] = 1796252430,
+["endTime"] = 11954.406,
+["sessionName"] = "Venture Co. Worker",
+["startDate"] = "00:00:30",
+["startTime"] = 11936.31,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Worker91",
+},
+[93] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796252540,
+["sessionId"] = 93,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "00:02:20",
+["startUnixTime"] = 1796252512,
+["endTime"] = 12046.106,
+["sessionName"] = "Venture Co. Worker",
+["startDate"] = "00:01:52",
+["startTime"] = 12017.81,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Worker93",
+},
+[95] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796252578,
+["sessionId"] = 95,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "00:02:58",
+["startUnixTime"] = 1796252565,
+["endTime"] = 12084.588,
+["sessionName"] = "Venture Co. Worker",
+["startDate"] = "00:02:45",
+["startTime"] = 12071.319,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Worker95",
+},
+[76] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796251187,
+["sessionId"] = 76,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:39:47",
+["startUnixTime"] = 1796251176,
+["endTime"] = 10692.996,
+["sessionName"] = "Flatland Cougar",
+["startDate"] = "23:39:36",
+["startTime"] = 10682.209,
+["alreadyAdded"] = false,
+["detailsId"] = "Flatland Cougar76",
+},
+[78] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796251711,
+["sessionId"] = 78,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:48:31",
+["startUnixTime"] = 1796251689,
+["endTime"] = 11216.924,
+["sessionName"] = "Venture Co. Worker",
+["startDate"] = "23:48:09",
+["startTime"] = 11195.758,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Worker78",
+},
+[80] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796251897,
+["sessionId"] = 80,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:51:37",
+["startUnixTime"] = 1796251884,
+["endTime"] = 11403.579,
+["sessionName"] = "Venture Co. Worker",
+["startDate"] = "23:51:24",
+["startTime"] = 11390.383,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Worker80",
+},
+[82] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796252019,
+["sessionId"] = 82,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:53:39",
+["startUnixTime"] = 1796251981,
+["endTime"] = 11525.234,
+["sessionName"] = "Venture Co. Worker",
+["startDate"] = "23:53:01",
+["startTime"] = 11487.135,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Worker82",
+},
+[84] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796252092,
+["sessionId"] = 84,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:54:52",
+["startUnixTime"] = 1796252074,
+["endTime"] = 11598.212,
+["sessionName"] = "Venture Co. Supervisor",
+["startDate"] = "23:54:34",
+["startTime"] = 11580.576,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Supervisor84",
+},
+[86] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796252152,
+["sessionId"] = 86,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:55:52",
+["startUnixTime"] = 1796252134,
+["endTime"] = 11658.16,
+["sessionName"] = "Supervisor Fizsprocket",
+["startDate"] = "23:55:34",
+["startTime"] = 11640.72,
+["alreadyAdded"] = false,
+["detailsId"] = "Supervisor Fizsprocket86",
+},
+[88] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796252211,
+["sessionId"] = 88,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:56:51",
+["startUnixTime"] = 1796252197,
+["endTime"] = 11717.437,
+["sessionName"] = "Venture Co. Supervisor",
+["startDate"] = "23:56:37",
+["startTime"] = 11703.717,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Supervisor88",
+},
+[90] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796252371,
+["sessionId"] = 90,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:59:31",
+["startUnixTime"] = 1796252329,
+["endTime"] = 11876.962,
+["sessionName"] = "Venture Co. Supervisor",
+["startDate"] = "23:58:49",
+["startTime"] = 11835.461,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Supervisor90",
+},
+[92] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796252472,
+["sessionId"] = 92,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "00:01:12",
+["startUnixTime"] = 1796252452,
+["endTime"] = 11978.733,
+["sessionName"] = "Venture Co. Supervisor",
+["startDate"] = "00:00:52",
+["startTime"] = 11958.636,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Supervisor92",
+},
+[94] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796252552,
+["sessionId"] = 94,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "00:02:32",
+["startUnixTime"] = 1796252547,
+["endTime"] = 12057.849,
+["sessionName"] = "Venture Co. Worker",
+["startDate"] = "00:02:27",
+["startTime"] = 12053.316,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Worker94",
+},
+[77] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796251528,
+["sessionId"] = 77,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:45:28",
+["startUnixTime"] = 1796251514,
+["endTime"] = 11034.171,
+["sessionName"] = "Venture Co. Worker",
+["startDate"] = "23:45:14",
+["startTime"] = 11020.188,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Worker77",
+},
+[79] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796251849,
+["sessionId"] = 79,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:50:49",
+["startUnixTime"] = 1796251834,
+["endTime"] = 11355.683,
+["sessionName"] = "Venture Co. Worker",
+["startDate"] = "23:50:34",
+["startTime"] = 11340.364,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Worker79",
+},
+[81] = {
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796251932,
+["sessionId"] = 81,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "23:52:12",
+["startUnixTime"] = 1796251903,
+["endTime"] = 11438.451,
+["sessionName"] = "Venture Co. Worker",
+["startDate"] = "23:51:43",
+["startTime"] = 11409.321,
+["alreadyAdded"] = false,
+["detailsId"] = "Venture Co. Worker81",
+},
 },
 ["plugin_database"] = {
 ["DETAILS_PLUGIN_TINY_THREAT"] = {
 ["enabled"] = true,
 ["only_my_group"] = false,
 ["animate"] = false,
-["author"] = "Terciob",
+["disable_gouge"] = false,
 ["hide_pull_bar"] = false,
-["useclasscolors"] = false,
+["author"] = "Terciob",
 ["playercolor"] = {
 1,
 1,
@@ -335,7 +674,7 @@ _detalhes_database = {
 ["absolute_mode"] = false,
 ["show_party_pets"] = false,
 ["playSoundFile"] = "Details Threat Warning Volume 3",
-["disable_gouge"] = false,
+["useclasscolors"] = false,
 },
 ["DETAILS_PLUGIN_COMPARETWO_WINDOW"] = {
 ["enabled"] = true,
@@ -357,15 +696,15 @@ _detalhes_database = {
 ["tank_block_size"] = 150,
 ["bar_height"] = 24,
 ["tank_block_texture"] = "Details Serenity",
-["show_inc_bars"] = true,
-["tank_block_powerbar_size_height"] = 10,
-["tank_block_height"] = 40,
 ["tank_block_color"] = {
 0.074509,
 0.035294,
 0.035294,
 0.832845,
 },
+["tank_block_height"] = 40,
+["tank_block_powerbar_size_height"] = 10,
+["show_inc_bars"] = true,
 },
 ["DETAILS_PLUGIN_ENCOUNTER_DETAILS"] = {
 ["enabled"] = true,
@@ -375,11 +714,11 @@ _detalhes_database = {
 ["last_section_selected"] = "main",
 ["author"] = "Terciob",
 ["window_scale"] = 1,
-["encounter_timers_dbm"] = {
-},
+["hide_on_combat"] = false,
 ["show_icon"] = 5,
 ["opened"] = 0,
-["hide_on_combat"] = false,
+["encounter_timers_dbm"] = {
+},
 },
 ["DETAILS_PLUGIN_STREAM_OVERLAY"] = {
 ["use_square_mode"] = false,
@@ -390,42 +729,29 @@ _detalhes_database = {
 1,
 0.5,
 },
+["scale"] = 1,
 ["arrow_anchor_y"] = 0,
-["main_frame_size"] = {
-300,
-500.0000305175781,
-},
 ["minimap"] = {
 ["minimapPos"] = 135.6185878011813,
 ["radius"] = 160,
 ["hide"] = true,
 },
-["main_frame_locked"] = false,
+["row_height"] = 20,
 ["arrow_anchor_x"] = 0,
-["row_color"] = {
-0.1,
-0.1,
-0.1,
-0.4,
+["font_color"] = {
+1,
+1,
+1,
+1,
 },
 ["row_texture"] = "Details Serenity",
 ["square_grow_direction"] = "right",
-["per_second"] = {
-["enabled"] = false,
 ["point"] = "CENTER",
-["scale"] = 1,
-["font_shadow"] = true,
-["y"] = 0.0003662109375,
-["x"] = -3.0517578125e-05,
-["attribute_type"] = 1,
-["update_speed"] = 0.05,
-["size"] = 32,
-},
-["author"] = "Terciob",
+["main_frame_strata"] = "LOW",
 ["square_amount"] = 5,
 ["enabled"] = false,
 ["arrow_size"] = 10,
-["font_size"] = 10,
+["y"] = 0.00018310546875,
 ["row_spacement"] = 21,
 ["main_frame_color"] = {
 0,
@@ -433,43 +759,42 @@ _detalhes_database = {
 0,
 0.2,
 },
-["main_frame_strata"] = "LOW",
+["row_color"] = {
+0.1,
+0.1,
+0.1,
+0.4,
+},
 ["arrow_texture"] = "Interface\\CHATFRAME\\ChatFrameExpandArrow",
-["y"] = 0.00018310546875,
 ["use_spark"] = true,
+["per_second"] = {
+["enabled"] = false,
+["point"] = "CENTER",
+["scale"] = 1,
+["font_shadow"] = true,
+["y"] = 0.0003662109375,
+["x"] = -3.0517578125e-05,
+["size"] = 32,
+["update_speed"] = 0.05,
+["attribute_type"] = 1,
+},
 ["x"] = 0,
 ["font_face"] = "Friz Quadrata TT",
 ["square_size"] = 32,
-["point"] = "CENTER",
-["font_color"] = {
-1,
-1,
-1,
-1,
+["font_size"] = 10,
+["author"] = "Terciob",
+["main_frame_locked"] = false,
+["main_frame_size"] = {
+300,
+500.0000305175781,
 },
-["row_height"] = 20,
-["scale"] = 1,
 },
+},
+["cached_talents"] = {
 },
 ["nick_tag_cache"] = {
 ["nextreset"] = 1796591496,
 ["last_version"] = 16,
-},
-["auto_combatlog"] = false,
-["damage_meter_session_info"] = {
-},
-["mythic_plus_log"] = {
-},
-["apocalypse_hashes"] = {
-},
-["SoloTablesSaved"] = {
-["Mode"] = 1,
-},
-["last_version"] = "1.60.1 15450",
-["combat_id"] = 0,
-["savedStyles"] = {
-},
-["data_harvested_for_charts"] = {
 },
 ["mythic_dungeon_currentsaved"] = {
 ["dungeon_name"] = "",
@@ -482,6 +807,20 @@ _detalhes_database = {
 ["dungeon_zone_id"] = 0,
 ["previous_boss_killed_at"] = 0,
 },
+["data_harvested_for_charts"] = {
+},
+["apocalypse_hashes"] = {
+},
+["SoloTablesSaved"] = {
+["Mode"] = 1,
+},
+["last_version"] = "1.60.1 15450",
+["combat_id"] = 0,
+["savedStyles"] = {
+},
+["damage_meter_session_info"] = {
+},
+["auto_combatlog"] = false,
 ["announce_deaths"] = {
 ["enabled"] = false,
 ["last_hits"] = 1,
@@ -522,9 +861,7 @@ _detalhes_database = {
 },
 ["bossTimers"] = {
 },
-["cleu_events"] = {
-["n"] = 1,
-},
+["combat_counter"] = 23,
 ["playerTalents"] = {
 },
 ["totals"] = {
@@ -550,26 +887,7 @@ _detalhes_database = {
 ["frags_total"] = 0,
 ["voidzone_damage"] = 0,
 },
-["totals_grupo"] = {
-0,
-0,
-{
-0,
-[0] = 0,
-["alternatepower"] = 0,
-[3] = 0,
-[6] = 0,
-},
-{
-["buff_uptime"] = 0,
-["ress"] = 0,
-["cooldowns_defensive"] = 0,
-["dispell"] = 0,
-["interrupt"] = 0,
-["debuff_uptime"] = 0,
-["cc_break"] = 0,
-["dead"] = 0,
-},
+["player_last_events"] = {
 },
 ["frags_need_refresh"] = false,
 ["overall_refreshed"] = true,
@@ -591,19 +909,6 @@ _detalhes_database = {
 ["mapId"] = 1,
 ["raid_roster"] = {
 },
-["player_last_events"] = {
-},
-["is_challenge"] = false,
-["segments_added"] = {
-{
-["elapsed"] = 558018.474,
-["type"] = 0,
-["name"] = "Unknown",
-["clock"] = 0,
-},
-},
-["combat_counter"] = 23,
-["overall_enemy_name"] = "Unknown",
 ["PhaseData"] = {
 {
 1,
@@ -618,23 +923,60 @@ _detalhes_database = {
 ["damage"] = {
 },
 },
+["is_challenge"] = false,
+["spells_cast_timeline"] = {
+},
+["cleu_events"] = {
+["n"] = 1,
+},
+["overall_enemy_name"] = "Unknown",
+["totals_grupo"] = {
+0,
+0,
+{
+0,
+[0] = 0,
+["alternatepower"] = 0,
+[3] = 0,
+[6] = 0,
+},
+{
+["buff_uptime"] = 0,
+["ress"] = 0,
+["cooldowns_defensive"] = 0,
+["dispell"] = 0,
+["interrupt"] = 0,
+["debuff_uptime"] = 0,
+["cc_break"] = 0,
+["dead"] = 0,
+},
+},
 ["frags"] = {
 },
 ["start_time"] = 0,
 ["TimeData"] = {
 },
-["spells_cast_timeline"] = {
+["segments_added"] = {
+{
+["elapsed"] = 558018.474,
+["type"] = 0,
+["name"] = "Unknown",
+["clock"] = 0,
 },
 },
-["damage_meter_sessions"] = {
 },
-["apocalypes_info"] = {
+["announce_prepots"] = {
+["enabled"] = false,
+["channel"] = "SELF",
+["reverse"] = false,
 },
-["ignore_nicktag"] = false,
+["arena_data_headers"] = {
+},
+["last_realversion"] = 172,
 ["announce_cooldowns"] = {
+["enabled"] = false,
 ["ignored_cooldowns"] = {
 },
-["enabled"] = false,
 ["custom"] = "",
 ["channel"] = "RAID",
 },
@@ -642,11 +984,8 @@ _detalhes_database = {
 ["last_difficulty"] = 15,
 ["last_raid"] = "",
 },
-["announce_damagerecord"] = {
-["enabled"] = true,
-["channel"] = "SELF",
+["cached_roles"] = {
 },
 ["cached_specs"] = {
-["Player-6855-074BB96F"] = 1491,
 },
 }

@@ -91,4 +91,6 @@ CHATTYNATOR_COMMAND_HISTORY = {
 "/wave",
 "/s yay",
 "/reload",
+"/s ty",
+"/s thank you sir",
 }

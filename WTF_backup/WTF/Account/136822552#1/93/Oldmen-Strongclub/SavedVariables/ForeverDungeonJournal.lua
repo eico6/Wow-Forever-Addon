@@ -8,9 +8,28 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["trackerSlots"] = {
 },
+["rpgOwner"] = {
+["class"] = "MAGE",
+["race"] = "Human",
+["faction"] = "Alliance",
+},
 ["arrowDone"] = {
 },
-["arrowChains"] = {
+["lootFilter"] = {
+["enabled"] = false,
+["stats"] = {
+},
+["weaponTypes"] = {
+},
+["schools"] = {
+},
+["matchAll"] = true,
+["resists"] = {
+},
+["armorTypes"] = {
+},
+["classOnly"] = false,
+["recipes"] = false,
 },
 ["rpgQuests"] = {
 },
@@ -26,20 +45,6 @@ ForeverDungeonJournalCharacterDB = {
 ["runs"] = {
 },
 },
-["lootFilter"] = {
-["enabled"] = false,
-["stats"] = {
-},
-["weaponTypes"] = {
-},
-["schools"] = {
-},
-["matchAll"] = true,
-["resists"] = {
-},
-["recipes"] = false,
-["classOnly"] = false,
-["armorTypes"] = {
-},
+["arrowChains"] = {
 },
 }
