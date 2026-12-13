@@ -13,6 +13,8 @@ Bagnon_Sets = {
 },
 ["point"] = "BOTTOMRIGHT",
 ["scale"] = 1,
+["breaks"] = {
+},
 ["borderColor"] = {
 },
 ["sidebar"] = false,
@@ -29,7 +31,7 @@ Bagnon_Sets = {
 ["itemScale"] = 1,
 ["y"] = 219.5962982177734,
 ["bagBreak"] = 0,
-["x"] = -209.1933826158211,
+["x"] = -210.8094714830086,
 ["search"] = false,
 ["broker"] = false,
 ["reverseSlots"] = false,
@@ -43,8 +45,6 @@ Bagnon_Sets = {
 ["spacing"] = 2,
 },
 ["vault"] = {
-["color"] = {
-},
 ["rules"] = {
 ["sidebar"] = {
 "all",
@@ -55,9 +55,13 @@ Bagnon_Sets = {
 "miscellaneous",
 },
 },
+["borderColor"] = {
+},
+["color"] = {
+},
 ["activeRules"] = {
 },
-["borderColor"] = {
+["breaks"] = {
 },
 },
 ["guild"] = {
@@ -77,12 +81,14 @@ Bagnon_Sets = {
 },
 ["color"] = {
 },
+["x"] = 754.343505859375,
 ["activeRules"] = {
 },
-["x"] = 754.343505859375,
+["breaks"] = {
+},
 },
 ["bank"] = {
-["y"] = -532.3181241458472,
+["search"] = true,
 ["rules"] = {
 ["sidebar"] = {
 "all",
@@ -93,14 +99,24 @@ Bagnon_Sets = {
 "miscellaneous",
 },
 },
-["point"] = "TOPLEFT",
-["borderColor"] = {
-},
+["point"] = "TOPRIGHT",
+["bagToggle"] = false,
 ["color"] = {
 },
+["borderColor"] = {
+},
+["alpha"] = 1,
+["breaks"] = {
+},
+["y"] = -419.5704434817847,
+["x"] = -695.3835681626961,
+["sort"] = true,
+["broker"] = false,
+["options"] = false,
+["skin"] = "Bagnonium",
 ["activeRules"] = {
 },
-["x"] = 95.00000762939453,
+["money"] = false,
 },
 },
 ["countGuild"] = false,
@@ -113,15 +129,15 @@ Bagnon_Sets = {
 },
 ["soul"] = {
 },
-["reagent"] = {
+["fridge"] = {
 },
 ["mine"] = {
 },
 ["engineer"] = {
 },
-["inscribe"] = {
+["leather"] = {
 },
-["fridge"] = {
+["reagent"] = {
 },
 ["gem"] = {
 },
@@ -129,7 +145,7 @@ Bagnon_Sets = {
 },
 ["tackle"] = {
 },
-["leather"] = {
+["inscribe"] = {
 },
 ["normal"] = {
 },
@@ -140,6 +156,7 @@ Bagnon_Sets = {
 ["profiles"] = {
 },
 ["countItems"] = false,
+["depositAccount"] = true,
 ["slotBackground"] = 2,
 ["customRules"] = {
 },

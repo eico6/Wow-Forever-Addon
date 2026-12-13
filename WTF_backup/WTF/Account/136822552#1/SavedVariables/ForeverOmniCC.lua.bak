@@ -4,9 +4,11 @@ ForeverOmniCCDB = {
 ["NAV_THEMES"] = true,
 },
 ["chars"] = {
+["Badboy - ?"] = "Default",
+["Eivind - ?"] = "Default",
 ["Oldmen - ?"] = "Default",
-["Baby - ?"] = "Default",
 ["Aox - ?"] = "Default",
+["Baby - ?"] = "Default",
 },
 ["minimap"] = {
 ["hide"] = true,
@@ -19,9 +21,47 @@ ForeverOmniCCDB = {
 ["combatOnly"] = true,
 ["glow"] = true,
 ["scale"] = 1,
+["opacity"] = 0.8,
+["overlay"] = true,
 ["spells"] = {
 ["WARRIOR"] = {
+["Taunt"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Charge"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Shield Bash"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Disarm"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Intimidating Shout"] = {
+["screen"] = false,
+["glow"] = false,
+},
 ["Thunder Clap"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Revenge"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Slam"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Victory Rush"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Overpower"] = {
 ["screen"] = false,
 ["glow"] = false,
 },
@@ -29,7 +69,7 @@ ForeverOmniCCDB = {
 ["screen"] = false,
 ["glow"] = false,
 },
-["Charge"] = {
+["Mocking Blow"] = {
 ["screen"] = false,
 ["glow"] = false,
 },
@@ -41,8 +81,6 @@ ForeverOmniCCDB = {
 },
 },
 },
-["overlay"] = true,
-["opacity"] = 0.8,
 },
 ["debuffs"] = {
 ["enabled"] = false,
@@ -116,16 +154,16 @@ ForeverOmniCCDB = {
 ["swipe"] = true,
 ["zones"] = {
 },
-["tenths"] = 2,
+["tenths"] = 0,
 ["soon"] = 5,
 ["finishMin"] = 10,
 ["swipeOpacity"] = 1,
 ["controlNumbers"] = true,
 ["font"] = "default",
-["colors"] = true,
+["bling"] = true,
 ["y"] = 0,
 ["x"] = 0,
-["bling"] = true,
+["colors"] = true,
 ["anchor"] = "CENTER",
 ["fit"] = true,
 ["outline"] = "thin",

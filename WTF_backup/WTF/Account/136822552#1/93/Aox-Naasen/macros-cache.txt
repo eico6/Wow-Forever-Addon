@@ -4,3 +4,13 @@ VER 3 0100000000000001 " " "134400"
 /cast Battle Stance
 /cast Charge
 END
+VER 3 0100000000000003 "2H" "134400"
+#showtooltip
+/equipslot 16 item:4964
+END
+VER 3 0100000000000002 "swap" "134400"
+#showtooltip
+/equipslot [noequipped:Shields] 16 item:2075
+/equipslot [noequipped:Shields] 17 item:286740
+/equip [equipped:Shields] item:4964
+END

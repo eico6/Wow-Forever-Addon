@@ -1,6 +1,6 @@
 
 ForeverAurasSaved = {
-["totemSpells"] = {
+["dynamicIconCache"] = {
 },
 ["editor_tab_spaces"] = 4,
 ["displays"] = {
@@ -30,8 +30,11 @@ ForeverAurasSaved = {
 {
 ["trigger"] = {
 ["type"] = "secretAura",
-["useExactSpellId"] = true,
-["subeventSuffix"] = "_CAST_START",
+["auraRankSpellIDs"] = {
+"Battle Shout",
+},
+["auraspellids"] = {
+},
 ["auraTracking"] = "native",
 ["auraReadableSettings"] = {
 ["debuffType"] = "HELPFUL",
@@ -39,15 +42,12 @@ ForeverAurasSaved = {
 ["event"] = "Health",
 ["unit"] = "player",
 ["secretUseRankSpellIDs"] = true,
-["auraspellids"] = {
-},
+["subeventSuffix"] = "_CAST_START",
 ["spellIds"] = {
 },
 ["names"] = {
 },
-["auraRankSpellIDs"] = {
-"Battle Shout",
-},
+["useExactSpellId"] = true,
 ["subeventPrefix"] = "SPELL",
 ["secretUseSpellIDs"] = false,
 ["debuffType"] = "HELPFUL",
@@ -119,8 +119,8 @@ ForeverAurasSaved = {
 ["text_shadowYOffset"] = 0,
 ["text_text_format_p_time_format"] = -3,
 ["text_wordWrap"] = "WordWrap",
-["text_fontType"] = "OUTLINE",
 ["text_visible"] = true,
+["text_fontType"] = "OUTLINE",
 ["text_anchorYOffset"] = 9,
 ["anchor_point"] = "CENTER",
 ["text_fontSize"] = 12,
@@ -311,16 +311,16 @@ ForeverAurasSaved = {
 ["selfPoint"] = "CENTER",
 ["blizzardFlowSpacing"] = 4,
 ["blizzardFlowGrowth"] = "RIGHT",
-["alpha"] = 1,
+["frameStrata"] = 1,
 ["id"] = "Buffs",
 ["config"] = {
 },
-["frameStrata"] = 1,
+["alpha"] = 1,
 ["anchorFrameType"] = "SELECTFRAME",
 ["authorOptions"] = {
 },
-["uid"] = "LnUrzxZM7nu",
 ["borderInset"] = 1,
+["uid"] = "LnUrzxZM7nu",
 ["borderOffset"] = 4,
 ["conditions"] = {
 },
@@ -366,7 +366,26 @@ ForeverAurasSaved = {
 },
 },
 ["internalVersion"] = 93,
-["selfPoint"] = "CENTER",
+["animation"] = {
+["start"] = {
+["type"] = "none",
+["easeStrength"] = 3,
+["duration_type"] = "seconds",
+["easeType"] = "none",
+},
+["main"] = {
+["type"] = "none",
+["easeStrength"] = 3,
+["duration_type"] = "seconds",
+["easeType"] = "none",
+},
+["finish"] = {
+["type"] = "none",
+["easeStrength"] = 3,
+["duration_type"] = "seconds",
+["easeType"] = "none",
+},
+},
 ["subRegions"] = {
 },
 ["load"] = {
@@ -400,29 +419,10 @@ ForeverAurasSaved = {
 ["borderSize"] = 2,
 ["borderOffset"] = 4,
 ["borderInset"] = 1,
-["animation"] = {
-["start"] = {
-["type"] = "none",
-["easeStrength"] = 3,
-["duration_type"] = "seconds",
-["easeType"] = "none",
-},
-["main"] = {
-["type"] = "none",
-["easeStrength"] = 3,
-["duration_type"] = "seconds",
-["easeType"] = "none",
-},
-["finish"] = {
-["type"] = "none",
-["easeStrength"] = 3,
-["duration_type"] = "seconds",
-["easeType"] = "none",
-},
-},
+["selfPoint"] = "CENTER",
 ["id"] = "WARRIOR",
 ["xOffset"] = 0,
-["frameStrata"] = 1,
+["alpha"] = 1,
 ["anchorFrameType"] = "SCREEN",
 ["config"] = {
 },
@@ -438,10 +438,10 @@ ForeverAurasSaved = {
 },
 ["information"] = {
 },
-["alpha"] = 1,
+["frameStrata"] = 1,
 },
 },
-["dynamicIconCache"] = {
+["totemSpells"] = {
 },
 ["login_squelch_time"] = 10,
 ["lastArchiveClear"] = 1794684060,
@@ -449,15 +449,15 @@ ForeverAurasSaved = {
 ["minimapPos"] = 204.7091480695568,
 ["hide"] = true,
 },
-["lastUpgrade"] = 1795726819,
+["historyCutoff"] = 730,
 ["dbVersion"] = 93,
 ["migrationCutoff"] = 730,
-["registered"] = {
+["features"] = {
 },
 ["editor_font_size"] = 12,
-["historyCutoff"] = 730,
+["lastUpgrade"] = 1795726819,
 ["totemNames"] = {
 },
-["features"] = {
+["registered"] = {
 },
 }

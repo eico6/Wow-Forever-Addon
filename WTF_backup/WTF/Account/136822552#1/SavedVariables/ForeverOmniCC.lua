@@ -8,8 +8,6 @@ ForeverOmniCCDB = {
 ["alerts"] = {
 ["enabled"] = false,
 ["combatOnly"] = true,
-["opacity"] = 0.8,
-["scale"] = 1,
 ["spells"] = {
 ["ROGUE"] = {
 ["Gouge"] = {
@@ -18,11 +16,7 @@ ForeverOmniCCDB = {
 },
 },
 ["WARRIOR"] = {
-["Thunder Clap"] = {
-["screen"] = false,
-["glow"] = false,
-},
-["War Stomp"] = {
+["Taunt"] = {
 ["screen"] = false,
 ["glow"] = false,
 },
@@ -30,8 +24,50 @@ ForeverOmniCCDB = {
 ["screen"] = false,
 ["glow"] = false,
 },
+["Shield Bash"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Disarm"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Intimidating Shout"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Thunder Clap"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Revenge"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Slam"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Overpower"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Victory Rush"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["War Stomp"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Mocking Blow"] = {
+["screen"] = false,
+["glow"] = false,
 },
 },
+},
+["scale"] = 1,
+["opacity"] = 0.8,
 ["overlay"] = true,
 ["glow"] = true,
 },
@@ -107,7 +143,7 @@ ForeverOmniCCDB = {
 ["swipe"] = true,
 ["zones"] = {
 },
-["tenths"] = 2,
+["tenths"] = 0,
 ["soon"] = 5,
 ["finishMin"] = 10,
 ["enabled"] = true,
@@ -116,9 +152,9 @@ ForeverOmniCCDB = {
 ["fit"] = true,
 ["y"] = 0,
 ["font"] = "default",
-["colors"] = true,
-["anchor"] = "CENTER",
 ["bling"] = true,
+["anchor"] = "CENTER",
+["colors"] = true,
 ["x"] = 0,
 ["swipeOpacity"] = 1,
 ["finish"] = "shine",
@@ -159,6 +195,7 @@ ForeverOmniCCDB = {
 ["language"] = "en",
 ["chars"] = {
 ["Badboy - ?"] = "Default",
+["Eivind - ?"] = "Default",
 ["Oldmen - ?"] = "Default",
 ["Aox - ?"] = "Default",
 ["Baby - ?"] = "Default",

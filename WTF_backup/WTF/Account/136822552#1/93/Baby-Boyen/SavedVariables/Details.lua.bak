@@ -33,9 +33,8 @@ _detalhes_database = {
 ["show_options"] = false,
 ["ignored_cooldowns"] = {
 },
-["cooldowns"] = {
-},
 ["height"] = 18,
+["framme_locked"] = false,
 ["own_frame"] = {
 ["defensive-raid"] = false,
 ["ofensive"] = false,
@@ -43,7 +42,8 @@ _detalhes_database = {
 ["utility"] = false,
 ["defensive-personal"] = false,
 },
-["framme_locked"] = false,
+["cooldowns"] = {
+},
 ["show_conditions"] = {
 ["only_inside_instance"] = true,
 ["only_in_group"] = true,
@@ -61,7 +61,7 @@ _detalhes_database = {
 ["utility"] = false,
 },
 },
-["combat_counter"] = 26,
+["combat_counter"] = 30,
 ["player_stats"] = {
 },
 ["force_font_outline"] = "",
@@ -69,16 +69,479 @@ _detalhes_database = {
 },
 ["arena_data_compressed"] = {
 },
+["ignore_nicktag"] = false,
+["arena_data_index_selected"] = 1,
+["coach"] = {
+["enabled"] = false,
+["welcome_panel_pos"] = {
+},
+["last_coach_name"] = false,
+},
+["on_death_menu"] = false,
 ["announce_damagerecord"] = {
 ["enabled"] = true,
 ["channel"] = "SELF",
 },
-["arena_data_index_selected"] = 1,
 ["damage_meter_sessions"] = {
+{
+["playerCasts"] = {
 },
-["on_death_menu"] = false,
-["auto_combatlog"] = false,
-["damage_meter_session_info"] = {
+["endUnixTime"] = 1796465940,
+["sessionId"] = 1,
+["added"] = false,
+["playerAuras"] = {
+},
+["sessionName"] = "Skyhopper",
+["startUnixTime"] = 1796465915,
+["endDate"] = "11:19:00",
+["endTime"] = 225464.631,
+["startDate"] = "11:18:35",
+["startTime"] = 225439.023,
+["alreadyAdded"] = false,
+["detailsId"] = "Skyhopper1",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796465943,
+["sessionId"] = 2,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:19:03",
+["startUnixTime"] = 1796465940,
+["endTime"] = 225467.454,
+["sessionName"] = "Skyhopper",
+["startDate"] = "11:19:00",
+["startTime"] = 225464.631,
+["alreadyAdded"] = false,
+["detailsId"] = "Skyhopper2",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796465971,
+["sessionId"] = 3,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:19:31",
+["startUnixTime"] = 1796465969,
+["endTime"] = 225495.007,
+["sessionName"] = "Skyhopper",
+["startDate"] = "11:19:29",
+["startTime"] = 225493.403,
+["alreadyAdded"] = false,
+["detailsId"] = "Skyhopper3",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466002,
+["sessionId"] = 4,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:20:02",
+["startUnixTime"] = 1796465994,
+["endTime"] = 225526.584,
+["sessionName"] = "Ornery Galestrider",
+["startDate"] = "11:19:54",
+["startTime"] = 225517.919,
+["alreadyAdded"] = false,
+["detailsId"] = "Ornery Galestrider4",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466020,
+["sessionId"] = 5,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:20:20",
+["startUnixTime"] = 1796466010,
+["endTime"] = 225543.948,
+["sessionName"] = "Ornery Galestrider",
+["startDate"] = "11:20:10",
+["startTime"] = 225534.658,
+["alreadyAdded"] = false,
+["detailsId"] = "Ornery Galestrider5",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466114,
+["sessionId"] = 6,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:21:54",
+["startUnixTime"] = 1796466078,
+["endTime"] = 225638.696,
+["sessionName"] = "Al'Aketh Assassin",
+["startDate"] = "11:21:18",
+["startTime"] = 225602.14,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Assassin6",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466162,
+["sessionId"] = 7,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:22:42",
+["startUnixTime"] = 1796466141,
+["endTime"] = 225686.425,
+["sessionName"] = "Al'Aketh Assassin",
+["startDate"] = "11:22:21",
+["startTime"] = 225665.831,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Assassin7",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466196,
+["sessionId"] = 8,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:23:16",
+["startUnixTime"] = 1796466179,
+["endTime"] = 225720.432,
+["sessionName"] = "Al'Aketh Assassin",
+["startDate"] = "11:22:59",
+["startTime"] = 225702.956,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Assassin8",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466216,
+["sessionId"] = 9,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:23:36",
+["startUnixTime"] = 1796466204,
+["endTime"] = 225740.594,
+["sessionName"] = "Al'Aketh Assassin",
+["startDate"] = "11:23:24",
+["startTime"] = 225728.23,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Assassin9",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466274,
+["sessionId"] = 10,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:24:34",
+["startUnixTime"] = 1796466263,
+["endTime"] = 225798.534,
+["sessionName"] = "Al'Aketh Assassin",
+["startDate"] = "11:24:23",
+["startTime"] = 225787.359,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Assassin10",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466493,
+["sessionId"] = 11,
+["added"] = false,
+["playerAuras"] = {
+},
+["sessionName"] = "Forest Sprite",
+["startUnixTime"] = 1796466483,
+["endDate"] = "11:28:13",
+["endTime"] = 226017.143,
+["startDate"] = "11:28:03",
+["startTime"] = 226007.301,
+["alreadyAdded"] = false,
+["detailsId"] = "Forest Sprite11",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466502,
+["sessionId"] = 12,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:28:22",
+["startUnixTime"] = 1796466493,
+["endTime"] = 226025.887,
+["sessionName"] = "Forest Sprite",
+["startDate"] = "11:28:13",
+["startTime"] = 226017.143,
+["alreadyAdded"] = false,
+["detailsId"] = "Forest Sprite12",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466519,
+["sessionId"] = 13,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:28:39",
+["startUnixTime"] = 1796466509,
+["endTime"] = 226042.901,
+["sessionName"] = "Shadowgale Shriekling",
+["startDate"] = "11:28:29",
+["startTime"] = 226032.91,
+["alreadyAdded"] = false,
+["detailsId"] = "Shadowgale Shriekling13",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466594,
+["sessionId"] = 14,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:29:54",
+["startUnixTime"] = 1796466580,
+["endTime"] = 226118.105,
+["sessionName"] = "Shadowgale Shriekling",
+["startDate"] = "11:29:40",
+["startTime"] = 226104.038,
+["alreadyAdded"] = false,
+["detailsId"] = "Shadowgale Shriekling14",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466624,
+["sessionId"] = 15,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:30:24",
+["startUnixTime"] = 1796466604,
+["endTime"] = 226148.04,
+["sessionName"] = "Al'Aketh Stormchaser",
+["startDate"] = "11:30:04",
+["startTime"] = 226128.711,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Stormchaser15",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466650,
+["sessionId"] = 16,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:30:50",
+["startUnixTime"] = 1796466642,
+["endTime"] = 226173.988,
+["sessionName"] = "Al'Aketh Footsoldier",
+["startDate"] = "11:30:42",
+["startTime"] = 226166.148,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Footsoldier16",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466695,
+["sessionId"] = 17,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:31:35",
+["startUnixTime"] = 1796466677,
+["endTime"] = 226219.391,
+["sessionName"] = "Al'Aketh Stormchaser",
+["startDate"] = "11:31:17",
+["startTime"] = 226200.883,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Stormchaser17",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796466995,
+["sessionId"] = 18,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:36:35",
+["startUnixTime"] = 1796466986,
+["endTime"] = 226519.523,
+["sessionName"] = "Al'Aketh Footsoldier",
+["startDate"] = "11:36:26",
+["startTime"] = 226510.725,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Footsoldier18",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796467045,
+["sessionId"] = 19,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:37:25",
+["startUnixTime"] = 1796467014,
+["endTime"] = 226569.355,
+["sessionName"] = "Al'Aketh Stormchaser",
+["startDate"] = "11:36:54",
+["startTime"] = 226538.795,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Stormchaser19",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796467066,
+["sessionId"] = 20,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:37:46",
+["startUnixTime"] = 1796467057,
+["endTime"] = 226590.005,
+["sessionName"] = "Al'Aketh Footsoldier",
+["startDate"] = "11:37:37",
+["startTime"] = 226581.105,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Footsoldier20",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796467116,
+["sessionId"] = 21,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:38:36",
+["startUnixTime"] = 1796467100,
+["endTime"] = 226640.629,
+["sessionName"] = "Commander Haalien",
+["startDate"] = "11:38:20",
+["startTime"] = 226624.258,
+["alreadyAdded"] = false,
+["detailsId"] = "Commander Haalien21",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796467217,
+["sessionId"] = 22,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:40:17",
+["startUnixTime"] = 1796467174,
+["endTime"] = 226741.148,
+["sessionName"] = "Al'Aketh Stormchaser",
+["startDate"] = "11:39:34",
+["startTime"] = 226698.653,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Stormchaser22",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796467243,
+["sessionId"] = 23,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:40:43",
+["startUnixTime"] = 1796467221,
+["endTime"] = 226767.344,
+["sessionName"] = "Al'Aketh Stormchaser",
+["startDate"] = "11:40:21",
+["startTime"] = 226745.569,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Stormchaser23",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796467252,
+["sessionId"] = 24,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:40:52",
+["startUnixTime"] = 1796467249,
+["endTime"] = 226776.336,
+["sessionName"] = "Al'Aketh Stormchaser",
+["startDate"] = "11:40:49",
+["startTime"] = 226773.563,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Stormchaser24",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796467318,
+["sessionId"] = 25,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:41:58",
+["startUnixTime"] = 1796467302,
+["endTime"] = 226842.814,
+["sessionName"] = "Al'Aketh Stormchaser",
+["startDate"] = "11:41:42",
+["startTime"] = 226826.539,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Stormchaser25",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796467343,
+["sessionId"] = 26,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:42:23",
+["startUnixTime"] = 1796467329,
+["endTime"] = 226867.514,
+["sessionName"] = "Al'Aketh Stormchaser",
+["startDate"] = "11:42:09",
+["startTime"] = 226852.951,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Stormchaser26",
+},
+{
+["playerCasts"] = {
+},
+["endUnixTime"] = 1796467398,
+["sessionId"] = 27,
+["added"] = false,
+["playerAuras"] = {
+},
+["endDate"] = "11:43:18",
+["startUnixTime"] = 1796467381,
+["endTime"] = 226922.865,
+["sessionName"] = "Al'Aketh Stormchaser",
+["startDate"] = "11:43:01",
+["startTime"] = 226905.747,
+["alreadyAdded"] = false,
+["detailsId"] = "Al'Aketh Stormchaser27",
+},
 },
 ["nick_tag_cache"] = {
 ["nextreset"] = 1797022811,
@@ -126,12 +589,12 @@ _detalhes_database = {
 ["dungeon_zone_id"] = 0,
 ["previous_boss_killed_at"] = 0,
 },
-["character_data"] = {
-["logons"] = 13,
-},
+["auto_combatlog"] = false,
 ["data_harvested_for_charts"] = {
 },
-["last_day"] = "30",
+["character_data"] = {
+["logons"] = 15,
+},
 ["apocalypes_info"] = {
 },
 ["combat_log"] = {
@@ -144,6 +607,10 @@ _detalhes_database = {
 ["evoker_show_realtimedps"] = false,
 ["inverse_deathlog_mplus"] = false,
 },
+["last_day"] = "05",
+["mythic_plus_log"] = {
+},
+["last_instance_time"] = 0,
 ["local_instances_config"] = {
 {
 ["modo"] = 2,
@@ -180,34 +647,28 @@ _detalhes_database = {
 },
 },
 },
-["mythic_plus_log"] = {
-},
-["announce_firsthit"] = {
-["enabled"] = true,
-["channel"] = "SELF",
-},
 ["plugin_database"] = {
 ["DETAILS_PLUGIN_TINY_THREAT"] = {
 ["enabled"] = true,
 ["only_my_group"] = false,
 ["animate"] = false,
-["disable_gouge"] = false,
+["updatespeed"] = 1,
 ["hide_pull_bar"] = false,
-["author"] = "Terciob",
+["useclasscolors"] = false,
 ["playercolor"] = {
 1,
 1,
 1,
 },
 ["usefocus"] = false,
-["updatespeed"] = 1,
+["disable_gouge"] = false,
 ["playSound"] = false,
 ["showamount"] = false,
 ["useplayercolor"] = false,
 ["absolute_mode"] = false,
 ["show_party_pets"] = false,
 ["playSoundFile"] = "Details Threat Warning Volume 3",
-["useclasscolors"] = false,
+["author"] = "Terciob",
 },
 ["DETAILS_PLUGIN_COMPARETWO_WINDOW"] = {
 ["enabled"] = true,
@@ -263,7 +724,10 @@ _detalhes_database = {
 0.5,
 },
 ["scale"] = 1,
-["arrow_anchor_y"] = 0,
+["main_frame_size"] = {
+300,
+500.0000305175781,
+},
 ["minimap"] = {
 ["minimapPos"] = 135.6185878011813,
 ["radius"] = 160,
@@ -284,7 +748,7 @@ _detalhes_database = {
 ["square_amount"] = 5,
 ["enabled"] = false,
 ["arrow_size"] = 10,
-["font_size"] = 10,
+["use_spark"] = true,
 ["row_spacement"] = 21,
 ["main_frame_color"] = {
 0,
@@ -292,13 +756,13 @@ _detalhes_database = {
 0,
 0.2,
 },
-["row_color"] = {
-0.1,
-0.1,
-0.1,
-0.4,
-},
+["author"] = "Terciob",
 ["arrow_texture"] = "Interface\\CHATFRAME\\ChatFrameExpandArrow",
+["font_size"] = 10,
+["y"] = 0.00018310546875,
+["x"] = 0,
+["font_face"] = "Friz Quadrata TT",
+["square_size"] = 32,
 ["per_second"] = {
 ["enabled"] = false,
 ["point"] = "CENTER",
@@ -310,26 +774,17 @@ _detalhes_database = {
 ["update_speed"] = 0.05,
 ["attribute_type"] = 1,
 },
-["use_spark"] = true,
-["x"] = 0,
-["font_face"] = "Friz Quadrata TT",
-["square_size"] = 32,
-["y"] = 0.00018310546875,
-["author"] = "Terciob",
-["main_frame_locked"] = false,
-["main_frame_size"] = {
-300,
-500.0000305175781,
+["row_color"] = {
+0.1,
+0.1,
+0.1,
+0.4,
 },
+["main_frame_locked"] = false,
+["arrow_anchor_y"] = 0,
 },
 },
 ["last_realversion"] = 172,
-["coach"] = {
-["enabled"] = false,
-["welcome_panel_pos"] = {
-},
-["last_coach_name"] = false,
-},
 ["apocalypse_hashes"] = {
 },
 ["SoloTablesSaved"] = {
@@ -339,8 +794,11 @@ _detalhes_database = {
 ["combat_id"] = 0,
 ["savedStyles"] = {
 },
-["ignore_nicktag"] = false,
 ["cached_talents"] = {
+},
+["announce_firsthit"] = {
+["enabled"] = true,
+["channel"] = "SELF",
 },
 ["announce_deaths"] = {
 ["enabled"] = false,
@@ -376,7 +834,7 @@ _detalhes_database = {
 },
 ["raid_roster"] = {
 },
-["tempo_start"] = 1810.143,
+["tempo_start"] = 225409.931,
 ["last_events_tables"] = {
 },
 ["alternate_power"] = {
@@ -473,14 +931,15 @@ _detalhes_database = {
 ["start_time"] = 0,
 ["TimeData"] = {
 },
-["combat_counter"] = 25,
-},
-["last_instance_time"] = 0,
-["arena_data_headers"] = {
+["combat_counter"] = 29,
 },
 ["benchmark_db"] = {
 ["frame"] = {
 },
+},
+["arena_data_headers"] = {
+},
+["damage_meter_session_info"] = {
 },
 ["announce_cooldowns"] = {
 ["enabled"] = false,
@@ -496,6 +955,5 @@ _detalhes_database = {
 ["cached_roles"] = {
 },
 ["cached_specs"] = {
-["Player-6855-08E68D3F"] = 1488,
 },
 }

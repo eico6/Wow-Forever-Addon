@@ -6,3 +6,5 @@ ForestActionBars: disabled
 EivindBars: enabled
 Bagnon_GuildBank: enabled
 Bagnon_Bank: enabled
+OpenMap: enabled
+ItemRackOptions: enabled

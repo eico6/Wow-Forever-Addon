@@ -4,3 +4,4 @@ ForeverAurasCompanion: enabled
 ForeverAurasArchive: enabled
 Bagnon_GuildBank: enabled
 Bagnon_Bank: enabled
+ItemRackOptions: enabled

@@ -94,4 +94,13 @@ CHATTYNATOR_COMMAND_HISTORY = {
 "/s ty",
 "/s thank you sir",
 "/p ty",
+"/reload",
+"/ws",
+"/reload",
+"/1 What activates warchief's blessing?",
+"/ws",
+"/sw",
+"/m",
+"/sw",
+"/m",
 }

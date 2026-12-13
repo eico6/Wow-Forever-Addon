@@ -3,7 +3,6 @@ VER 3 0000000000000001 " " "133052"
 /startattack
 END
 VER 3 0000000000000006 "EIV" "134400"
-- weapon swing timer kopier gamle setup
 - "click cast binding" nyttig for intervene/heals!
 END
 VER 3 0000000000000003 "focus" "3778340"
