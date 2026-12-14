@@ -13,6 +13,13 @@ X: -242
 Y: 19
 W: 12
 H: 12
+Frame: ForeverDungeonJournalFrame
+FrameLevel: 1
+Anchor: CENTER
+X: 54
+Y: 39
+W: 850
+H: 590
 Frame: SettingsPanel
 FrameLevel: 1
 Anchor: CENTER

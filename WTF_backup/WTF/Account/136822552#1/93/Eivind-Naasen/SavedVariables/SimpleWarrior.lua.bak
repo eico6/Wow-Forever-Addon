@@ -10,12 +10,12 @@ SimpleWarriorDB = {
 ["width"] = 120,
 ["y"] = -160,
 ["x"] = 0,
-["cursorSize"] = 7.8,
-["b"] = 0.5,
+["opacityVersion"] = 3,
+["minimalVersion"] = 1,
 ["iconSize"] = 25,
 ["barStyleVersion"] = 2,
-["minimalVersion"] = 1,
-["opacityVersion"] = 3,
+["b"] = 0.5,
+["cursorSize"] = 7.8,
 },
 ["general"] = {
 ["locked"] = false,
@@ -24,10 +24,12 @@ SimpleWarriorDB = {
 },
 ["weapons"] = {
 ["library"] = {
+["bash"] = "bash",
 ["swap"] = "swap",
 },
 ["libraryBodies"] = {
-["swap"] = "#showtooltip\n/equipslot [noequipped:Shields] 16 item:282639\n/equipslot [noequipped:Shields] 17 item:5443\n/equip [equipped:Shields] item:271217",
+["bash"] = "#showtooltip Shield Bash\n/equipslot 16 item:6323\n/equipslot 17 item:6320\n/cast Shield Bash",
+["swap"] = "#showtooltip\n/equipslot [noequipped:Shields] 16 item:6323\n/equipslot [noequipped:Shields] 17 item:6320\n/equip [equipped:Shields] item:271217",
 },
 ["libraryMigrated"] = true,
 ["sets"] = {
@@ -37,15 +39,17 @@ SimpleWarriorDB = {
 },
 {
 ["twoHand"] = false,
-["main"] = 282639,
-["off"] = 5443,
+["main"] = 6323,
+["off"] = 6320,
 },
 },
 ["managedMacros"] = {
+["bash"] = true,
 ["swap"] = true,
 },
 ["libraryTemplates"] = {
-["swap"] = "#showtooltip\n/equipslot [noequipped:Shields] 16 item:282639\n/equipslot [noequipped:Shields] 17 item:5443\n/equip [equipped:Shields] item:271217",
+["bash"] = "#showtooltip Shield Bash\n/equipslot 16 item:6323\n/equipslot 17 item:6320\n/cast Shield Bash",
+["swap"] = "#showtooltip\n/equipslot [noequipped:Shields] 16 item:6323\n/equipslot [noequipped:Shields] 17 item:6320\n/equip [equipped:Shields] item:271217",
 },
 },
 ["overpower"] = {
@@ -55,11 +59,11 @@ SimpleWarriorDB = {
 ["fade"] = true,
 ["y"] = 36,
 ["x"] = 0,
-["masque"] = true,
+["size"] = 0,
 ["specMode"] = "BOTH",
 ["layoutVersion"] = 3,
 ["shape"] = "FLAT",
-["size"] = 0,
+["masque"] = true,
 },
 ["minimap"] = {
 ["hidden"] = true,

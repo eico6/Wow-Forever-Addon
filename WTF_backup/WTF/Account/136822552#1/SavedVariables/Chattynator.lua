@@ -9,24 +9,26 @@ CHATTYNATOR_CONFIG = {
 ["shorten_format"] = "none",
 ["enable_message_fade"] = true,
 ["message_alignment"] = "left",
-["message_fade_time"] = 40,
+["message_fade_time"] = 55,
 ["locked"] = true,
 ["faded_alpha"] = 0,
 ["message_spacing"] = 0,
 ["message_font"] = "default",
+["hide_last_or_server_names"] = "none",
 ["edit_box_horizontal_offset"] = 0,
 ["debug"] = false,
 ["combat_log_migration"] = 1,
 ["item_icons"] = false,
+["applied_player_table_5"] = true,
 ["timestamp_on_right"] = false,
 ["force_tab_overflow"] = false,
-["applied_player_table_5"] = true,
-["hide_last_names"] = false,
 ["hide_last_names_2"] = "none",
 ["edit_box_height"] = 32,
+["show_timestamp_separator"] = false,
 ["copy_chat_line"] = false,
+["button_position"] = "outside_left",
 ["applied_message_ids"] = true,
-["remove_old_messages"] = true,
+["link_urls"] = true,
 ["chat_colors"] = {
 ["CHANNEL12"] = {
 ["b"] = 0.7529412508010864,
@@ -263,14 +265,14 @@ CHATTYNATOR_CONFIG = {
 ["g"] = 0.7529412508010864,
 ["r"] = 1,
 },
-["BG_SYSTEM_NEUTRAL"] = {
-["b"] = 0.03921568766236305,
-["g"] = 0.4705882668495178,
-["r"] = 1,
-},
 ["CHANNEL_Trade"] = {
 ["b"] = 0.7529412508010864,
 ["g"] = 0.7529412508010864,
+["r"] = 1,
+},
+["BG_SYSTEM_NEUTRAL"] = {
+["b"] = 0.03921568766236305,
+["g"] = 0.4705882668495178,
 ["r"] = 1,
 },
 ["FILTERED"] = {
@@ -353,8 +355,8 @@ CHATTYNATOR_CONFIG = {
 ["g"] = 0.7529412508010864,
 ["r"] = 1,
 },
-["ACHIEVEMENT"] = {
-["b"] = 0,
+["ARENA_POINTS"] = {
+["b"] = 1,
 ["g"] = 1,
 ["r"] = 1,
 },
@@ -373,15 +375,15 @@ CHATTYNATOR_CONFIG = {
 ["g"] = 1,
 ["r"] = 1,
 },
-["ARENA_POINTS"] = {
-["b"] = 1,
+["ACHIEVEMENT"] = {
+["b"] = 0,
 ["g"] = 1,
 ["r"] = 1,
 },
-["INSTANCE_CHAT"] = {
-["b"] = 0,
-["g"] = 0.4980392456054688,
-["r"] = 1,
+["BN_WHISPER_INFORM"] = {
+["b"] = 0.9647059440612793,
+["g"] = 1,
+["r"] = 0,
 },
 ["CHANNEL8"] = {
 ["b"] = 0.7529412508010864,
@@ -458,10 +460,10 @@ CHATTYNATOR_CONFIG = {
 ["g"] = 1,
 ["r"] = 1,
 },
-["BN_WHISPER_INFORM"] = {
-["b"] = 0.9647059440612793,
-["g"] = 1,
-["r"] = 0,
+["INSTANCE_CHAT"] = {
+["b"] = 0,
+["g"] = 0.4980392456054688,
+["r"] = 1,
 },
 ["CHANNEL_Services"] = {
 ["b"] = 0.7529412508010864,
@@ -533,15 +535,15 @@ CHATTYNATOR_CONFIG = {
 ["reduce_redundant_text"] = false,
 ["keep_edit_box_visible"] = false,
 ["class_colors"] = true,
-["link_urls"] = true,
+["show_tabs_1"] = "hover",
 ["enable_slug_flag_2"] = false,
 ["show_font_shadow"] = true,
 ["disabled_skins"] = {
 },
-["whisper_sounds"] = "first",
-["show_buttons"] = "hover",
-["show_tabs_1"] = "hover",
 ["store_messages"] = true,
+["show_buttons"] = "hover",
+["enable_combat_messages"] = false,
+["edit_box_width"] = 430,
 ["skins"] = {
 ["blizzard"] = {
 ["active_tab_opaque"] = false,
@@ -585,10 +587,8 @@ CHATTYNATOR_CONFIG = {
 ["edit_box_separator_gap"] = false,
 },
 },
-["enable_combat_messages"] = false,
-["edit_box_position"] = "bottom",
-["edit_box_width"] = 430,
 ["tab_flash_on"] = "all",
+["edit_box_position"] = "bottom",
 ["show_level"] = false,
 ["fade_completely"] = true,
 ["timestamp_format"] = " ",
@@ -651,21 +651,23 @@ CHATTYNATOR_CONFIG = {
 },
 },
 },
+["whisper_sounds"] = "first",
+["remove_old_messages"] = true,
 ["current_skin"] = "blizzard",
 ["message_font_size"] = 16,
-["button_position"] = "outside_left",
+["color_realm_by_chat_type_2"] = false,
 ["timestamp_spacing"] = 0,
 ["new_whisper_new_tab"] = 0,
-["show_timestamp_separator"] = false,
+["hide_last_names"] = "none",
 ["line_spacing_2"] = 0,
 ["show_combat_log"] = true,
 ["edit_box_vertical_offset"] = 0,
-["hide_last_or_server_names"] = "none",
+["realm_display"] = "full",
 },
 },
 }
 CHATTYNATOR_MESSAGE_LOG = {
-["cleanIndex"] = 3571,
+["cleanIndex"] = 4181,
 ["current"] = {
 {
 ["recordedBy"] = "Eivind-Naasen",
@@ -66398,8 +66400,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66420,8 +66422,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66435,8 +66437,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66457,8 +66459,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66479,8 +66481,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66494,8 +66496,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66512,8 +66514,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
 },
-["type"] = "PING",
 ["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
 },
 ["color"] = {
 ["b"] = 1,
@@ -66527,8 +66529,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66549,8 +66551,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66564,8 +66566,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -66586,8 +66588,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66608,8 +66610,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66623,8 +66625,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66638,8 +66640,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -66653,8 +66655,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66668,8 +66670,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66683,8 +66685,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66698,8 +66700,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66713,8 +66715,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66728,8 +66730,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66743,8 +66745,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66765,8 +66767,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66783,8 +66785,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Archmage Arugal",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -66798,8 +66800,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66813,8 +66815,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66828,8 +66830,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66843,8 +66845,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66858,8 +66860,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66880,8 +66882,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66895,8 +66897,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -66917,8 +66919,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66939,8 +66941,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66961,8 +66963,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -66983,8 +66985,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67005,8 +67007,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67020,8 +67022,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67042,8 +67044,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67057,8 +67059,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67072,8 +67074,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -67090,8 +67092,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
 },
-["type"] = "PING",
 ["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
 },
 ["color"] = {
 ["b"] = 1,
@@ -67108,8 +67110,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
 },
-["type"] = "PING",
 ["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
 },
 ["color"] = {
 ["b"] = 1,
@@ -67126,8 +67128,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Wolfguard Worg",
 },
-["type"] = "MONSTER_EMOTE",
 ["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67141,8 +67143,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -67156,8 +67158,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -67174,8 +67176,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Wolf Master Nandos",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67196,8 +67198,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67218,8 +67220,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 24,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67240,8 +67242,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 24,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67262,8 +67264,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 24,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67284,8 +67286,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 24,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67306,8 +67308,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 24,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67328,8 +67330,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 24,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67350,8 +67352,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 24,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67365,8 +67367,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67380,8 +67382,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67395,8 +67397,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67410,8 +67412,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67425,8 +67427,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67440,8 +67442,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67455,8 +67457,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67477,8 +67479,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67492,8 +67494,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -67507,8 +67509,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67522,8 +67524,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -67537,8 +67539,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67552,8 +67554,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67567,8 +67569,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67582,8 +67584,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -67597,8 +67599,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67612,8 +67614,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67627,8 +67629,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67649,8 +67651,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67664,8 +67666,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67682,8 +67684,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Archmage Arugal",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67700,8 +67702,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Archmage Arugal",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -67715,8 +67717,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -67737,8 +67739,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67752,8 +67754,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67767,8 +67769,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67782,8 +67784,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67797,8 +67799,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67812,8 +67814,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67827,8 +67829,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67849,8 +67851,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67871,8 +67873,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PRIEST",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67893,8 +67895,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67915,8 +67917,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67930,8 +67932,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67945,8 +67947,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -67963,8 +67965,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
 },
-["type"] = "PING",
 ["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
 },
 ["color"] = {
 ["b"] = 1,
@@ -67978,8 +67980,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68000,8 +68002,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68022,8 +68024,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "LOOT",
 ["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68037,8 +68039,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "MONEY",
 ["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68055,8 +68057,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
 },
-["type"] = "PING",
 ["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68073,8 +68075,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
 },
-["type"] = "PING",
 ["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68091,8 +68093,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Archmage Arugal",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -68109,8 +68111,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
 },
-["type"] = "PING",
 ["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68131,8 +68133,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -68146,8 +68148,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68161,8 +68163,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68183,8 +68185,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 23,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68205,8 +68207,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 53,
 },
-["type"] = "YELL",
 ["event"] = "CHAT_MSG_YELL",
+["type"] = "YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -68227,8 +68229,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 60,
 },
-["type"] = "YELL",
 ["event"] = "CHAT_MSG_YELL",
+["type"] = "YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -68249,8 +68251,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 60,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68271,8 +68273,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 60,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68293,8 +68295,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 60,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68311,8 +68313,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "William",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -68329,8 +68331,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "William",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -68347,8 +68349,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Donna",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -68369,8 +68371,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 60,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68391,8 +68393,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 60,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68413,8 +68415,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "WARRIOR",
 ["level"] = 60,
 },
-["type"] = "EMOTE",
 ["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -68431,8 +68433,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Lady Katrana Prestor",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -68449,8 +68451,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Thomas Miller",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -68464,8 +68466,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68482,8 +68484,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "William",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -68500,8 +68502,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Donna",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -68515,8 +68517,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68530,8 +68532,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "SKILL",
 ["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68548,8 +68550,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Donna",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -68566,8 +68568,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Gil",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -68584,8 +68586,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Gil",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -68599,8 +68601,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68614,8 +68616,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68629,8 +68631,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 {
 ["recordedBy"] = "Eivind-Naasen",
 ["typeInfo"] = {
-["type"] = "COLLECTED_APPEARANCE",
 ["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
 },
 ["color"] = {
 ["b"] = 0,
@@ -68647,8 +68649,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Ol' Emma",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -68665,8 +68667,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "William",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -68683,8 +68685,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Donna",
 },
-["type"] = "MONSTER_SAY",
 ["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
 },
 ["color"] = {
 ["b"] = 0.6235294342041016,
@@ -68705,8 +68707,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "PALADIN",
 ["level"] = 52,
 },
-["type"] = "SAY",
 ["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
 },
 ["color"] = {
 ["b"] = 1,
@@ -68723,8 +68725,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Stormwind Crier",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -68745,8 +68747,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["class"] = "ROGUE",
 ["level"] = 20,
 },
-["type"] = "YELL",
 ["event"] = "CHAT_MSG_YELL",
+["type"] = "YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -68763,8 +68765,8 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["player"] = {
 ["name"] = "Stormwind Crier",
 },
-["type"] = "MONSTER_YELL",
 ["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
 },
 ["color"] = {
 ["b"] = 0.250980406999588,
@@ -68774,6 +68776,8856 @@ CHATTYNATOR_MESSAGE_LOG = {
 ["text"] = "Stormwind Crier yells: Bask in the glory of your King, and carry his blessing forth to all who threaten the shining city of Stormwind!",
 ["id"] = "s3_3704",
 ["timestamp"] = 1797172305,
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Thomas Miller",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Thomas Miller says: Rolls, buns and bread. Baked fresh!",
+["timestamp"] = 1797189691,
+["id"] = "s3_3705",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Topper McNabb",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Topper McNabb says: Spare some change for a poor blind man? ...What do you mean I'm not blind? ...I'M NOT BLIND! I CAN SEE!! It's a miracle!",
+["timestamp"] = 1797189753,
+["id"] = "s3_3706",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Topper McNabb",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Topper McNabb says: I will gladly pay you Tuesday for a hamburger today.",
+["timestamp"] = 1797189798,
+["id"] = "s3_3707",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Topper McNabb",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Topper McNabb says: Alms for the poor?",
+["timestamp"] = 1797189850,
+["id"] = "s3_3708",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Thomas Miller",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Thomas Miller says: Freshly baked bread for sale!",
+["timestamp"] = 1797189855,
+["id"] = "s3_3709",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Topper McNabb",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Topper McNabb says: Spare some change for a poor blind man? ...What do you mean I'm not blind? ...I'M NOT BLIND! I CAN SEE!! It's a miracle!",
+["timestamp"] = 1797189896,
+["id"] = "s3_3710",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Topper McNabb",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Topper McNabb says: Spare some change for a poor blind man? ...What do you mean I'm not blind? ...I'M NOT BLIND! I CAN SEE!! It's a miracle!",
+["timestamp"] = 1797189930,
+["id"] = "s3_3711",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Stabi Mcstab",
+["sex"] = 3,
+["class"] = "ROGUE",
+["level"] = 60,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_YELL",
+["type"] = "YELL",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.250980406999588,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Stabi Mcstab:537:YELL:|h[|cfffff468Stabi Mcstab|r]|h yells: >Friendly rogue opening< lockboxes. Tips appreciated :) Outside SW bank ><",
+["timestamp"] = 1797189938,
+["id"] = "s3_3712",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Topper McNabb",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Topper McNabb says: It's all their fault, stupid orcs. Had to burn my farm to the ground.",
+["timestamp"] = 1797189967,
+["id"] = "s3_3713",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Human",
+["name"] = "Sulucia Stormcloak",
+["sex"] = 3,
+["class"] = "MAGE",
+["level"] = 54,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Sulucia Stormcloak:637:TEXT_EMOTE:|h|cff3fc7ebSulucia Stormcloak|r|h waves at Stabi Mcstab.",
+["timestamp"] = 1797189976,
+["id"] = "s3_3714",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Ol' Emma",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Ol' Emma says: Seems like a hundred times a day I walk all the way to the well to get more water. No respect for their elders I tell ya.",
+["timestamp"] = 1797189983,
+["id"] = "s3_3715",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "NightElf",
+["name"] = "Ven Kaelen",
+["sex"] = 3,
+["class"] = "ROGUE",
+["level"] = 60,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_YELL",
+["type"] = "YELL",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.250980406999588,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Ven Kaelen:673:YELL:|h[|cfffff468Ven Kaelen|r]|h yells: [Lockpicking] 300/300 LFW! Opening all boxes at SW bank. Tips appreciated!",
+["timestamp"] = 1797189988,
+["id"] = "s3_3716",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Thomas Miller",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Thomas Miller says: Freshly baked bread for sale!",
+["timestamp"] = 1797190011,
+["id"] = "s3_3717",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Thomas Miller",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Thomas Miller says: Fresh bread for sale!",
+["timestamp"] = 1797190031,
+["id"] = "s3_3718",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:1710::::::::23:1491:::::::::|h[Greater Healing Potion]|h|rx5",
+["timestamp"] = 1797190578,
+["id"] = "s3_3719",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:1710::::::::23:1491:::::::::|h[Greater Healing Potion]|h|rx5",
+["timestamp"] = 1797190578,
+["id"] = "s3_3720",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "NightElf",
+["name"] = "Frite Sirene",
+["sex"] = 3,
+["class"] = "DRUID",
+["level"] = 60,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_YELL",
+["type"] = "YELL",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.250980406999588,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Frite Sirene:1038:YELL:|h[|cffff7c0aFrite Sirene|r]|h yells: Need 70 armor on cloak plz ! /w ",
+["timestamp"] = 1797191062,
+["id"] = "s3_3721",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Gil",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Gil says: My feet hurt.",
+["timestamp"] = 1797191086,
+["id"] = "s3_3722",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Human",
+["name"] = "Bob Bonker",
+["sex"] = 2,
+["class"] = "PALADIN",
+["level"] = 22,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_WHISPER_INFORM",
+["type"] = "WHISPER",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 1,
+},
+["text"] = "To |Hplayer:Bob Bonker:1142:WHISPER:BOB BONKER|h[|cfff48cbaBob Bonker|r]|h: excuse me sir",
+["timestamp"] = 1797191165,
+["id"] = "s3_3723",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Human",
+["name"] = "Bob Bonker",
+["sex"] = 2,
+["class"] = "PALADIN",
+["level"] = 22,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_WHISPER_INFORM",
+["type"] = "WHISPER",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 1,
+},
+["text"] = "To |Hplayer:Bob Bonker:1143:WHISPER:BOB BONKER|h[|cfff48cbaBob Bonker|r]|h: can I get  a buff ",
+["timestamp"] = 1797191170,
+["id"] = "s3_3724",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Human",
+["name"] = "Bob Bonker",
+["sex"] = 2,
+["class"] = "PALADIN",
+["level"] = 22,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Bob Bonker:1144:SAY:|h[|cfff48cbaBob Bonker|r]|h says: ye",
+["timestamp"] = 1797191173,
+["id"] = "s3_3725",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen:1146:SAY:|h[|cffc69b6dEivind Naasen|r]|h says: yay",
+["timestamp"] = 1797191179,
+["id"] = "s3_3726",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen:1147:SAY:|h[|cffc69b6dEivind Naasen|r]|h says: !",
+["timestamp"] = 1797191180,
+["id"] = "s3_3727",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen:1150:SAY:|h[|cffc69b6dEivind Naasen|r]|h says: thanks sir",
+["timestamp"] = 1797191184,
+["id"] = "s3_3728",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Human",
+["name"] = "Bob Bonker",
+["sex"] = 2,
+["class"] = "PALADIN",
+["level"] = 22,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Bob Bonker:1151:SAY:|h[|cfff48cbaBob Bonker|r]|h says: cya",
+["timestamp"] = 1797191185,
+["id"] = "s3_3729",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen:1153:SAY:|h[|cffc69b6dEivind Naasen|r]|h says: cya",
+["timestamp"] = 1797191187,
+["id"] = "s3_3730",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Human",
+["name"] = "Bob Bonker",
+["sex"] = 2,
+["class"] = "PALADIN",
+["level"] = 22,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Bob Bonker:1154:SAY:|h[|cfff48cbaBob Bonker|r]|h says: yw",
+["timestamp"] = 1797191187,
+["id"] = "s3_3731",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "You wave at Bob Bonker.",
+["timestamp"] = 1797191189,
+["id"] = "s3_3732",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivinds Diugh:1157:SAY:|h[|cffffffffEivinds Diugh|r]|h says: thakns <3@",
+["timestamp"] = 1797191192,
+["id"] = "s3_3733",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Josette Poildebouc",
+["sex"] = 2,
+["class"] = "PRIEST",
+["level"] = 17,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Josette Poildebouc:1170:TEXT_EMOTE:|h|cffffffffJosette Poildebouc|r|h thanks Eivinds Diugh.",
+["timestamp"] = 1797191225,
+["id"] = "s3_3734",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Human",
+["name"] = "Sir Lagalot",
+["sex"] = 2,
+["class"] = "HUNTER",
+["level"] = 12,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Sir Lagalot:1171:TEXT_EMOTE:|h|cffaad372Sir Lagalot|r|h thanks Eivinds Diugh.",
+["timestamp"] = 1797191225,
+["id"] = "s3_3735",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen:1180:SAY:|h[|cffc69b6dEivind Naasen|r]|h says: hey excuse me Serenity Windseeker",
+["timestamp"] = 1797191247,
+["id"] = "s3_3736",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen:1184:SAY:|h[|cffc69b6dEivind Naasen|r]|h says: Can I get a buff pls :)",
+["timestamp"] = 1797191254,
+["id"] = "s3_3737",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen:1191:SAY:|h[|cffc69b6dEivind Naasen|r]|h says: yayyy",
+["timestamp"] = 1797191274,
+["id"] = "s3_3738",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen:1192:SAY:|h[|cffc69b6dEivind Naasen|r]|h says: !",
+["timestamp"] = 1797191276,
+["id"] = "s3_3739",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen:1194:SAY:|h[|cffc69b6dEivind Naasen|r]|h says: thank you so much :)",
+["timestamp"] = 1797191280,
+["id"] = "s3_3740",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Skyborne",
+["name"] = "Serenity Windseeker",
+["sex"] = 3,
+["class"] = "DRUID",
+["level"] = 28,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Serenity Windseeker:1196:SAY:|h[|cffff7c0aSerenity Windseeker|r]|h says: welcome",
+["timestamp"] = 1797191285,
+["id"] = "s3_3741",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen:1205:SAY:|h[|cffc69b6dEivind Naasen|r]|h says: omg ty so much for soulstone!",
+["timestamp"] = 1797191306,
+["id"] = "s3_3742",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Human",
+["name"] = "Inch Low",
+["sex"] = 2,
+["class"] = "WARLOCK",
+["level"] = 43,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Inch Low:1213:SAY:|h[|cff8788eeInch Low|r]|h says: no worries",
+["timestamp"] = 1797191328,
+["id"] = "s3_3743",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Shamy Sky",
+["sex"] = 2,
+["class"] = "SHAMAN",
+["level"] = 7,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Shamy Sky:1228:SAY:|h[|cff0070ddShamy Sky|r]|h says: inv  pleas",
+["timestamp"] = 1797191383,
+["id"] = "s3_3744",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Shamy Sky",
+["sex"] = 2,
+["class"] = "SHAMAN",
+["level"] = 7,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Shamy Sky:1229:SAY:|h[|cff0070ddShamy Sky|r]|h says: i have  19  min ",
+["timestamp"] = 1797191387,
+["id"] = "s3_3745",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Shamy Sky",
+["sex"] = 2,
+["class"] = "SHAMAN",
+["level"] = 7,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Shamy Sky:1230:SAY:|h[|cff0070ddShamy Sky|r]|h says: inv  guys  just  1 min ",
+["timestamp"] = 1797191408,
+["id"] = "s3_3746",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Shamy Sky",
+["sex"] = 2,
+["class"] = "SHAMAN",
+["level"] = 7,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Shamy Sky:1231:SAY:|h[|cff0070ddShamy Sky|r]|h says: i have  buff  but  19  min ",
+["timestamp"] = 1797191423,
+["id"] = "s3_3747",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Eivinds Diugh:1232:TEXT_EMOTE:|h|cffffffffEivinds Diugh|r|h hugs Lysandra Catverre.",
+["timestamp"] = 1797191446,
+["id"] = "s3_3748",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "NightElf",
+["name"] = "Lysandra Catverre",
+["sex"] = 3,
+["class"] = "DRUID",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Lysandra Catverre:1233:TEXT_EMOTE:|h|cffff7c0aLysandra Catverre|r|h bows before Eivinds Diugh.",
+["timestamp"] = 1797191451,
+["id"] = "s3_3749",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Eivinds Diugh:1234:TEXT_EMOTE:|h|cffffffffEivinds Diugh|r|h cheers at Lysandra Catverre!",
+["timestamp"] = 1797191458,
+["id"] = "s3_3750",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Human",
+["name"] = "Inch Low",
+["sex"] = 2,
+["class"] = "WARLOCK",
+["level"] = 43,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Inch Low:1235:SAY:|h[|cff8788eeInch Low|r]|h says: bye",
+["timestamp"] = 1797191459,
+["id"] = "s3_3751",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "NightElf",
+["name"] = "Lysandra Catverre",
+["sex"] = 3,
+["class"] = "DRUID",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Lysandra Catverre:1236:SAY:|h[|cffff7c0aLysandra Catverre|r]|h says: gl everyone :)",
+["timestamp"] = 1797191468,
+["id"] = "s3_3752",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Papy Maurice",
+["sex"] = 2,
+["class"] = "ROGUE",
+["level"] = 15,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Papy Maurice:1242:TEXT_EMOTE:|h|cfffff468Papy Maurice|r|h cheers!",
+["timestamp"] = 1797191473,
+["id"] = "s3_3753",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Papy Maurice",
+["sex"] = 2,
+["class"] = "ROGUE",
+["level"] = 15,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Papy Maurice:1243:TEXT_EMOTE:|h|cfffff468Papy Maurice|r|h cheers!",
+["timestamp"] = 1797191476,
+["id"] = "s3_3754",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Papy Maurice",
+["sex"] = 2,
+["class"] = "ROGUE",
+["level"] = 15,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Papy Maurice:1245:TEXT_EMOTE:|h|cfffff468Papy Maurice|r|h tells a joke.",
+["timestamp"] = 1797191481,
+["id"] = "s3_3755",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "You cheer at Papy Maurice.",
+["timestamp"] = 1797191483,
+["id"] = "s3_3756",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Papy Maurice",
+["sex"] = 2,
+["class"] = "ROGUE",
+["level"] = 15,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Papy Maurice:1247:TEXT_EMOTE:|h|cfffff468Papy Maurice|r|h thanks everyone.",
+["timestamp"] = 1797191486,
+["id"] = "s3_3757",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "You tell Papy Maurice a joke.",
+["timestamp"] = 1797191487,
+["id"] = "s3_3758",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Major Mattingly",
+},
+["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.250980406999588,
+["b"] = 0.250980406999588,
+},
+["text"] = "Major Mattingly yells: Citizens and allies of Stormwind, on this day, history has been made. Champions of the Alliance have laid waste to that which had attempted to usurp the rule of the kingdom. Gather round and join me in honoring our heroes.",
+["timestamp"] = 1797191517,
+["id"] = "s3_3759",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Major Mattingly",
+},
+["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.250980406999588,
+["b"] = 0.250980406999588,
+},
+["text"] = "Major Mattingly yells: Behold the might of the Alliance! The dread lady, Onyxia, hangs from the arches! Let the rallying cry of the dragon slayer lift your spirits!",
+["timestamp"] = 1797191525,
+["id"] = "s3_3760",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:11406::::::::23:1491:::::::::|h[Rotting Bear Carcass]|h|r",
+["timestamp"] = 1797191611,
+["id"] = "s3_3761",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:3730::::::::23:1491:::::::::|h[Big Bear Meat]|h|r",
+["timestamp"] = 1797191611,
+["id"] = "s3_3762",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:3731::::::::23:1491:::::::::|h[Lion Meat]|h|r.",
+["timestamp"] = 1797191612,
+["id"] = "s3_3763",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ0:|Hitem:11406::::::::23:1491:::::::::|h[Rotting Bear Carcass]|h|r.",
+["timestamp"] = 1797191688,
+["id"] = "s3_3764",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:11407::::::::23:1491:::::::::|h[Torn Bear Pelt]|h|r.",
+["timestamp"] = 1797191689,
+["id"] = "s3_3765",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Guns has increased to 81.",
+["timestamp"] = 1797191755,
+["id"] = "s3_3766",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:11406::::::::23:1491:::::::::|h[Rotting Bear Carcass]|h|r",
+["timestamp"] = 1797191776,
+["id"] = "s3_3767",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64959745|h[Loot]|h: |cnIQ2:|Hitem:15222::::::::23:1491::1:1:12917:1:28:5249:::::|h[Barbed Club of Magic]|h|r",
+["timestamp"] = 1797192117,
+["id"] = "s3_3768",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 14 Copper.",
+["timestamp"] = 1797192119,
+["id"] = "s3_3769",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64959745|h[Loot]|h: You have selected Greed for: |cnIQ2:|Hitem:15222::::::::23:1491::1:1:12917:1:28:5249:::::|h[Barbed Club of Magic]|h|r",
+["timestamp"] = 1797192119,
+["id"] = "s3_3770",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64959745|h[Loot]|h: Eivinds Diugh has selected Need for: |cnIQ2:|Hitem:15222::::::::23:1491::1:1:12917:1:28:5249:::::|h[Barbed Club of Magic]|h|r",
+["timestamp"] = 1797192123,
+["id"] = "s3_3771",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64959745|h[Loot]|h: Need Roll - 41 for |cnIQ2:|Hitem:15222::::::::23:1491::1:1:12917:1:28:5249:::::|h[Barbed Club of Magic]|h|r by Eivinds Diugh",
+["timestamp"] = 1797192123,
+["id"] = "s3_3772",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64959745|h[Loot]|h: Eivinds Diugh won: |cnIQ2:|Hitem:15222::::::::23:1491::1:1:12917:1:28:5249:::::|h[Barbed Club of Magic]|h|r",
+["timestamp"] = 1797192123,
+["id"] = "s3_3773",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ2:|Hitem:15222::::::::23:1491::1:1:12917:1:28:5249:::::|h[Barbed Club of Magic]|h|r.",
+["timestamp"] = 1797192123,
+["id"] = "s3_3774",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:1015::::::::23:1491:::::::::|h[Lean Wolf Flank]|h|r",
+["timestamp"] = 1797192183,
+["id"] = "s3_3775",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 32 Copper.",
+["timestamp"] = 1797192186,
+["id"] = "s3_3776",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 25 Copper.",
+["timestamp"] = 1797192188,
+["id"] = "s3_3777",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 31 Copper.",
+["timestamp"] = 1797192235,
+["id"] = "s3_3778",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 21 Copper.",
+["timestamp"] = 1797192293,
+["id"] = "s3_3779",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 30 Copper.",
+["timestamp"] = 1797192295,
+["id"] = "s3_3780",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Guns has increased to 82.",
+["timestamp"] = 1797192316,
+["id"] = "s3_3781",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Deathstalker Adamant",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "|Hplayer:Deathstalker Adamant:1379:MONSTER_SAY:|h[Deathstalker Adamant]|h says: [Orcish] Throm tago gul'rok raznos kek gezzno.",
+["timestamp"] = 1797192368,
+["id"] = "s3_3782",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Sorcerer Ashcrombe",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Sorcerer Ashcrombe says: For once I agree with you... scum.",
+["timestamp"] = 1797192372,
+["id"] = "s3_3783",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64967937|h[Loot]|h: |cnIQ3:|Hitem:273457::::::::23:1491::1::1:28:5249:::::|h[Sorcerer Collar]|h|r",
+["timestamp"] = 1797192383,
+["id"] = "s3_3784",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 14 Copper.",
+["timestamp"] = 1797192384,
+["id"] = "s3_3785",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64967937|h[Loot]|h: Eivinds Diugh has selected Need for: |cnIQ3:|Hitem:273457::::::::23:1491::1::1:28:5249:::::|h[Sorcerer Collar]|h|r",
+["timestamp"] = 1797192388,
+["id"] = "s3_3786",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ0:|Hitem:3402::::::::23:1491:::::::::|h[Soft Patch of Fur]|h|r.",
+["timestamp"] = 1797192390,
+["id"] = "s3_3787",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Sorcerer Ashcrombe",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Sorcerer Ashcrombe says: Follow me and I'll open the courtyard door for you.",
+["timestamp"] = 1797192393,
+["id"] = "s3_3788",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64967937|h[Loot]|h: You have selected Greed for: |cnIQ3:|Hitem:273457::::::::23:1491::1::1:28:5249:::::|h[Sorcerer Collar]|h|r",
+["timestamp"] = 1797192403,
+["id"] = "s3_3789",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64967937|h[Loot]|h: Need Roll - 32 for |cnIQ3:|Hitem:273457::::::::23:1491::1::1:28:5249:::::|h[Sorcerer Collar]|h|r by Eivinds Diugh",
+["timestamp"] = 1797192403,
+["id"] = "s3_3790",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64967937|h[Loot]|h: Eivinds Diugh won: |cnIQ3:|Hitem:273457::::::::23:1491::1::1:28:5249:::::|h[Sorcerer Collar]|h|r",
+["timestamp"] = 1797192403,
+["id"] = "s3_3791",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ3:|Hitem:273457::::::::23:1491::1::1:28:5249:::::|h[Sorcerer Collar]|h|r.",
+["timestamp"] = 1797192403,
+["id"] = "s3_3792",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:1816::::::::23:1491::1::1:28:5249:::::|h[Unbalanced Axe]|h|r",
+["timestamp"] = 1797192407,
+["id"] = "s3_3793",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 11 Copper.",
+["timestamp"] = 1797192408,
+["id"] = "s3_3794",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Sorcerer Ashcrombe",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Sorcerer Ashcrombe says: I have just the spell to get this door open. Too bad the cell doors weren't locked so haphazardly.",
+["timestamp"] = 1797192423,
+["id"] = "s3_3795",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Sorcerer Ashcrombe",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Sorcerer Ashcrombe says: There it is! Wide open. Good luck to you conquering what lies beyond. I must report back to the Kirin Tor at once!",
+["timestamp"] = 1797192428,
+["id"] = "s3_3796",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Sorcerer Ashcrombe",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Sorcerer Ashcrombe vanishes.",
+["timestamp"] = 1797192434,
+["id"] = "s3_3797",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "[???] whispers: koss går sfken?",
+["timestamp"] = 1797192477,
+["id"] = "s3_3798",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:1015::::::::23:1491:::::::::|h[Lean Wolf Flank]|h|r",
+["timestamp"] = 1797192537,
+["id"] = "s3_3799",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:1792::::::::23:1491::1::1:28:5249:::::|h[Patched Leather Pants]|h|r",
+["timestamp"] = 1797192538,
+["id"] = "s3_3800",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:156446|h[Patched Leather Pants]|h|r has been added to your appearance collection.",
+["timestamp"] = 1797192538,
+["id"] = "s3_3801",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 16 Copper.",
+["timestamp"] = 1797192539,
+["id"] = "s3_3802",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 28 Copper.",
+["timestamp"] = 1797192541,
+["id"] = "s3_3803",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 32 Copper.",
+["timestamp"] = 1797192543,
+["id"] = "s3_3804",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64975617|h[Loot]|h: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r",
+["timestamp"] = 1797192628,
+["id"] = "s3_3805",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64975617|h[Loot]|h: You have selected Greed for: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r",
+["timestamp"] = 1797192630,
+["id"] = "s3_3806",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 16 Copper.",
+["timestamp"] = 1797192630,
+["id"] = "s3_3807",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64975617|h[Loot]|h: Eivinds Diugh has selected Need for: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r",
+["timestamp"] = 1797192630,
+["id"] = "s3_3808",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64975617|h[Loot]|h: Need Roll - 67 for |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r by Eivinds Diugh",
+["timestamp"] = 1797192630,
+["id"] = "s3_3809",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64975617|h[Loot]|h: Eivinds Diugh won: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r",
+["timestamp"] = 1797192630,
+["id"] = "s3_3810",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r.",
+["timestamp"] = 1797192630,
+["id"] = "s3_3811",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:3301::::::::23:1491:::::::::|h[Sharp Canine]|h|r",
+["timestamp"] = 1797192653,
+["id"] = "s3_3812",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:1015::::::::23:1491:::::::::|h[Lean Wolf Flank]|h|r",
+["timestamp"] = 1797192654,
+["id"] = "s3_3813",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:5635::::::::23:1491:::::::::|h[Sharp Claw]|h|r",
+["timestamp"] = 1797192655,
+["id"] = "s3_3814",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 40 Copper.",
+["timestamp"] = 1797192656,
+["id"] = "s3_3815",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64976385|h[Loot]|h: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r",
+["timestamp"] = 1797192656,
+["id"] = "s3_3816",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2592::::::::23:1491:::::::::|h[Wool Cloth]|h|rx4",
+["timestamp"] = 1797192657,
+["id"] = "s3_3817",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 19 Copper.",
+["timestamp"] = 1797192658,
+["id"] = "s3_3818",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64976385|h[Loot]|h: Eivinds Diugh has selected Need for: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r",
+["timestamp"] = 1797192664,
+["id"] = "s3_3819",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64976385|h[Loot]|h: You have selected Greed for: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r",
+["timestamp"] = 1797192664,
+["id"] = "s3_3820",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64976385|h[Loot]|h: Need Roll - 54 for |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r by Eivinds Diugh",
+["timestamp"] = 1797192664,
+["id"] = "s3_3821",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64976385|h[Loot]|h: Eivinds Diugh won: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r",
+["timestamp"] = 1797192664,
+["id"] = "s3_3822",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r.",
+["timestamp"] = 1797192664,
+["id"] = "s3_3823",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 13 Copper.",
+["timestamp"] = 1797192665,
+["id"] = "s3_3824",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 9 Copper.",
+["timestamp"] = 1797192728,
+["id"] = "s3_3825",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 9 Copper.",
+["timestamp"] = 1797192730,
+["id"] = "s3_3826",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2589::::::::23:1491:::::::::|h[Linen Cloth]|h|rx2",
+["timestamp"] = 1797192764,
+["id"] = "s3_3827",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 19 Copper.",
+["timestamp"] = 1797192765,
+["id"] = "s3_3828",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 31 Copper.",
+["timestamp"] = 1797192767,
+["id"] = "s3_3829",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 40 Copper.",
+["timestamp"] = 1797192821,
+["id"] = "s3_3830",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 39 Copper.",
+["timestamp"] = 1797192822,
+["id"] = "s3_3831",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER_INFORM",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "To [???]: back at it haha",
+["timestamp"] = 1797192840,
+["id"] = "s3_3832",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64984065|h[Loot]|h: |cnIQ3:|Hitem:6226::::::::23:1491::1::1:28:5249:::::|h[Bloody Apron]|h|r",
+["timestamp"] = 1797192869,
+["id"] = "s3_3833",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:158376|h[Bloody Apron]|h|r has been added to your appearance collection.",
+["timestamp"] = 1797192869,
+["id"] = "s3_3834",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 9 Copper.",
+["timestamp"] = 1797192871,
+["id"] = "s3_3835",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64984065|h[Loot]|h: Eivinds Diugh has selected Need for: |cnIQ3:|Hitem:6226::::::::23:1491::1::1:28:5249:::::|h[Bloody Apron]|h|r",
+["timestamp"] = 1797192897,
+["id"] = "s3_3836",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64984065|h[Loot]|h: You passed on: |cnIQ3:|Hitem:6226::::::::23:1491::1::1:28:5249:::::|h[Bloody Apron]|h|r",
+["timestamp"] = 1797192898,
+["id"] = "s3_3837",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64984065|h[Loot]|h: Need Roll - 17 for |cnIQ3:|Hitem:6226::::::::23:1491::1::1:28:5249:::::|h[Bloody Apron]|h|r by Eivinds Diugh",
+["timestamp"] = 1797192898,
+["id"] = "s3_3838",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64984065|h[Loot]|h: Eivinds Diugh won: |cnIQ3:|Hitem:6226::::::::23:1491::1::1:28:5249:::::|h[Bloody Apron]|h|r",
+["timestamp"] = 1797192898,
+["id"] = "s3_3839",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ3:|Hitem:6226::::::::23:1491::1::1:28:5249:::::|h[Bloody Apron]|h|r.",
+["timestamp"] = 1797192898,
+["id"] = "s3_3840",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:1205::::::::23:1491:::::::::|h[Melon Juice]|h|r.",
+["timestamp"] = 1797192899,
+["id"] = "s3_3841",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:1818::::::::23:1491::1::1:28:5249:::::|h[Standard Claymore]|h|r",
+["timestamp"] = 1797192978,
+["id"] = "s3_3842",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:156472|h[Standard Claymore]|h|r has been added to your appearance collection.",
+["timestamp"] = 1797192978,
+["id"] = "s3_3843",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 39 Copper.",
+["timestamp"] = 1797192979,
+["id"] = "s3_3844",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 33 Copper.",
+["timestamp"] = 1797192981,
+["id"] = "s3_3845",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:4606::::::::23:1491:::::::::|h[Spongy Morel]|h|r.",
+["timestamp"] = 1797192983,
+["id"] = "s3_3846",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 14 Copper.",
+["timestamp"] = 1797192984,
+["id"] = "s3_3847",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER_INFORM",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "To [???]: me feila akurat på siste boss tidligere i dag",
+["timestamp"] = 1797192994,
+["id"] = "s3_3848",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Guns has increased to 83.",
+["timestamp"] = 1797193002,
+["id"] = "s3_3849",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER_INFORM",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "To [???]: så no skal me evi klara da",
+["timestamp"] = 1797193013,
+["id"] = "s3_3850",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER_INFORM",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "To [???]: fått oss world buff og greie",
+["timestamp"] = 1797193025,
+["id"] = "s3_3851",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 33 Copper.",
+["timestamp"] = 1797193041,
+["id"] = "s3_3852",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:2592::::::::23:1491:::::::::|h[Wool Cloth]|h|rx4.",
+["timestamp"] = 1797193042,
+["id"] = "s3_3853",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 31 Copper.",
+["timestamp"] = 1797193042,
+["id"] = "s3_3854",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:4606::::::::23:1491:::::::::|h[Spongy Morel]|h|r.",
+["timestamp"] = 1797193043,
+["id"] = "s3_3855",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ0:|Hitem:1766::::::::23:1491::1::1:28:5249:::::|h[Canvas Cloak]|h|r.",
+["timestamp"] = 1797193044,
+["id"] = "s3_3856",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 28 Copper.",
+["timestamp"] = 1797193079,
+["id"] = "s3_3857",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Guns has increased to 84.",
+["timestamp"] = 1797193080,
+["id"] = "s3_3858",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 8 Copper.",
+["timestamp"] = 1797193081,
+["id"] = "s3_3859",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2592::::::::23:1491:::::::::|h[Wool Cloth]|h|rx2",
+["timestamp"] = 1797193128,
+["id"] = "s3_3860",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 28 Copper.",
+["timestamp"] = 1797193128,
+["id"] = "s3_3861",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 21 Copper.",
+["timestamp"] = 1797193135,
+["id"] = "s3_3862",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Guns has increased to 85.",
+["timestamp"] = 1797193154,
+["id"] = "s3_3863",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64994561|h[Loot]|h: |cnIQ3:|Hitem:6323::::::::23:1491::1:::::::|h[Baron's Scepter]|h|r",
+["timestamp"] = 1797193200,
+["id"] = "s3_3864",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 17 Copper.",
+["timestamp"] = 1797193201,
+["id"] = "s3_3865",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64994561|h[Loot]|h: Eivinds Diugh has selected Need for: |cnIQ3:|Hitem:6323::::::::23:1491::1:::::::|h[Baron's Scepter]|h|r",
+["timestamp"] = 1797193204,
+["id"] = "s3_3866",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64994561|h[Loot]|h: You have selected Greed for: |cnIQ3:|Hitem:6323::::::::23:1491::1:::::::|h[Baron's Scepter]|h|r",
+["timestamp"] = 1797193204,
+["id"] = "s3_3867",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64994561|h[Loot]|h: Need Roll - 27 for |cnIQ3:|Hitem:6323::::::::23:1491::1:::::::|h[Baron's Scepter]|h|r by Eivinds Diugh",
+["timestamp"] = 1797193204,
+["id"] = "s3_3868",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:64994561|h[Loot]|h: Eivinds Diugh won: |cnIQ3:|Hitem:6323::::::::23:1491::1:::::::|h[Baron's Scepter]|h|r",
+["timestamp"] = 1797193204,
+["id"] = "s3_3869",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ3:|Hitem:6323::::::::23:1491::1:::::::|h[Baron's Scepter]|h|r.",
+["timestamp"] = 1797193204,
+["id"] = "s3_3870",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "[???] whispers: å dæven",
+["timestamp"] = 1797193279,
+["id"] = "s3_3871",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "[???] whispers: då må det jo evi gå",
+["timestamp"] = 1797193286,
+["id"] = "s3_3872",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Wolfguard Worg",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Wolfguard Worg attempts to run away in fear!",
+["timestamp"] = 1797193298,
+["id"] = "s3_3873",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ0:|Hitem:1792::::::::23:1491::1::1:28:5249:::::|h[Patched Leather Pants]|h|r.",
+["timestamp"] = 1797193318,
+["id"] = "s3_3874",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 28 Copper.",
+["timestamp"] = 1797193319,
+["id"] = "s3_3875",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 38 Copper.",
+["timestamp"] = 1797193349,
+["id"] = "s3_3876",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 44 Copper.",
+["timestamp"] = 1797193350,
+["id"] = "s3_3877",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 6 Copper.",
+["timestamp"] = 1797193352,
+["id"] = "s3_3878",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:2782::::::::23:1491::1::1:28:5249:::::|h[Mishandled Recurve Bow]|h|r",
+["timestamp"] = 1797193442,
+["id"] = "s3_3879",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Hitem:2782|h[Mishandled Recurve Bow]|h|r has been added to your appearance collection.",
+["timestamp"] = 1797193442,
+["id"] = "s3_3880",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 51 Copper.",
+["timestamp"] = 1797193443,
+["id"] = "s3_3881",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65002497|h[Loot]|h: |cnIQ2:|Hitem:6585::::::::23:1491::1:1:12733:1:28:5249:::::|h[Scouting Cloak of Power]|h|r",
+["timestamp"] = 1797193443,
+["id"] = "s3_3882",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2592::::::::23:1491:::::::::|h[Wool Cloth]|h|rx2",
+["timestamp"] = 1797193444,
+["id"] = "s3_3883",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 11 Copper.",
+["timestamp"] = 1797193445,
+["id"] = "s3_3884",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65002497|h[Loot]|h: You have selected Greed for: |cnIQ2:|Hitem:6585::::::::23:1491::1:1:12733:1:28:5249:::::|h[Scouting Cloak of Power]|h|r",
+["timestamp"] = 1797193449,
+["id"] = "s3_3885",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65002497|h[Loot]|h: Eivinds Diugh passed on: |cnIQ2:|Hitem:6585::::::::23:1491::1:1:12733:1:28:5249:::::|h[Scouting Cloak of Power]|h|r",
+["timestamp"] = 1797193450,
+["id"] = "s3_3886",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65002497|h[Loot]|h: Greed Roll - 61 for |cnIQ2:|Hitem:6585::::::::23:1491::1:1:12733:1:28:5249:::::|h[Scouting Cloak of Power]|h|r by Eivind Naasen",
+["timestamp"] = 1797193450,
+["id"] = "s3_3887",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65002497|h[Loot]|h: You won: |cnIQ2:|Hitem:6585::::::::23:1491::1:1:12733:1:28:5249:::::|h[Scouting Cloak of Power]|h|r",
+["timestamp"] = 1797193450,
+["id"] = "s3_3888",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ2:|Hitem:6585::::::::23:1491::1:1:12733:1:28:5249:::::|h[Scouting Cloak of Power]|h|r",
+["timestamp"] = 1797193450,
+["id"] = "s3_3889",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 15 Copper.",
+["timestamp"] = 1797193486,
+["id"] = "s3_3890",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 17 Copper.",
+["timestamp"] = 1797193488,
+["id"] = "s3_3891",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:2589::::::::23:1491:::::::::|h[Linen Cloth]|h|rx3.",
+["timestamp"] = 1797193490,
+["id"] = "s3_3892",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 42 Copper.",
+["timestamp"] = 1797193490,
+["id"] = "s3_3893",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:2592::::::::23:1491:::::::::|h[Wool Cloth]|h|rx3.",
+["timestamp"] = 1797193492,
+["id"] = "s3_3894",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 18 Copper.",
+["timestamp"] = 1797193492,
+["id"] = "s3_3895",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
+},
+["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
+},
+["color"] = {
+["r"] = 0.6666666865348816,
+["g"] = 0.6666666865348816,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h: |A:ping_chat_threat:0:0:0:0|aThreatening alert: Wailing Guardsman",
+["timestamp"] = 1797193503,
+["id"] = "s3_3896",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:1823::::::::23:1491::1::1:28:5249:::::|h[Bludgeoning Cudgel]|h|r",
+["timestamp"] = 1797193629,
+["id"] = "s3_3897",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:156477|h[Bludgeoning Cudgel]|h|r has been added to your appearance collection.",
+["timestamp"] = 1797193629,
+["id"] = "s3_3898",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 49 Copper.",
+["timestamp"] = 1797193630,
+["id"] = "s3_3899",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65007617|h[Loot]|h: |cnIQ3:|Hitem:6320::::::::23:1491::1:::::::|h[Commander's Crest]|h|r",
+["timestamp"] = 1797193634,
+["id"] = "s3_3900",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65007617|h[Loot]|h: Eivinds Diugh passed on: |cnIQ3:|Hitem:6320::::::::23:1491::1:::::::|h[Commander's Crest]|h|r",
+["timestamp"] = 1797193639,
+["id"] = "s3_3901",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65007617|h[Loot]|h: You have selected Greed for: |cnIQ3:|Hitem:6320::::::::23:1491::1:::::::|h[Commander's Crest]|h|r",
+["timestamp"] = 1797193640,
+["id"] = "s3_3902",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65007617|h[Loot]|h: Greed Roll - 55 for |cnIQ3:|Hitem:6320::::::::23:1491::1:::::::|h[Commander's Crest]|h|r by Eivind Naasen",
+["timestamp"] = 1797193640,
+["id"] = "s3_3903",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65007617|h[Loot]|h: You won: |cnIQ3:|Hitem:6320::::::::23:1491::1:::::::|h[Commander's Crest]|h|r",
+["timestamp"] = 1797193640,
+["id"] = "s3_3904",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ3:|Hitem:6320::::::::23:1491::1:::::::|h[Commander's Crest]|h|r",
+["timestamp"] = 1797193640,
+["id"] = "s3_3905",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 39 Copper.",
+["timestamp"] = 1797193640,
+["id"] = "s3_3906",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:2219::::::::23:1491::1::1:28:5249:::::|h[Small Round Shield]|h|r",
+["timestamp"] = 1797193641,
+["id"] = "s3_3907",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:156707|h[Small Round Shield]|h|r has been added to your appearance collection.",
+["timestamp"] = 1797193641,
+["id"] = "s3_3908",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 17 Copper.",
+["timestamp"] = 1797193642,
+["id"] = "s3_3909",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:4606::::::::23:1491:::::::::|h[Spongy Morel]|h|r.",
+["timestamp"] = 1797193644,
+["id"] = "s3_3910",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 12 Copper.",
+["timestamp"] = 1797193644,
+["id"] = "s3_3911",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:2592::::::::23:1491:::::::::|h[Wool Cloth]|h|rx3.",
+["timestamp"] = 1797193644,
+["id"] = "s3_3912",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:1751::::::::23:1491::1::1:28:5249:::::|h[Linked Chain Pants]|h|r",
+["timestamp"] = 1797193732,
+["id"] = "s3_3913",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 32 Copper.",
+["timestamp"] = 1797193732,
+["id"] = "s3_3914",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:2589::::::::23:1491:::::::::|h[Linen Cloth]|h|rx4.",
+["timestamp"] = 1797193734,
+["id"] = "s3_3915",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 38 Copper.",
+["timestamp"] = 1797193735,
+["id"] = "s3_3916",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 26 Copper.",
+["timestamp"] = 1797193738,
+["id"] = "s3_3917",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65012737|h[Loot]|h: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r",
+["timestamp"] = 1797193767,
+["id"] = "s3_3918",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 19 Copper.",
+["timestamp"] = 1797193768,
+["id"] = "s3_3919",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65012737|h[Loot]|h: You have selected Greed for: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r",
+["timestamp"] = 1797193771,
+["id"] = "s3_3920",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65012737|h[Loot]|h: Eivinds Diugh has selected Greed for: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r",
+["timestamp"] = 1797193772,
+["id"] = "s3_3921",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65012737|h[Loot]|h: Greed Roll - 59 for |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r by Eivinds Diugh",
+["timestamp"] = 1797193772,
+["id"] = "s3_3922",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65012737|h[Loot]|h: Greed Roll - 55 for |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r by Eivind Naasen",
+["timestamp"] = 1797193772,
+["id"] = "s3_3923",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65012737|h[Loot]|h: Eivinds Diugh won: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r",
+["timestamp"] = 1797193772,
+["id"] = "s3_3924",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ2:|Hitem:1210::::::::23:1491:::::::::|h[Shadowgem]|h|r.",
+["timestamp"] = 1797193772,
+["id"] = "s3_3925",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:2592::::::::23:1491:::::::::|h[Wool Cloth]|h|rx2.",
+["timestamp"] = 1797193776,
+["id"] = "s3_3926",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65016321|h[Loot]|h: |cnIQ3:|Hitem:6319::::::::23:1491::1:::::::|h[Girdle of the Blindwatcher]|h|r",
+["timestamp"] = 1797193884,
+["id"] = "s3_3927",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:158413|h[Girdle of the Blindwatcher]|h|r has been added to your appearance collection.",
+["timestamp"] = 1797193884,
+["id"] = "s3_3928",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 26 Copper.",
+["timestamp"] = 1797193885,
+["id"] = "s3_3929",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65016321|h[Loot]|h: Eivinds Diugh passed on: |cnIQ3:|Hitem:6319::::::::23:1491::1:::::::|h[Girdle of the Blindwatcher]|h|r",
+["timestamp"] = 1797193890,
+["id"] = "s3_3930",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:11390::::::::23:1491:::::::::|h[Broken Bat Fang]|h|r",
+["timestamp"] = 1797193892,
+["id"] = "s3_3931",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65016321|h[Loot]|h: You have selected Greed for: |cnIQ3:|Hitem:6319::::::::23:1491::1:::::::|h[Girdle of the Blindwatcher]|h|r",
+["timestamp"] = 1797193893,
+["id"] = "s3_3932",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65016321|h[Loot]|h: Greed Roll - 48 for |cnIQ3:|Hitem:6319::::::::23:1491::1:::::::|h[Girdle of the Blindwatcher]|h|r by Eivind Naasen",
+["timestamp"] = 1797193893,
+["id"] = "s3_3933",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65016321|h[Loot]|h: You won: |cnIQ3:|Hitem:6319::::::::23:1491::1:::::::|h[Girdle of the Blindwatcher]|h|r",
+["timestamp"] = 1797193893,
+["id"] = "s3_3934",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ3:|Hitem:6319::::::::23:1491::1:::::::|h[Girdle of the Blindwatcher]|h|r",
+["timestamp"] = 1797193893,
+["id"] = "s3_3935",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Maces has increased to 115.",
+["timestamp"] = 1797193904,
+["id"] = "s3_3936",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2592::::::::23:1491:::::::::|h[Wool Cloth]|h|rx2",
+["timestamp"] = 1797193959,
+["id"] = "s3_3937",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 20 Copper.",
+["timestamp"] = 1797193960,
+["id"] = "s3_3938",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 41 Copper.",
+["timestamp"] = 1797193965,
+["id"] = "s3_3939",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:3385::::::::23:1491:::::::::|h[Lesser Mana Potion]|h|r",
+["timestamp"] = 1797194030,
+["id"] = "s3_3940",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:248689::::::::23:1491:::::::::|h[Waylaid Crate: Journeyman Curiosities]|h|r",
+["timestamp"] = 1797194030,
+["id"] = "s3_3941",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 26 Copper.",
+["timestamp"] = 1797194031,
+["id"] = "s3_3942",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:2592::::::::23:1491:::::::::|h[Wool Cloth]|h|rx4",
+["timestamp"] = 1797194031,
+["id"] = "s3_3943",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 37 Copper.",
+["timestamp"] = 1797194032,
+["id"] = "s3_3944",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 32 Copper.",
+["timestamp"] = 1797194033,
+["id"] = "s3_3945",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 19 Copper.",
+["timestamp"] = 1797194035,
+["id"] = "s3_3946",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:1751::::::::23:1491::1:::::::|h[Linked Chain Pants]|h|r",
+["timestamp"] = 1797194116,
+["id"] = "s3_3947",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 36 Copper.",
+["timestamp"] = 1797194117,
+["id"] = "s3_3948",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 52 Copper.",
+["timestamp"] = 1797194118,
+["id"] = "s3_3949",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 16 Copper.",
+["timestamp"] = 1797194181,
+["id"] = "s3_3950",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ0:|Hitem:1824::::::::23:1491::1:::::::|h[Shiny War Axe]|h|r.",
+["timestamp"] = 1797194182,
+["id"] = "s3_3951",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 58 Copper.",
+["timestamp"] = 1797194182,
+["id"] = "s3_3952",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:1015::::::::23:1491:::::::::|h[Lean Wolf Flank]|h|r",
+["timestamp"] = 1797194305,
+["id"] = "s3_3953",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:3402::::::::23:1491:::::::::|h[Soft Patch of Fur]|h|r",
+["timestamp"] = 1797194306,
+["id"] = "s3_3954",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 56 Copper.",
+["timestamp"] = 1797194309,
+["id"] = "s3_3955",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:3770::::::::23:1491:::::::::|h[Mutton Chop]|h|r.",
+["timestamp"] = 1797194317,
+["id"] = "s3_3956",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 20 Copper.",
+["timestamp"] = 1797194317,
+["id"] = "s3_3957",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ0:|Hitem:1821::::::::23:1491::1:::::::|h[Warped Blade]|h|r.",
+["timestamp"] = 1797194318,
+["id"] = "s3_3958",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65032961|h[Loot]|h: |cnIQ2:|Hitem:2072::::::::23:1491::1:1:12728::::::|h[Dwarven Magestaff of Agility]|h|r",
+["timestamp"] = 1797194452,
+["id"] = "s3_3959",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 52 Copper.",
+["timestamp"] = 1797194453,
+["id"] = "s3_3960",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65033986|h[Loot]|h: |cnIQ3:|Hitem:262888::::::::23:1491:::::::::|h[Sealed Journeyman's Writ]|h|r",
+["timestamp"] = 1797194454,
+["id"] = "s3_3961",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:1015::::::::23:1491:::::::::|h[Lean Wolf Flank]|h|r",
+["timestamp"] = 1797194454,
+["id"] = "s3_3962",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:3301::::::::23:1491:::::::::|h[Sharp Canine]|h|r",
+["timestamp"] = 1797194454,
+["id"] = "s3_3963",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65032961|h[Loot]|h: You have selected Greed for: |cnIQ2:|Hitem:2072::::::::23:1491::1:1:12728::::::|h[Dwarven Magestaff of Agility]|h|r",
+["timestamp"] = 1797194460,
+["id"] = "s3_3964",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65032961|h[Loot]|h: Eivinds Diugh has selected Greed for: |cnIQ2:|Hitem:2072::::::::23:1491::1:1:12728::::::|h[Dwarven Magestaff of Agility]|h|r",
+["timestamp"] = 1797194462,
+["id"] = "s3_3965",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65032961|h[Loot]|h: Greed Roll - 98 for |cnIQ2:|Hitem:2072::::::::23:1491::1:1:12728::::::|h[Dwarven Magestaff of Agility]|h|r by Eivinds Diugh",
+["timestamp"] = 1797194462,
+["id"] = "s3_3966",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65032961|h[Loot]|h: Greed Roll - 39 for |cnIQ2:|Hitem:2072::::::::23:1491::1:1:12728::::::|h[Dwarven Magestaff of Agility]|h|r by Eivind Naasen",
+["timestamp"] = 1797194462,
+["id"] = "s3_3967",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65032961|h[Loot]|h: Eivinds Diugh won: |cnIQ2:|Hitem:2072::::::::23:1491::1:1:12728::::::|h[Dwarven Magestaff of Agility]|h|r",
+["timestamp"] = 1797194462,
+["id"] = "s3_3968",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ2:|Hitem:2072::::::::23:1491::1:1:12728::::::|h[Dwarven Magestaff of Agility]|h|r.",
+["timestamp"] = 1797194462,
+["id"] = "s3_3969",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65033986|h[Loot]|h: Eivinds Diugh passed on: |cnIQ3:|Hitem:262888::::::::23:1491:::::::::|h[Sealed Journeyman's Writ]|h|r",
+["timestamp"] = 1797194477,
+["id"] = "s3_3970",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65033986|h[Loot]|h: You have selected Need for: |cnIQ3:|Hitem:262888::::::::23:1491:::::::::|h[Sealed Journeyman's Writ]|h|r",
+["timestamp"] = 1797194477,
+["id"] = "s3_3971",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65033986|h[Loot]|h: Need Roll - 63 for |cnIQ3:|Hitem:262888::::::::23:1491:::::::::|h[Sealed Journeyman's Writ]|h|r by Eivind Naasen",
+["timestamp"] = 1797194477,
+["id"] = "s3_3972",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65033986|h[Loot]|h: You won: |cnIQ3:|Hitem:262888::::::::23:1491:::::::::|h[Sealed Journeyman's Writ]|h|r",
+["timestamp"] = 1797194477,
+["id"] = "s3_3973",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ3:|Hitem:262888::::::::23:1491:::::::::|h[Sealed Journeyman's Writ]|h|r",
+["timestamp"] = 1797194477,
+["id"] = "s3_3974",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive item: |cnIQ3:|Hitem:264054::::::::23:1491:::::::::|h[Craftsman's Writ: Greater Adept's Robe]|h|r",
+["timestamp"] = 1797194483,
+["id"] = "s3_3975",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 44 Copper.",
+["timestamp"] = 1797194634,
+["id"] = "s3_3976",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65040385|h[Loot]|h: |cnIQ2:|Hitem:9811::::::::23:1491::1:1:12718::::::|h[Fortified Bracers of the Eagle]|h|r",
+["timestamp"] = 1797194635,
+["id"] = "s3_3977",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65040385|h[Loot]|h: You have selected Greed for: |cnIQ2:|Hitem:9811::::::::23:1491::1:1:12718::::::|h[Fortified Bracers of the Eagle]|h|r",
+["timestamp"] = 1797194638,
+["id"] = "s3_3978",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65040385|h[Loot]|h: Eivinds Diugh passed on: |cnIQ2:|Hitem:9811::::::::23:1491::1:1:12718::::::|h[Fortified Bracers of the Eagle]|h|r",
+["timestamp"] = 1797194638,
+["id"] = "s3_3979",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65040385|h[Loot]|h: Greed Roll - 3 for |cnIQ2:|Hitem:9811::::::::23:1491::1:1:12718::::::|h[Fortified Bracers of the Eagle]|h|r by Eivind Naasen",
+["timestamp"] = 1797194638,
+["id"] = "s3_3980",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65040385|h[Loot]|h: You won: |cnIQ2:|Hitem:9811::::::::23:1491::1:1:12718::::::|h[Fortified Bracers of the Eagle]|h|r",
+["timestamp"] = 1797194638,
+["id"] = "s3_3981",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ2:|Hitem:9811::::::::23:1491::1:1:12718::::::|h[Fortified Bracers of the Eagle]|h|r",
+["timestamp"] = 1797194638,
+["id"] = "s3_3982",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ0:|Hitem:3301::::::::23:1491:::::::::|h[Sharp Canine]|h|r.",
+["timestamp"] = 1797194639,
+["id"] = "s3_3983",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:1205::::::::23:1491:::::::::|h[Melon Juice]|h|r",
+["timestamp"] = 1797194640,
+["id"] = "s3_3984",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:3301::::::::23:1491:::::::::|h[Sharp Canine]|h|r",
+["timestamp"] = 1797194641,
+["id"] = "s3_3985",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 41 Copper.",
+["timestamp"] = 1797194641,
+["id"] = "s3_3986",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 65 Copper.",
+["timestamp"] = 1797194718,
+["id"] = "s3_3987",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 25 Copper.",
+["timestamp"] = 1797194722,
+["id"] = "s3_3988",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Archmage Arugal",
+},
+["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.250980406999588,
+["b"] = 0.250980406999588,
+},
+["text"] = "Archmage Arugal yells: Who dares interfere with the Sons of Arugal?",
+["timestamp"] = 1797194813,
+["id"] = "s3_3989",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65046273|h[Loot]|h: |cnIQ3:|Hitem:273646::::::::23:1491::1:::::::|h[Half-Eaten Boots]|h|r",
+["timestamp"] = 1797194814,
+["id"] = "s3_3990",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65046273|h[Loot]|h: You have selected Greed for: |cnIQ3:|Hitem:273646::::::::23:1491::1:::::::|h[Half-Eaten Boots]|h|r",
+["timestamp"] = 1797194817,
+["id"] = "s3_3991",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65047553|h[Loot]|h: |cnIQ2:|Hitem:4661::::::::23:1491::1:::::::|h[Bright Mantle]|h|r",
+["timestamp"] = 1797194864,
+["id"] = "s3_3992",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65047553|h[Loot]|h: Eivinds Diugh has selected Need for: |cnIQ2:|Hitem:4661::::::::23:1491::1:::::::|h[Bright Mantle]|h|r",
+["timestamp"] = 1797194877,
+["id"] = "s3_3993",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65046273|h[Loot]|h: Eivinds Diugh passed on: |cnIQ3:|Hitem:273646::::::::23:1491::1:::::::|h[Half-Eaten Boots]|h|r",
+["timestamp"] = 1797194877,
+["id"] = "s3_3994",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65046273|h[Loot]|h: Greed Roll - 77 for |cnIQ3:|Hitem:273646::::::::23:1491::1:::::::|h[Half-Eaten Boots]|h|r by Eivind Naasen",
+["timestamp"] = 1797194877,
+["id"] = "s3_3995",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65046273|h[Loot]|h: You won: |cnIQ3:|Hitem:273646::::::::23:1491::1:::::::|h[Half-Eaten Boots]|h|r",
+["timestamp"] = 1797194877,
+["id"] = "s3_3996",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ3:|Hitem:273646::::::::23:1491::1:::::::|h[Half-Eaten Boots]|h|r",
+["timestamp"] = 1797194877,
+["id"] = "s3_3997",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65047553|h[Loot]|h: You passed on: |cnIQ2:|Hitem:4661::::::::23:1491::1:::::::|h[Bright Mantle]|h|r",
+["timestamp"] = 1797194877,
+["id"] = "s3_3998",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65047553|h[Loot]|h: Need Roll - 73 for |cnIQ2:|Hitem:4661::::::::23:1491::1:::::::|h[Bright Mantle]|h|r by Eivinds Diugh",
+["timestamp"] = 1797194877,
+["id"] = "s3_3999",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65047553|h[Loot]|h: Eivinds Diugh won: |cnIQ2:|Hitem:4661::::::::23:1491::1:::::::|h[Bright Mantle]|h|r",
+["timestamp"] = 1797194877,
+["id"] = "s3_4000",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ2:|Hitem:4661::::::::23:1491::1:::::::|h[Bright Mantle]|h|r.",
+["timestamp"] = 1797194877,
+["id"] = "s3_4001",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ0:|Hitem:6439::::::::23:1491:::::::::|h[Broken Binding Bracer]|h|r.",
+["timestamp"] = 1797194877,
+["id"] = "s3_4002",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ0:|Hitem:6439::::::::23:1491:::::::::|h[Broken Binding Bracer]|h|r.",
+["timestamp"] = 1797194879,
+["id"] = "s3_4003",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 15 Copper.",
+["timestamp"] = 1797194932,
+["id"] = "s3_4004",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 53 Copper.",
+["timestamp"] = 1797194979,
+["id"] = "s3_4005",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Guns has increased to 87.",
+["timestamp"] = 1797194985,
+["id"] = "s3_4006",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Wolfguard Worg",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Wolfguard Worg attempts to run away in fear!",
+["timestamp"] = 1797195015,
+["id"] = "s3_4007",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Wolf Master Nandos",
+},
+["event"] = "CHAT_MSG_MONSTER_YELL",
+["type"] = "MONSTER_YELL",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.250980406999588,
+["b"] = 0.250980406999588,
+},
+["text"] = "Wolf Master Nandos yells: I can't believe it! You've destroyed my pack... Now face my wrath!",
+["timestamp"] = 1797195055,
+["id"] = "s3_4008",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:1015::::::::23:1491:::::::::|h[Lean Wolf Flank]|h|r.",
+["timestamp"] = 1797195058,
+["id"] = "s3_4009",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ0:|Hitem:3301::::::::23:1491:::::::::|h[Sharp Canine]|h|r.",
+["timestamp"] = 1797195059,
+["id"] = "s3_4010",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65056001|h[Loot]|h: |cnIQ3:|Hitem:3748::::::::23:1491::1:::::::|h[Feline Mantle]|h|r",
+["timestamp"] = 1797195146,
+["id"] = "s3_4011",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:157436|h[Feline Mantle]|h|r has been added to your appearance collection.",
+["timestamp"] = 1797195146,
+["id"] = "s3_4012",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:1752::::::::23:1491::1:::::::|h[Linked Chain Shoulderpads]|h|r",
+["timestamp"] = 1797195147,
+["id"] = "s3_4013",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 45 Copper.",
+["timestamp"] = 1797195147,
+["id"] = "s3_4014",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65056001|h[Loot]|h: Eivinds Diugh has selected Need for: |cnIQ3:|Hitem:3748::::::::23:1491::1:::::::|h[Feline Mantle]|h|r",
+["timestamp"] = 1797195153,
+["id"] = "s3_4015",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65056001|h[Loot]|h: You passed on: |cnIQ3:|Hitem:3748::::::::23:1491::1:::::::|h[Feline Mantle]|h|r",
+["timestamp"] = 1797195158,
+["id"] = "s3_4016",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65056001|h[Loot]|h: Need Roll - 23 for |cnIQ3:|Hitem:3748::::::::23:1491::1:::::::|h[Feline Mantle]|h|r by Eivinds Diugh",
+["timestamp"] = 1797195158,
+["id"] = "s3_4017",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65056001|h[Loot]|h: Eivinds Diugh won: |cnIQ3:|Hitem:3748::::::::23:1491::1:::::::|h[Feline Mantle]|h|r",
+["timestamp"] = 1797195158,
+["id"] = "s3_4018",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ3:|Hitem:3748::::::::23:1491::1:::::::|h[Feline Mantle]|h|r.",
+["timestamp"] = 1797195158,
+["id"] = "s3_4019",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER_INFORM",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "To [???]: ja no skjer da",
+["timestamp"] = 1797195209,
+["id"] = "s3_4020",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 61 Copper.",
+["timestamp"] = 1797195266,
+["id"] = "s3_4021",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:2220::::::::23:1491::1:::::::|h[Box Shield]|h|r",
+["timestamp"] = 1797195334,
+["id"] = "s3_4022",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:156708|h[Box Shield]|h|r has been added to your appearance collection.",
+["timestamp"] = 1797195334,
+["id"] = "s3_4023",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 52 Copper.",
+["timestamp"] = 1797195335,
+["id"] = "s3_4024",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 67 Copper.",
+["timestamp"] = 1797195342,
+["id"] = "s3_4025",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
+},
+["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
+},
+["color"] = {
+["r"] = 0.6666666865348816,
+["g"] = 0.6666666865348816,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h: |A:ping_chat_nonthreat:0:0:0:0|aLook here",
+["timestamp"] = 1797195417,
+["id"] = "s3_4026",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
+},
+["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
+},
+["color"] = {
+["r"] = 0.6666666865348816,
+["g"] = 0.6666666865348816,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h: |A:ping_chat_nonthreat:0:0:0:0|aLook here",
+["timestamp"] = 1797195419,
+["id"] = "s3_4027",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
+},
+["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
+},
+["color"] = {
+["r"] = 0.6666666865348816,
+["g"] = 0.6666666865348816,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h: |A:ping_chat_nonthreat:0:0:0:0|aLook here",
+["timestamp"] = 1797195548,
+["id"] = "s3_4028",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
+},
+["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
+},
+["color"] = {
+["r"] = 0.6666666865348816,
+["g"] = 0.6666666865348816,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h: |A:ping_chat_nonthreat:0:0:0:0|aLook here",
+["timestamp"] = 1797195548,
+["id"] = "s3_4029",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
+},
+["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
+},
+["color"] = {
+["r"] = 0.6666666865348816,
+["g"] = 0.6666666865348816,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen|h[Eivind Naasen]|h: |A:ping_chat_nonthreat:0:0:0:0|aLook here",
+["timestamp"] = 1797195549,
+["id"] = "s3_4030",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Guns has increased to 88.",
+["timestamp"] = 1797195605,
+["id"] = "s3_4031",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65084163|h[Loot]|h: |cnIQ3:|Hitem:6392::::::::23:1491::1:::::::|h[Belt of Arugal]|h|r",
+["timestamp"] = 1797196160,
+["id"] = "s3_4032",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:158446|h[Belt of Arugal]|h|r has been added to your appearance collection.",
+["timestamp"] = 1797196160,
+["id"] = "s3_4033",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65084163|h[Loot]|h: You passed on: |cnIQ3:|Hitem:6392::::::::23:1491::1:::::::|h[Belt of Arugal]|h|r",
+["timestamp"] = 1797196210,
+["id"] = "s3_4034",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65084163|h[Loot]|h: Eivinds Diugh has selected Need for: |cnIQ3:|Hitem:6392::::::::23:1491::1:::::::|h[Belt of Arugal]|h|r",
+["timestamp"] = 1797196211,
+["id"] = "s3_4035",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65084163|h[Loot]|h: Need Roll - 71 for |cnIQ3:|Hitem:6392::::::::23:1491::1:::::::|h[Belt of Arugal]|h|r by Eivinds Diugh",
+["timestamp"] = 1797196211,
+["id"] = "s3_4036",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "|HlootHistory:65084163|h[Loot]|h: Eivinds Diugh won: |cnIQ3:|Hitem:6392::::::::23:1491::1:::::::|h[Belt of Arugal]|h|r",
+["timestamp"] = 1797196211,
+["id"] = "s3_4037",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ3:|Hitem:6392::::::::23:1491::1:::::::|h[Belt of Arugal]|h|r.",
+["timestamp"] = 1797196211,
+["id"] = "s3_4038",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:3385::::::::23:1491:::::::::|h[Lesser Mana Potion]|h|rx2.",
+["timestamp"] = 1797196243,
+["id"] = "s3_4039",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 42 Copper.",
+["timestamp"] = 1797196243,
+["id"] = "s3_4040",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:276561::::::::23:1491::1::1:28:5841:::::|h[Black Tome]|h|r",
+["timestamp"] = 1797196371,
+["id"] = "s3_4041",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Brewmeister Bilger",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Brewmeister Bilger says: Hiccup!",
+["timestamp"] = 1797196675,
+["id"] = "s3_4042",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Raleigh the Devout",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Raleigh the Devout breaks the seal on Anton's letter and begins to read it.",
+["timestamp"] = 1797196729,
+["id"] = "s3_4043",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Raleigh the Devout",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Raleigh the Devout says: By the Light! This is not good. There's something you don't understand, Pure.",
+["timestamp"] = 1797196734,
+["id"] = "s3_4044",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Raleigh the Devout",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Raleigh the Devout throws Anton's letter down on the table.",
+["timestamp"] = 1797196740,
+["id"] = "s3_4045",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:159558|h[Fortified Bracers]|h|r has been added to your appearance collection.",
+["timestamp"] = 1797197159,
+["id"] = "s3_4046",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_COLLECTED_APPEARANCE",
+["type"] = "COLLECTED_APPEARANCE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "|cffff80ff|Htransmogappearance:158579|h[Scouting Cloak]|h|r has been added to your appearance collection.",
+["timestamp"] = 1797197194,
+["id"] = "s3_4047",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Raleigh the Devout",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Raleigh the Devout breaks the seal on Anton's letter and begins to read it.",
+["timestamp"] = 1797197289,
+["id"] = "s3_4048",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Raleigh the Devout",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "Raleigh the Devout says: By the Light! This is not good. There's something you don't understand, Curryz.",
+["timestamp"] = 1797197295,
+["id"] = "s3_4049",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Raleigh the Devout",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Raleigh the Devout throws Anton's letter down on the table.",
+["timestamp"] = 1797197301,
+["id"] = "s3_4050",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER_INFORM",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "To [???]: me tok an",
+["timestamp"] = 1797197591,
+["id"] = "s3_4051",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:279390::::::::23:1491::11:::::::|h[Case of Fallrook Varietal]|h|r",
+["timestamp"] = 1797197625,
+["id"] = "s3_4052",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Skyborne",
+["name"] = "Jiun Jiuk",
+["sex"] = 3,
+["class"] = "DRUID",
+["level"] = 16,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Jiun Jiuk:1792:TEXT_EMOTE:|h|cffff7c0aJiun Jiuk|r|h thanks Jaelysia.",
+["timestamp"] = 1797197872,
+["id"] = "s3_4053",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER_INFORM",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "To [???]: gz",
+["timestamp"] = 1797197881,
+["id"] = "s3_4054",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "[???] whispers: ty mann",
+["timestamp"] = 1797197902,
+["id"] = "s3_4055",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "[???] whispers: evi observent",
+["timestamp"] = 1797197906,
+["id"] = "s3_4056",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "UNKNOWN",
+},
+["event"] = "CHAT_MSG_BN_WHISPER_INFORM",
+["type"] = "BN_WHISPER",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 1,
+["b"] = 0.9647059440612793,
+},
+["text"] = "To [???]: :P",
+["timestamp"] = 1797197945,
+["id"] = "s3_4057",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive item: |cnIQ1:|Hitem:281243::::::::23:1491:::::::::|h[Hollee's Note]|h|r",
+["timestamp"] = 1797197992,
+["id"] = "s3_4058",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
+},
+["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
+},
+["color"] = {
+["r"] = 0.6666666865348816,
+["g"] = 0.6666666865348816,
+["b"] = 1,
+},
+["text"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h: |A:ping_chat_nonthreat:0:0:0:0|aLook here",
+["timestamp"] = 1797198203,
+["id"] = "s3_4059",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
+},
+["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
+},
+["color"] = {
+["r"] = 0.6666666865348816,
+["g"] = 0.6666666865348816,
+["b"] = 1,
+},
+["text"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h: |A:ping_chat_nonthreat:0:0:0:0|aGershala Nightwhisper",
+["timestamp"] = 1797198204,
+["id"] = "s3_4060",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
+},
+["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
+},
+["color"] = {
+["r"] = 0.6666666865348816,
+["g"] = 0.6666666865348816,
+["b"] = 1,
+},
+["text"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h: |A:ping_chat_nonthreat:0:0:0:0|aGershala Nightwhisper",
+["timestamp"] = 1797198204,
+["id"] = "s3_4061",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivinds Diugh:1929:SAY:|h[|cffffffffEivinds Diugh|r]|h says: gz",
+["timestamp"] = 1797198237,
+["id"] = "s3_4062",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen:1930:SAY:|h[|cffc69b6dEivind Naasen|r]|h says: gz",
+["timestamp"] = 1797198239,
+["id"] = "s3_4063",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "NightElf",
+["name"] = "Trinity Wood",
+["sex"] = 3,
+["class"] = "HUNTER",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Trinity Wood:1932:SAY:|h[|cffaad372Trinity Wood|r]|h says: merci",
+["timestamp"] = 1797198242,
+["id"] = "s3_4064",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen:1935:SAY:|h[|cffc69b6dEivind Naasen|r]|h says: beacue",
+["timestamp"] = 1797198249,
+["id"] = "s3_4065",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen:1939:SAY:|h[|cffc69b6dEivind Naasen|r]|h says: beacque",
+["timestamp"] = 1797198257,
+["id"] = "s3_4066",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "NightElf",
+["name"] = "Dela Wyn",
+["sex"] = 3,
+["class"] = "DRUID",
+["level"] = 46,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Dela Wyn:1947:TEXT_EMOTE:|h|cffff7c0aDela Wyn|r|h thanks Eivinds Diugh.",
+["timestamp"] = 1797198336,
+["id"] = "s3_4067",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Fireoil Lerouleur",
+["sex"] = 2,
+["class"] = "HUNTER",
+["level"] = 19,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Fireoil Lerouleur:1954:TEXT_EMOTE:|h|cffaad372Fireoil Lerouleur|r|h thanks everyone.",
+["timestamp"] = 1797198449,
+["id"] = "s3_4068",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
+},
+["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
+},
+["color"] = {
+["r"] = 0.6666666865348816,
+["g"] = 0.6666666865348816,
+["b"] = 1,
+},
+["text"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h: |A:ping_chat_nonthreat:0:0:0:0|aEivind Naasen",
+["timestamp"] = 1797198502,
+["id"] = "s3_4069",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
+},
+["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
+},
+["color"] = {
+["r"] = 0.6666666865348816,
+["g"] = 0.6666666865348816,
+["b"] = 1,
+},
+["text"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h: |A:ping_chat_nonthreat:0:0:0:0|aEivind Naasen",
+["timestamp"] = 1797198671,
+["id"] = "s3_4070",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "You blow a kiss to Eivinds Diugh.",
+["timestamp"] = 1797198744,
+["id"] = "s3_4071",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Eivinds Diugh:1967:TEXT_EMOTE:|h|cffffffffEivinds Diugh|r|h flirts with you.",
+["timestamp"] = 1797198751,
+["id"] = "s3_4072",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Murloc",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Murloc attempts to run away in fear!",
+["timestamp"] = 1797198985,
+["id"] = "s3_4073",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Murloc",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Murloc attempts to run away in fear!",
+["timestamp"] = 1797198997,
+["id"] = "s3_4074",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Puddlejumper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Puddlejumper attempts to run away in fear!",
+["timestamp"] = 1797199002,
+["id"] = "s3_4075",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Murloc",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Murloc attempts to run away in fear!",
+["timestamp"] = 1797199002,
+["id"] = "s3_4076",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Murloc",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Murloc attempts to run away in fear!",
+["timestamp"] = 1797199003,
+["id"] = "s3_4077",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Murloc",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Murloc attempts to run away in fear!",
+["timestamp"] = 1797199009,
+["id"] = "s3_4078",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:17057::::::::24:1491:::::::::|h[Shiny Fish Scales]|h|r",
+["timestamp"] = 1797199014,
+["id"] = "s3_4079",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:5784::::::::24:1491:::::::::|h[Slimy Murloc Scale]|h|r",
+["timestamp"] = 1797199014,
+["id"] = "s3_4080",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:730::::::::24:1491:::::::::|h[Murloc Eye]|h|r",
+["timestamp"] = 1797199015,
+["id"] = "s3_4081",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 19 Copper.",
+["timestamp"] = 1797199015,
+["id"] = "s3_4082",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:17057::::::::24:1491:::::::::|h[Shiny Fish Scales]|h|r",
+["timestamp"] = 1797199020,
+["id"] = "s3_4083",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:1468::::::::24:1491:::::::::|h[Murloc Fin]|h|r",
+["timestamp"] = 1797199020,
+["id"] = "s3_4084",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:5524::::::::24:1491:::::::::|h[Thick-shelled Clam]|h|r",
+["timestamp"] = 1797199020,
+["id"] = "s3_4085",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 28 Copper.",
+["timestamp"] = 1797199021,
+["id"] = "s3_4086",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:1468::::::::24:1491:::::::::|h[Murloc Fin]|h|r.",
+["timestamp"] = 1797199026,
+["id"] = "s3_4087",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 29 Copper.",
+["timestamp"] = 1797199026,
+["id"] = "s3_4088",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:1468::::::::24:1491:::::::::|h[Murloc Fin]|h|r.",
+["timestamp"] = 1797199044,
+["id"] = "s3_4089",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 31 Copper.",
+["timestamp"] = 1797199045,
+["id"] = "s3_4090",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:730::::::::24:1491:::::::::|h[Murloc Eye]|h|r.",
+["timestamp"] = 1797199072,
+["id"] = "s3_4091",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 9 Copper.",
+["timestamp"] = 1797199074,
+["id"] = "s3_4092",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_SAY",
+["type"] = "SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 1,
+},
+["text"] = "|Hplayer:Eivind Naasen:2008:SAY:|h[|cffc69b6dEivind Naasen|r]|h says: ty",
+["timestamp"] = 1797199090,
+["id"] = "s3_4093",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:422::::::::24:1491:::::::::|h[Dwarven Mild]|h|rx2.",
+["timestamp"] = 1797199097,
+["id"] = "s3_4094",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:2455::::::::24:1491:::::::::|h[Minor Mana Potion]|h|rx4.",
+["timestamp"] = 1797199097,
+["id"] = "s3_4095",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:2319::::::::24:1491:::::::::|h[Medium Leather]|h|rx2.",
+["timestamp"] = 1797199098,
+["id"] = "s3_4096",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Puddlejumper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Puddlejumper attempts to run away in fear!",
+["timestamp"] = 1797199118,
+["id"] = "s3_4097",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Forager",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Forager attempts to run away in fear!",
+["timestamp"] = 1797199127,
+["id"] = "s3_4098",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 27 Copper.",
+["timestamp"] = 1797199130,
+["id"] = "s3_4099",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:730::::::::24:1491:::::::::|h[Murloc Eye]|h|r.",
+["timestamp"] = 1797199131,
+["id"] = "s3_4100",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 12 Copper.",
+["timestamp"] = 1797199132,
+["id"] = "s3_4101",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:17057::::::::24:1491:::::::::|h[Shiny Fish Scales]|h|r.",
+["timestamp"] = 1797199132,
+["id"] = "s3_4102",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Guns has increased to 96.",
+["timestamp"] = 1797199156,
+["id"] = "s3_4103",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Puddlejumper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Puddlejumper attempts to run away in fear!",
+["timestamp"] = 1797199161,
+["id"] = "s3_4104",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Murloc",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Murloc attempts to run away in fear!",
+["timestamp"] = 1797199170,
+["id"] = "s3_4105",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Puddlejumper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Puddlejumper attempts to run away in fear!",
+["timestamp"] = 1797199171,
+["id"] = "s3_4106",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Murloc",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Murloc attempts to run away in fear!",
+["timestamp"] = 1797199173,
+["id"] = "s3_4107",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Puddlejumper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Puddlejumper attempts to run away in fear!",
+["timestamp"] = 1797199174,
+["id"] = "s3_4108",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Defense has increased to 116.",
+["timestamp"] = 1797199183,
+["id"] = "s3_4109",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:730::::::::24:1491:::::::::|h[Murloc Eye]|h|r.",
+["timestamp"] = 1797199189,
+["id"] = "s3_4110",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 9 Copper.",
+["timestamp"] = 1797199189,
+["id"] = "s3_4111",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 23,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:5524::::::::24:1491:::::::::|h[Thick-shelled Clam]|h|r.",
+["timestamp"] = 1797199193,
+["id"] = "s3_4112",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 31 Copper.",
+["timestamp"] = 1797199193,
+["id"] = "s3_4113",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Maces has increased to 116.",
+["timestamp"] = 1797199194,
+["id"] = "s3_4114",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
+},
+["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
+},
+["color"] = {
+["r"] = 0.6666666865348816,
+["g"] = 0.6666666865348816,
+["b"] = 1,
+},
+["text"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h: |A:ping_chat_nonthreat:0:0:0:0|aEivind Naasen",
+["timestamp"] = 1797199199,
+["id"] = "s3_4115",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Puddlejumper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Puddlejumper attempts to run away in fear!",
+["timestamp"] = 1797199207,
+["id"] = "s3_4116",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Murloc",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Murloc attempts to run away in fear!",
+["timestamp"] = 1797199216,
+["id"] = "s3_4117",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Murloc",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Murloc attempts to run away in fear!",
+["timestamp"] = 1797199218,
+["id"] = "s3_4118",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Murloc",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Murloc attempts to run away in fear!",
+["timestamp"] = 1797199218,
+["id"] = "s3_4119",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Forager",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Forager attempts to run away in fear!",
+["timestamp"] = 1797199240,
+["id"] = "s3_4120",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Puddlejumper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Puddlejumper attempts to run away in fear!",
+["timestamp"] = 1797199246,
+["id"] = "s3_4121",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:730::::::::24:1491:::::::::|h[Murloc Eye]|h|r",
+["timestamp"] = 1797199250,
+["id"] = "s3_4122",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:248684::::::::24:1491:::::::::|h[Waylaid Crate: Apprentice Textiles]|h|r",
+["timestamp"] = 1797199250,
+["id"] = "s3_4123",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 39 Copper.",
+["timestamp"] = 1797199251,
+["id"] = "s3_4124",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:730::::::::24:1491:::::::::|h[Murloc Eye]|h|r.",
+["timestamp"] = 1797199253,
+["id"] = "s3_4125",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 34 Copper.",
+["timestamp"] = 1797199253,
+["id"] = "s3_4126",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:730::::::::24:1491:::::::::|h[Murloc Eye]|h|r.",
+["timestamp"] = 1797199260,
+["id"] = "s3_4127",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 19 Copper.",
+["timestamp"] = 1797199260,
+["id"] = "s3_4128",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:1205::::::::24:1491:::::::::|h[Melon Juice]|h|r.",
+["timestamp"] = 1797199260,
+["id"] = "s3_4129",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:17057::::::::24:1491:::::::::|h[Shiny Fish Scales]|h|r.",
+["timestamp"] = 1797199261,
+["id"] = "s3_4130",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 7 Copper.",
+["timestamp"] = 1797199299,
+["id"] = "s3_4131",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Puddlejumper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Puddlejumper attempts to run away in fear!",
+["timestamp"] = 1797199329,
+["id"] = "s3_4132",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Maces has increased to 117.",
+["timestamp"] = 1797199333,
+["id"] = "s3_4133",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Murloc",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Murloc attempts to run away in fear!",
+["timestamp"] = 1797199350,
+["id"] = "s3_4134",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Murloc",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Murloc attempts to run away in fear!",
+["timestamp"] = 1797199354,
+["id"] = "s3_4135",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Murloc",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Murloc attempts to run away in fear!",
+["timestamp"] = 1797199360,
+["id"] = "s3_4136",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Puddlejumper",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Puddlejumper attempts to run away in fear!",
+["timestamp"] = 1797199363,
+["id"] = "s3_4137",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:730::::::::24:1491:::::::::|h[Murloc Eye]|h|r.",
+["timestamp"] = 1797199373,
+["id"] = "s3_4138",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 34 Copper.",
+["timestamp"] = 1797199373,
+["id"] = "s3_4139",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:5524::::::::24:1491:::::::::|h[Thick-shelled Clam]|h|r.",
+["timestamp"] = 1797199373,
+["id"] = "s3_4140",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:17057::::::::24:1491:::::::::|h[Shiny Fish Scales]|h|r.",
+["timestamp"] = 1797199374,
+["id"] = "s3_4141",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Bluegill Murloc",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Bluegill Murloc attempts to run away in fear!",
+["timestamp"] = 1797199379,
+["id"] = "s3_4142",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["r"] = 0.3333333432674408,
+["g"] = 0.3333333432674408,
+["b"] = 1,
+},
+["text"] = "Your skill in Defense has increased to 117.",
+["timestamp"] = 1797199382,
+["id"] = "s3_4143",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:17057::::::::24:1491:::::::::|h[Shiny Fish Scales]|h|r.",
+["timestamp"] = 1797199387,
+["id"] = "s3_4144",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 26 Copper.",
+["timestamp"] = 1797199388,
+["id"] = "s3_4145",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:5524::::::::24:1491:::::::::|h[Thick-shelled Clam]|h|r",
+["timestamp"] = 1797199388,
+["id"] = "s3_4146",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:730::::::::24:1491:::::::::|h[Murloc Eye]|h|r",
+["timestamp"] = 1797199388,
+["id"] = "s3_4147",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:929::::::::24:1491:::::::::|h[Healing Potion]|h|r",
+["timestamp"] = 1797199388,
+["id"] = "s3_4148",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 35 Copper.",
+["timestamp"] = 1797199389,
+["id"] = "s3_4149",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:730::::::::24:1491:::::::::|h[Murloc Eye]|h|r.",
+["timestamp"] = 1797199390,
+["id"] = "s3_4150",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 64 Copper.",
+["timestamp"] = 1797199392,
+["id"] = "s3_4151",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:5784::::::::24:1491:::::::::|h[Slimy Murloc Scale]|h|r",
+["timestamp"] = 1797199392,
+["id"] = "s3_4152",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
+},
+["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
+},
+["color"] = {
+["r"] = 0.6666666865348816,
+["g"] = 0.6666666865348816,
+["b"] = 1,
+},
+["text"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h: |A:ping_chat_nonthreat:0:0:0:0|aLook here",
+["timestamp"] = 1797199395,
+["id"] = "s3_4153",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h",
+},
+["event"] = "CHAT_MSG_PING",
+["type"] = "PING",
+},
+["color"] = {
+["r"] = 0.6666666865348816,
+["g"] = 0.6666666865348816,
+["b"] = 1,
+},
+["text"] = "[Tank] |Hplayer:Eivind Naasen|h[Eivind Naasen]|h: |A:ping_chat_nonthreat:0:0:0:0|aLook here",
+["timestamp"] = 1797199399,
+["id"] = "s3_4154",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:5784::::::::24:1491:::::::::|h[Slimy Murloc Scale]|h|r.",
+["timestamp"] = 1797199404,
+["id"] = "s3_4155",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:5524::::::::24:1491:::::::::|h[Thick-shelled Clam]|h|r.",
+["timestamp"] = 1797199405,
+["id"] = "s3_4156",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 11 Copper.",
+["timestamp"] = 1797199405,
+["id"] = "s3_4157",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:730::::::::24:1491:::::::::|h[Murloc Eye]|h|r.",
+["timestamp"] = 1797199405,
+["id"] = "s3_4158",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:17057::::::::24:1491:::::::::|h[Shiny Fish Scales]|h|r.",
+["timestamp"] = 1797199406,
+["id"] = "s3_4159",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Gobbler",
+},
+["event"] = "CHAT_MSG_MONSTER_EMOTE",
+["type"] = "MONSTER_EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "Gobbler attempts to run away in fear!",
+["timestamp"] = 1797199429,
+["id"] = "s3_4160",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:3618::::::::24:1491:::::::::|h[Gobbler's Head]|h|r",
+["timestamp"] = 1797199432,
+["id"] = "s3_4161",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:5524::::::::24:1491:::::::::|h[Thick-shelled Clam]|h|r",
+["timestamp"] = 1797199432,
+["id"] = "s3_4162",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:5784::::::::24:1491:::::::::|h[Slimy Murloc Scale]|h|r",
+["timestamp"] = 1797199432,
+["id"] = "s3_4163",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:1751::::::::24:1491:::::::::|h[Linked Chain Pants]|h|r",
+["timestamp"] = 1797199432,
+["id"] = "s3_4164",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 39 Copper.",
+["timestamp"] = 1797199433,
+["id"] = "s3_4165",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "Eivinds Diugh receives loot: |cnIQ1:|Hitem:3618::::::::24:1491:::::::::|h[Gobbler's Head]|h|r.",
+["timestamp"] = 1797199436,
+["id"] = "s3_4166",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:17057::::::::24:1491:::::::::|h[Shiny Fish Scales]|h|r",
+["timestamp"] = 1797199439,
+["id"] = "s3_4167",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 26 Copper.",
+["timestamp"] = 1797199440,
+["id"] = "s3_4168",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_MONEY",
+["type"] = "MONEY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0,
+},
+["text"] = "Your share of the loot is 56 Copper.",
+["timestamp"] = 1797199469,
+["id"] = "s3_4169",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:5504::::::::24:1491:::::::::|h[Tangy Clam Meat]|h|r",
+["timestamp"] = 1797199619,
+["id"] = "s3_4170",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:5504::::::::24:1491:::::::::|h[Tangy Clam Meat]|h|r",
+["timestamp"] = 1797199619,
+["id"] = "s3_4171",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["r"] = 0,
+["g"] = 0.6666666865348816,
+["b"] = 0,
+},
+["text"] = "You receive loot: |cnIQ1:|Hitem:5504::::::::24:1491:::::::::|h[Tangy Clam Meat]|h|r",
+["timestamp"] = 1797199622,
+["id"] = "s3_4172",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["name"] = "Hargin Mundar",
+},
+["event"] = "CHAT_MSG_MONSTER_SAY",
+["type"] = "MONSTER_SAY",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 1,
+["b"] = 0.6235294342041016,
+},
+["text"] = "|Hplayer:Hargin Mundar:2121:MONSTER_SAY:|h[Hargin Mundar]|h says: [Dwarvish] Watch your step out there.  Many an adventure seeker has not returned from the marsh.  hic!",
+["timestamp"] = 1797199646,
+["id"] = "s3_4173",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Gnome",
+["name"] = "Eivinds Diugh",
+["sex"] = 3,
+["class"] = "PRIEST",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "|Hplayer:Eivinds Diugh:2122:TEXT_EMOTE:|h|cffffffffEivinds Diugh|r|h falls asleep. Zzzzzzz.",
+["timestamp"] = 1797199681,
+["id"] = "s3_4174",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "You fall asleep.  Zzzzzzz.",
+["timestamp"] = 1797199697,
+["id"] = "s3_4175",
+},
+{
+["recordedBy"] = "Eivind-Naasen",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Dwarf",
+["name"] = "Eivind Naasen",
+["sex"] = 2,
+["class"] = "WARRIOR",
+["level"] = 24,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_TEXT_EMOTE",
+["type"] = "EMOTE",
+},
+["color"] = {
+["r"] = 1,
+["g"] = 0.501960813999176,
+["b"] = 0.250980406999588,
+},
+["text"] = "You fall asleep.  Zzzzzzz.",
+["timestamp"] = 1797199701,
+["id"] = "s3_4176",
+},
+{
+["recordedBy"] = "Micheel-Wackson",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Thrown has increased to 2.",
+["id"] = "s3_4177",
+["timestamp"] = 1797253488,
+},
+{
+["recordedBy"] = "Micheel-Wackson",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Thrown has increased to 3.",
+["id"] = "s3_4178",
+["timestamp"] = 1797253491,
+},
+{
+["recordedBy"] = "Micheel-Wackson",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Thrown has increased to 4.",
+["id"] = "s3_4179",
+["timestamp"] = 1797253493,
+},
+{
+["recordedBy"] = "Micheel-Wackson",
+["typeInfo"] = {
+["event"] = "CHAT_MSG_SKILL",
+["type"] = "SKILL",
+},
+["color"] = {
+["b"] = 1,
+["g"] = 0.3333333432674408,
+["r"] = 0.3333333432674408,
+},
+["text"] = "Your skill in Daggers has increased to 2.",
+["id"] = "s3_4180",
+["timestamp"] = 1797253495,
+},
+{
+["recordedBy"] = "Micheel-Wackson",
+["typeInfo"] = {
+["player"] = {
+["race"] = "Scourge",
+["name"] = "Micheel Wackson",
+["sex"] = 2,
+["class"] = "ROGUE",
+["level"] = 1,
+["realm"] = "",
+},
+["event"] = "CHAT_MSG_LOOT",
+["type"] = "LOOT",
+},
+["color"] = {
+["b"] = 0,
+["g"] = 0.6666666865348816,
+["r"] = 0,
+},
+["text"] = "You receive loot: |cnIQ0:|Hitem:7073::::::::1:1488:::::::::|h[Broken Fang]|h|r",
+["id"] = "s3_4181",
+["timestamp"] = 1797253498,
 },
 },
 ["version"] = 1,

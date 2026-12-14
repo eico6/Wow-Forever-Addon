@@ -1,18 +1,6 @@
 
 CHATTYNATOR_CURRENT_PROFILE = "DEFAULT"
 CHATTYNATOR_COMMAND_HISTORY = {
-"/s feels nice",
-"/s I'm about to head out",
-"/s take care guys and enjoy your coffee ",
-"/s :)",
-"/bow",
-"/wave",
-"/kiss",
-"/hug",
-"/s GZ",
-"/sleep",
-"/y OVER HERE BABY GURL",
-"/kick",
 "/angry kiss",
 "/angry",
 "/sleep",
@@ -214,4 +202,9 @@ CHATTYNATOR_COMMAND_HISTORY = {
 " så shackle metoden fungerer :P",
 "/roll",
 "/reload",
+"/spit",
+"/sit",
+"/s we will be back",
+"/m",
+"/sw",
 }

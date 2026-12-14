@@ -8,6 +8,8 @@ ForeverOmniCCDB = {
 ["alerts"] = {
 ["enabled"] = false,
 ["combatOnly"] = true,
+["opacity"] = 0.8,
+["scale"] = 1,
 ["spells"] = {
 ["ROGUE"] = {
 ["Gouge"] = {
@@ -66,8 +68,6 @@ ForeverOmniCCDB = {
 },
 },
 },
-["scale"] = 1,
-["opacity"] = 0.8,
 ["overlay"] = true,
 ["glow"] = true,
 },
@@ -152,31 +152,38 @@ ForeverOmniCCDB = {
 ["fit"] = true,
 ["y"] = 0,
 ["font"] = "default",
-["bling"] = true,
-["anchor"] = "CENTER",
 ["colors"] = true,
+["anchor"] = "CENTER",
+["bling"] = true,
 ["x"] = 0,
 ["swipeOpacity"] = 1,
 ["finish"] = "shine",
 },
 ["pulse"] = {
-["enabled"] = false,
+["grow"] = 1.25,
+["fadeOut"] = 0.45,
 ["point"] = {
 ["y"] = 140,
 ["x"] = 0,
 ["point"] = "CENTER",
 },
-["known"] = {
-},
+["nameColor"] = "white",
 ["opacity"] = 1,
 ["minCooldown"] = 5,
-["ignore"] = {
-},
 ["combatOnly"] = false,
 ["hold"] = 0.6,
-["showName"] = true,
 ["sound"] = "none",
 ["size"] = 72,
+["enabled"] = false,
+["nameSize"] = 0,
+["ignore"] = {
+},
+["showName"] = true,
+["style"] = "clean",
+["known"] = {
+},
+["fadeIn"] = 0.12,
+["early"] = 0,
 },
 ["buffs"] = {
 ["enabled"] = false,
@@ -195,6 +202,7 @@ ForeverOmniCCDB = {
 ["language"] = "en",
 ["chars"] = {
 ["Badboy - ?"] = "Default",
+["Micheel - ?"] = "Default",
 ["Eivind - ?"] = "Default",
 ["Oldmen - ?"] = "Default",
 ["Aox - ?"] = "Default",

@@ -14,18 +14,18 @@ OpenMapCharDB = {
 ["name"] = "Stormwind City",
 ["y"] = 0.7537094950675964,
 },
-["flightsKnownV"] = 2,
-["cvars"] = {
-},
-["unexplored"] = "hide",
 ["flightsKnown"] = {
 ["Darkshire, Duskwood"] = true,
 ["Sentinel Hill, Westfall"] = true,
 ["Ironforge, Dun Morogh"] = true,
+["Refuge Pointe, Arathi"] = true,
 ["Thelsamar, Loch Modan"] = true,
 ["Southshore, Hillsbrad"] = true,
 ["Stormwind, Elwynn"] = true,
-["Refuge Pointe, Arathi"] = true,
 },
+["unexplored"] = "hide",
+["cvars"] = {
+},
+["flightsKnownV"] = 2,
 },
 }

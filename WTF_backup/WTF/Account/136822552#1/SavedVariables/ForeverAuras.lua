@@ -3,6 +3,20 @@ ForeverAurasSaved = {
 ["dynamicIconCache"] = {
 },
 ["editor_tab_spaces"] = 4,
+["login_squelch_time"] = 10,
+["totemSpells"] = {
+},
+["editor_font_size"] = 12,
+["lastArchiveClear"] = 1797253029,
+["minimap"] = {
+["minimapPos"] = 204.7091480695568,
+["hide"] = true,
+},
+["historyCutoff"] = 730,
+["dbVersion"] = 94,
+["migrationCutoff"] = 730,
+["features"] = {
+},
 ["displays"] = {
 ["Battle Shout"] = {
 ["iconSource"] = -1,
@@ -30,11 +44,8 @@ ForeverAurasSaved = {
 {
 ["trigger"] = {
 ["type"] = "secretAura",
-["auraRankSpellIDs"] = {
-"Battle Shout",
-},
-["auraspellids"] = {
-},
+["useExactSpellId"] = true,
+["subeventSuffix"] = "_CAST_START",
 ["auraTracking"] = "native",
 ["auraReadableSettings"] = {
 ["debuffType"] = "HELPFUL",
@@ -42,12 +53,15 @@ ForeverAurasSaved = {
 ["event"] = "Health",
 ["unit"] = "player",
 ["secretUseRankSpellIDs"] = true,
-["subeventSuffix"] = "_CAST_START",
+["auraspellids"] = {
+},
 ["spellIds"] = {
 },
 ["names"] = {
 },
-["useExactSpellId"] = true,
+["auraRankSpellIDs"] = {
+"Battle Shout",
+},
 ["subeventPrefix"] = "SPELL",
 ["secretUseSpellIDs"] = false,
 ["debuffType"] = "HELPFUL",
@@ -57,7 +71,7 @@ ForeverAurasSaved = {
 },
 ["activeTriggerMode"] = 1,
 },
-["internalVersion"] = 93,
+["internalVersion"] = 94,
 ["progressSource"] = {
 -1,
 "",
@@ -119,8 +133,8 @@ ForeverAurasSaved = {
 ["text_shadowYOffset"] = 0,
 ["text_text_format_p_time_format"] = -3,
 ["text_wordWrap"] = "WordWrap",
-["text_visible"] = true,
 ["text_fontType"] = "OUTLINE",
+["text_visible"] = true,
 ["text_anchorYOffset"] = 9,
 ["anchor_point"] = "CENTER",
 ["text_fontSize"] = 12,
@@ -251,7 +265,7 @@ ForeverAurasSaved = {
 },
 },
 },
-["internalVersion"] = 93,
+["internalVersion"] = 94,
 ["animation"] = {
 ["start"] = {
 ["type"] = "none",
@@ -311,16 +325,16 @@ ForeverAurasSaved = {
 ["selfPoint"] = "CENTER",
 ["blizzardFlowSpacing"] = 4,
 ["blizzardFlowGrowth"] = "RIGHT",
-["frameStrata"] = 1,
+["alpha"] = 1,
 ["id"] = "Buffs",
 ["config"] = {
 },
-["alpha"] = 1,
+["frameStrata"] = 1,
 ["anchorFrameType"] = "SELECTFRAME",
 ["authorOptions"] = {
 },
-["borderInset"] = 1,
 ["uid"] = "LnUrzxZM7nu",
+["borderInset"] = 1,
 ["borderOffset"] = 4,
 ["conditions"] = {
 },
@@ -365,27 +379,8 @@ ForeverAurasSaved = {
 },
 },
 },
-["internalVersion"] = 93,
-["animation"] = {
-["start"] = {
-["type"] = "none",
-["easeStrength"] = 3,
-["duration_type"] = "seconds",
-["easeType"] = "none",
-},
-["main"] = {
-["type"] = "none",
-["easeStrength"] = 3,
-["duration_type"] = "seconds",
-["easeType"] = "none",
-},
-["finish"] = {
-["type"] = "none",
-["easeStrength"] = 3,
-["duration_type"] = "seconds",
-["easeType"] = "none",
-},
-},
+["internalVersion"] = 94,
+["selfPoint"] = "CENTER",
 ["subRegions"] = {
 },
 ["load"] = {
@@ -419,10 +414,29 @@ ForeverAurasSaved = {
 ["borderSize"] = 2,
 ["borderOffset"] = 4,
 ["borderInset"] = 1,
-["selfPoint"] = "CENTER",
+["animation"] = {
+["start"] = {
+["type"] = "none",
+["easeStrength"] = 3,
+["duration_type"] = "seconds",
+["easeType"] = "none",
+},
+["main"] = {
+["type"] = "none",
+["easeStrength"] = 3,
+["duration_type"] = "seconds",
+["easeType"] = "none",
+},
+["finish"] = {
+["type"] = "none",
+["easeStrength"] = 3,
+["duration_type"] = "seconds",
+["easeType"] = "none",
+},
+},
 ["id"] = "WARRIOR",
 ["xOffset"] = 0,
-["alpha"] = 1,
+["frameStrata"] = 1,
 ["anchorFrameType"] = "SCREEN",
 ["config"] = {
 },
@@ -438,24 +452,10 @@ ForeverAurasSaved = {
 },
 ["information"] = {
 },
-["frameStrata"] = 1,
+["alpha"] = 1,
 },
 },
-["totemSpells"] = {
-},
-["login_squelch_time"] = 10,
-["lastArchiveClear"] = 1794684060,
-["minimap"] = {
-["minimapPos"] = 204.7091480695568,
-["hide"] = true,
-},
-["historyCutoff"] = 730,
-["dbVersion"] = 93,
-["migrationCutoff"] = 730,
-["features"] = {
-},
-["editor_font_size"] = 12,
-["lastUpgrade"] = 1795726819,
+["lastUpgrade"] = 1797189643,
 ["totemNames"] = {
 },
 ["registered"] = {

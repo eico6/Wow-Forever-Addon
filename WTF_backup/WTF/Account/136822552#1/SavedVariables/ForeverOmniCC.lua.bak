@@ -5,10 +5,11 @@ ForeverOmniCCDB = {
 },
 ["chars"] = {
 ["Badboy - ?"] = "Default",
+["Aox - ?"] = "Default",
 ["Eivind - ?"] = "Default",
 ["Oldmen - ?"] = "Default",
-["Aox - ?"] = "Default",
 ["Baby - ?"] = "Default",
+["Micheel - ?"] = "Default",
 },
 ["minimap"] = {
 ["hide"] = true,
@@ -21,8 +22,6 @@ ForeverOmniCCDB = {
 ["combatOnly"] = true,
 ["glow"] = true,
 ["scale"] = 1,
-["opacity"] = 0.8,
-["overlay"] = true,
 ["spells"] = {
 ["WARRIOR"] = {
 ["Taunt"] = {
@@ -81,6 +80,8 @@ ForeverOmniCCDB = {
 },
 },
 },
+["overlay"] = true,
+["opacity"] = 0.8,
 },
 ["debuffs"] = {
 ["enabled"] = false,
@@ -160,10 +161,10 @@ ForeverOmniCCDB = {
 ["swipeOpacity"] = 1,
 ["controlNumbers"] = true,
 ["font"] = "default",
-["bling"] = true,
+["colors"] = true,
 ["y"] = 0,
 ["x"] = 0,
-["colors"] = true,
+["bling"] = true,
 ["anchor"] = "CENTER",
 ["fit"] = true,
 ["outline"] = "thin",
@@ -171,23 +172,30 @@ ForeverOmniCCDB = {
 ["finish"] = "shine",
 },
 ["pulse"] = {
-["enabled"] = false,
+["grow"] = 1.25,
+["fadeOut"] = 0.45,
 ["point"] = {
 ["y"] = 140,
 ["x"] = 0,
 ["point"] = "CENTER",
 },
-["known"] = {
-},
+["nameColor"] = "white",
 ["opacity"] = 1,
 ["minCooldown"] = 5,
-["ignore"] = {
-},
 ["combatOnly"] = false,
 ["hold"] = 0.6,
-["showName"] = true,
 ["sound"] = "none",
 ["size"] = 72,
+["enabled"] = false,
+["nameSize"] = 0,
+["ignore"] = {
+},
+["showName"] = true,
+["style"] = "clean",
+["early"] = 0,
+["fadeIn"] = 0.12,
+["known"] = {
+},
 },
 ["buffs"] = {
 ["enabled"] = false,

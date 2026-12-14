@@ -6,6 +6,7 @@ WT_Minimap = {
 }
 WT_WeaponGrouping = "weaponskill"
 WT_ShowKnownWeaponSkills = false
+WT_ShowKnownAbilities = nil
 WT_SpellDisplay = "ledger"
 WT_SideBySide = false
 WT_ScrollTwoPages = true

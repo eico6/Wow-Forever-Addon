@@ -1,0 +1,51 @@
+
+ForeverDungeonJournalCharacterDB = {
+["shownDungeons"] = {
+},
+["favouriteItems"] = {
+},
+["realLastCount"] = 0,
+["trackedDungeons"] = {
+},
+["rpgOwner"] = {
+["class"] = "ROGUE",
+["race"] = "Scourge",
+["faction"] = "Horde",
+},
+["rpgQuests"] = {
+},
+["arrowDone"] = {
+},
+["trackerSlots"] = {
+},
+["runTracker"] = {
+},
+["rpgKills"] = {
+},
+["arrowChains"] = {
+},
+["hiddenDungeons"] = {
+},
+["journalMode"] = "gamer",
+["runLog"] = {
+["nextID"] = 1,
+["runs"] = {
+},
+},
+["lootFilter"] = {
+["armorTypes"] = {
+},
+["stats"] = {
+},
+["recipes"] = false,
+["schools"] = {
+},
+["matchAll"] = true,
+["resists"] = {
+},
+["weaponTypes"] = {
+},
+["enabled"] = false,
+["classOnly"] = false,
+},
+}

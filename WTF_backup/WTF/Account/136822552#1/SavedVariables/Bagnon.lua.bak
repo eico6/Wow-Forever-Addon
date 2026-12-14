@@ -88,8 +88,7 @@ Bagnon_Sets = {
 },
 },
 ["bank"] = {
-["color"] = {
-},
+["money"] = false,
 ["rules"] = {
 ["sidebar"] = {
 "all",
@@ -103,20 +102,21 @@ Bagnon_Sets = {
 ["point"] = "TOPRIGHT",
 ["activeRules"] = {
 },
-["money"] = false,
+["color"] = {
+},
 ["broker"] = false,
 ["alpha"] = 1,
 ["breaks"] = {
 },
 ["y"] = -419.5704434817847,
 ["x"] = -695.3835681626961,
-["sort"] = true,
+["search"] = true,
 ["skin"] = "Bagnonium",
 ["options"] = false,
 ["borderColor"] = {
 },
 ["bagToggle"] = false,
-["search"] = true,
+["sort"] = true,
 },
 },
 ["countGuild"] = false,
@@ -129,15 +129,15 @@ Bagnon_Sets = {
 },
 ["soul"] = {
 },
-["leather"] = {
+["inscribe"] = {
 },
 ["mine"] = {
 },
 ["gem"] = {
 },
-["inscribe"] = {
+["leather"] = {
 },
-["reagent"] = {
+["fridge"] = {
 },
 ["engineer"] = {
 },
@@ -145,7 +145,7 @@ Bagnon_Sets = {
 },
 ["tackle"] = {
 },
-["fridge"] = {
+["reagent"] = {
 },
 ["enchant"] = {
 },
