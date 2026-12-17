@@ -1,8 +1,3 @@
-VER 3 0100000000000002 " " "134400"
-#showtooltip Revenge
-/startattack
-/cast Revenge
-END
 VER 3 0100000000000006 " " "134400"
 #showtooltip Shield Bash
 /equipslot 16 item:6323
@@ -24,6 +19,11 @@ VER 3 0100000000000004 " " "134400"
 #showtooltip Mocking Blow
 /cast Battle Stance
 /cast Mocking Blow
+END
+VER 3 0100000000000002 " " "134400"
+#showtooltip Revenge
+/startattack
+/cast Revenge
 END
 VER 3 0100000000000003 "swap" "135578"
 #showtooltip

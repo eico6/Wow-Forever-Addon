@@ -4,14 +4,6 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["favouriteItems"] = {
 },
-["realLastCount"] = 0,
-["trackedDungeons"] = {
-},
-["rpgOwner"] = {
-["class"] = "ROGUE",
-["race"] = "Scourge",
-["faction"] = "Horde",
-},
 ["lootFilter"] = {
 ["armorTypes"] = {
 },
@@ -27,6 +19,21 @@ ForeverDungeonJournalCharacterDB = {
 ["enabled"] = false,
 ["weaponTypes"] = {
 },
+},
+["realLastCount"] = 0,
+["trackedDungeons"] = {
+},
+["hearthSpot"] = {
+["y"] = 0.5209449529647827,
+["mapID"] = 1420,
+["name"] = "Gallows' End Tavern",
+["x"] = 0.6171634197235107,
+["v"] = 2,
+},
+["rpgOwner"] = {
+["class"] = "ROGUE",
+["race"] = "Scourge",
+["faction"] = "Horde",
 },
 ["arrowDone"] = {
 },
@@ -47,5 +54,6 @@ ForeverDungeonJournalCharacterDB = {
 },
 },
 ["rpgQuests"] = {
+[92422] = true,
 },
 }

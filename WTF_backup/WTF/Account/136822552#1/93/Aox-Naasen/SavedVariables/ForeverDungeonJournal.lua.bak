@@ -1,57 +1,181 @@
 
 ForeverDungeonJournalCharacterDB = {
+["trackedDungeons"] = {
+},
+["hearthSpot"] = {
+["y"] = 0.2995753288269043,
+["mapID"] = 1413,
+["name"] = "The Crossroads",
+["x"] = 0.5198750495910645,
+["v"] = 2,
+},
+["rpgMaps"] = {
+},
+["rpgKills"] = {
+},
+["runLog"] = {
+["nextID"] = 2,
+["runs"] = {
+{
+["deathTimes"] = {
+},
+["lastSeen"] = 1797509434,
+["itemValue"] = 619,
+["dungeon"] = "Ragefire Chasm",
+["kills"] = {
+{
+["m"] = "Earthborer",
+["t"] = 1797502148,
+["x"] = 192,
+},
+{
+["a"] = 1,
+["t"] = 1797502171,
+["m"] = "Earthborer",
+["x"] = 192,
+},
+{
+["a"] = 1,
+["t"] = 1797502256,
+["m"] = "Molten Elemental",
+["x"] = 242,
+},
+{
+["a"] = 1,
+["t"] = 1797502306,
+["m"] = "Earthborer",
+["x"] = 230,
+},
+{
+["a"] = 1,
+["t"] = 1797506623,
+["x"] = 192,
+["m"] = "Earthborer",
+},
+{
+["a"] = 1,
+["t"] = 1797506690,
+["x"] = 230,
+["m"] = "Earthborer",
+},
+{
+["a"] = 1,
+["t"] = 1797508436,
+["x"] = 230,
+["m"] = "Earthborer",
+},
+{
+["a"] = 1,
+["t"] = 1797508638,
+["x"] = 192,
+["m"] = "Earthborer",
+},
+},
+["killedG"] = {
+},
+["created"] = 1797502148,
+["deaths"] = 0,
+["outside"] = {
+["why"] = "stepped",
+["t"] = 1797509434,
+},
+["id"] = 1,
+["firstKill"] = 1797502148,
+["needs"] = {
+},
+["instanceName"] = "Ragefire Chasm",
+["seen"] = {
+},
+["otherXP"] = 0,
+["exits"] = {
+{
+["why"] = "stepped",
+["t"] = 1797502316,
+["back"] = 1797506593,
+},
+{
+["why"] = "stepped",
+["t"] = 1797506856,
+["back"] = 1797506946,
+},
+{
+["why"] = "stepped",
+["t"] = 1797506989,
+["back"] = 1797508396,
+},
+{
+["why"] = "stepped",
+["t"] = 1797509434,
+},
+},
+["party"] = {
+["Aox-Naasen"] = "WARRIOR",
+},
+["map"] = 389,
+["firstTrash"] = 1797502148,
+},
+},
+},
+["arrowChains"] = {
+},
 ["shownDungeons"] = {
 },
 ["favouriteItems"] = {
 },
-["lootFilter"] = {
-["armorTypes"] = {
+["realLastCount"] = 0,
+["trackerSlots"] = {
 },
-["stats"] = {
+["rpgQuests"] = {
+[5728] = true,
+[5723] = true,
+[914] = true,
+[5722] = true,
+[5761] = true,
 },
-["recipes"] = false,
-["schools"] = {
+["arrowDone"] = {
 },
-["matchAll"] = true,
-["resists"] = {
+["flightPointsVersion"] = 2,
+["flightPoints"] = {
+["thunder bluff, mulgore"] = true,
+["orgrimmar, durotar"] = true,
+["crossroads, the barrens"] = true,
+["camp taurajo, the barrens"] = true,
 },
-["weaponTypes"] = {
-},
-["enabled"] = false,
-["classOnly"] = false,
-},
-["trackedDungeons"] = {
+["runTracker"] = {
 },
 ["rpgOwner"] = {
 ["class"] = "WARRIOR",
 ["race"] = "Tauren",
 ["faction"] = "Horde",
 },
-["trackerSlots"] = {
-},
-["arrowDone"] = {
-},
-["hearthSpot"] = {
-["y"] = 0.6410599946975708,
-["mapID"] = 1412,
-["name"] = "Bloodhoof Village",
-["x"] = 0.4598020911216736,
-["v"] = 2,
-},
-["arrowChains"] = {
-},
-["rpgKills"] = {
-},
-["runTracker"] = {
-},
 ["hiddenDungeons"] = {
 },
 ["journalMode"] = "gamer",
-["runLog"] = {
-["nextID"] = 1,
-["runs"] = {
+["rpgTrash"] = {
+["Ragefire Chasm"] = {
+["seen"] = {
+["Creature-0-11860-389-3781582-11320-39923491FF"] = true,
+["Creature-0-27599-389-4515973-11320-2390AF9073"] = true,
+["Creature-0-58194-389-4170846-11320-7209161951"] = true,
+["Creature-0-46401-389-11674625-11320-569812D869"] = true,
+},
+["n"] = 4,
 },
 },
-["rpgQuests"] = {
+["lootFilter"] = {
+["enabled"] = false,
+["classOnly"] = false,
+["weaponTypes"] = {
+},
+["schools"] = {
+},
+["matchAll"] = true,
+["resists"] = {
+},
+["recipes"] = false,
+["stats"] = {
+},
+["armorTypes"] = {
+},
 },
 }

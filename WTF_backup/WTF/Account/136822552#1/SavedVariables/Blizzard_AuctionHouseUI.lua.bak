@@ -47,7 +47,7 @@ g_auctionHouseSortsBySearchContext = {
 },
 {
 ["reverseSort"] = false,
-["sortOrder"] = 1,
+["sortOrder"] = 2,
 },
 },
 {

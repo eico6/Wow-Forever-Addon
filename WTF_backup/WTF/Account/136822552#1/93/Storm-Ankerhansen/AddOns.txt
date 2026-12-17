@@ -29,3 +29,6 @@ Questie: enabled
 QuestieDB: enabled
 QuestieTrace: enabled
 WhatsTraining: enabled
+Blizzard_ObjectiveTracker: enabled
+Blizzard_CompactRaidFrames: enabled
+ForeverAurasCompanion: enabled

@@ -31,7 +31,7 @@ Bagnon_Sets = {
 ["itemScale"] = 1,
 ["y"] = 219.5962982177734,
 ["bagBreak"] = 0,
-["x"] = -210.8094714830086,
+["x"] = -210.8098376939461,
 ["search"] = false,
 ["broker"] = false,
 ["reverseSlots"] = false,
@@ -88,7 +88,7 @@ Bagnon_Sets = {
 },
 },
 ["bank"] = {
-["sort"] = true,
+["search"] = true,
 ["rules"] = {
 ["sidebar"] = {
 "all",
@@ -101,22 +101,22 @@ Bagnon_Sets = {
 },
 ["point"] = "TOPRIGHT",
 ["bagToggle"] = false,
-["money"] = false,
-["borderColor"] = {
+["color"] = {
 },
+["broker"] = false,
 ["alpha"] = 1,
 ["breaks"] = {
 },
 ["y"] = -419.5704434817847,
 ["x"] = -695.3835681626961,
-["search"] = true,
-["broker"] = false,
-["options"] = false,
+["sort"] = true,
 ["skin"] = "Bagnonium",
+["options"] = false,
+["borderColor"] = {
+},
 ["activeRules"] = {
 },
-["color"] = {
-},
+["money"] = false,
 },
 },
 ["countGuild"] = false,
@@ -129,15 +129,15 @@ Bagnon_Sets = {
 },
 ["soul"] = {
 },
-["reagent"] = {
+["fridge"] = {
 },
 ["mine"] = {
 },
 ["engineer"] = {
 },
-["inscribe"] = {
+["leather"] = {
 },
-["fridge"] = {
+["reagent"] = {
 },
 ["gem"] = {
 },
@@ -145,7 +145,7 @@ Bagnon_Sets = {
 },
 ["tackle"] = {
 },
-["leather"] = {
+["inscribe"] = {
 },
 ["normal"] = {
 },
@@ -157,12 +157,12 @@ Bagnon_Sets = {
 },
 ["countItems"] = false,
 ["depositAccount"] = true,
-["slotBackground"] = 2,
-["customRules"] = {
-},
 ["display"] = {
 },
+["customRules"] = {
+},
+["locked"] = false,
 ["glowAlpha"] = 0.1,
 ["countPerFaction"] = true,
-["locked"] = false,
+["slotBackground"] = 2,
 }

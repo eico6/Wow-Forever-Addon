@@ -1,16 +1,33 @@
 VER 3 0100000000000001 " " "134400"
-#showtooltip Charge
+#showtooltip charge
 /startattack
 /cast Battle Stance
-/cast Charge
+/cast charge
 END
-VER 3 0100000000000003 "2H" "134400"
-#showtooltip
-/equipslot 16 item:4964
+VER 3 0100000000000004 " " "134400"
+#showtooltip Mocking Blow
+/cast Battle Stance
+/cast Mocking Blow
 END
-VER 3 0100000000000002 "swap" "134400"
+VER 3 0100000000000007 " " "134400"
 #showtooltip
 /equipslot [noequipped:Shields] 16 item:2075
-/equipslot [noequipped:Shields] 17 item:286740
+/equipslot [noequipped:Shields] 17 item:3649
 /equip [equipped:Shields] item:4964
+END
+VER 3 0100000000000008 " " "134400"
+#showtooltip Shield Bash
+/equipslot 16 item:2075
+/equipslot 17 item:3649
+/cast Shield Bash
+END
+VER 3 0100000000000002 " " "134400"
+#showtooltip Revenge
+/startattack
+/cast Revenge
+END
+VER 3 0100000000000005 " " "134400"
+#showtooltip Disarm
+/cast Defensive Stance
+/cast Disarm
 END

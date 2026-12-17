@@ -4,6 +4,13 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["favouriteItems"] = {
 },
+["hearthSpot"] = {
+["y"] = 0.5209449529647827,
+["mapID"] = 1420,
+["name"] = "Gallows' End Tavern",
+["x"] = 0.6171634197235107,
+["v"] = 2,
+},
 ["realLastCount"] = 0,
 ["trackedDungeons"] = {
 },

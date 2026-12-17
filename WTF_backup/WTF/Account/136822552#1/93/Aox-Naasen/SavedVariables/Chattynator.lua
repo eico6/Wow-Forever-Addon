@@ -103,4 +103,11 @@ CHATTYNATOR_COMMAND_HISTORY = {
 "/m",
 "/sw",
 "/m",
+"/questie",
+"/reload",
+"/sw",
+"/RELOAD",
+"/s wroom",
+"/moo",
+"/wa",
 }
