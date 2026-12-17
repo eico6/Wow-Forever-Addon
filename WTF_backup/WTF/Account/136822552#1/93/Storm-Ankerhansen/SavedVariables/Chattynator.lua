@@ -18,4 +18,7 @@ CHATTYNATOR_COMMAND_HISTORY = {
 "/Wa",
 "/wa",
 "/WA",
+"/dance",
+"/wa",
+"/dance",
 }

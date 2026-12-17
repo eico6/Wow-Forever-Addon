@@ -21,28 +21,28 @@ Bagnon_Sets = {
 ["activeRules"] = {
 ["sidebar"] = "all",
 },
-["partialFirst"] = false,
-["bagToggle"] = false,
-["serverSort"] = true,
-["options"] = false,
-["reverseBags"] = false,
-["money"] = true,
-["skin"] = "Bagnonium",
-["itemScale"] = 1,
-["y"] = 219.5962982177734,
-["bagBreak"] = 0,
-["x"] = -210.8098376939461,
-["search"] = false,
-["broker"] = false,
-["reverseSlots"] = false,
-["brokerObject"] = "DetailsStreamer",
+["spacing"] = 2,
 ["color"] = {
 0,
 0,
 0,
 0.5,
 },
-["spacing"] = 2,
+["serverSort"] = true,
+["options"] = false,
+["brokerObject"] = "DetailsStreamer",
+["money"] = true,
+["skin"] = "Bagnonium",
+["itemScale"] = 1,
+["bagBreak"] = 0,
+["y"] = 219.5962982177734,
+["x"] = -210.8098376939461,
+["search"] = false,
+["broker"] = false,
+["reverseSlots"] = false,
+["reverseBags"] = false,
+["bagToggle"] = false,
+["partialFirst"] = false,
 },
 ["vault"] = {
 ["rules"] = {
@@ -88,7 +88,8 @@ Bagnon_Sets = {
 },
 },
 ["bank"] = {
-["search"] = true,
+["color"] = {
+},
 ["rules"] = {
 ["sidebar"] = {
 "all",
@@ -100,9 +101,9 @@ Bagnon_Sets = {
 },
 },
 ["point"] = "TOPRIGHT",
-["bagToggle"] = false,
-["color"] = {
+["activeRules"] = {
 },
+["money"] = false,
 ["broker"] = false,
 ["alpha"] = 1,
 ["breaks"] = {
@@ -114,42 +115,41 @@ Bagnon_Sets = {
 ["options"] = false,
 ["borderColor"] = {
 },
-["activeRules"] = {
-},
-["money"] = false,
+["bagToggle"] = false,
+["search"] = true,
 },
 },
 ["countGuild"] = false,
 ["color"] = {
 ["quiver"] = {
 },
-["account"] = {
+["herb"] = {
 },
-["enchant"] = {
+["normal"] = {
 },
 ["soul"] = {
 },
-["fridge"] = {
+["leather"] = {
 },
 ["mine"] = {
 },
-["engineer"] = {
+["gem"] = {
 },
-["leather"] = {
+["inscribe"] = {
 },
 ["reagent"] = {
 },
-["gem"] = {
+["engineer"] = {
 },
 ["key"] = {
 },
 ["tackle"] = {
 },
-["inscribe"] = {
+["fridge"] = {
 },
-["normal"] = {
+["enchant"] = {
 },
-["herb"] = {
+["account"] = {
 },
 },
 ["countCurrency"] = true,
@@ -162,7 +162,7 @@ Bagnon_Sets = {
 ["customRules"] = {
 },
 ["locked"] = false,
-["glowAlpha"] = 0.1,
 ["countPerFaction"] = true,
+["glowAlpha"] = 0.1,
 ["slotBackground"] = 2,
 }

@@ -17,9 +17,9 @@ WT_Crafting = {
 ["world_object"] = false,
 ["trainer"] = true,
 ["drop"] = false,
-["vendor"] = true,
 ["quest"] = true,
 ["crafted"] = false,
+["vendor"] = true,
 },
 ["collapsedSections"] = {
 },

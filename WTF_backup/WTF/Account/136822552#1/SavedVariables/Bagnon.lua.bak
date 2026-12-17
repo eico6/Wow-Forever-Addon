@@ -21,28 +21,28 @@ Bagnon_Sets = {
 ["activeRules"] = {
 ["sidebar"] = "all",
 },
-["spacing"] = 2,
+["partialFirst"] = false,
+["bagToggle"] = false,
+["serverSort"] = true,
+["options"] = false,
+["reverseBags"] = false,
+["money"] = true,
+["skin"] = "Bagnonium",
+["itemScale"] = 1,
+["y"] = 219.5962982177734,
+["bagBreak"] = 0,
+["x"] = -210.8098376939461,
+["search"] = false,
+["broker"] = false,
+["reverseSlots"] = false,
+["brokerObject"] = "DetailsStreamer",
 ["color"] = {
 0,
 0,
 0,
 0.5,
 },
-["serverSort"] = true,
-["options"] = false,
-["brokerObject"] = "DetailsStreamer",
-["money"] = true,
-["skin"] = "Bagnonium",
-["itemScale"] = 1,
-["bagBreak"] = 0,
-["y"] = 219.5962982177734,
-["x"] = -210.8098376939461,
-["search"] = false,
-["broker"] = false,
-["reverseSlots"] = false,
-["reverseBags"] = false,
-["bagToggle"] = false,
-["partialFirst"] = false,
+["spacing"] = 2,
 },
 ["vault"] = {
 ["rules"] = {
@@ -88,8 +88,7 @@ Bagnon_Sets = {
 },
 },
 ["bank"] = {
-["color"] = {
-},
+["sort"] = true,
 ["rules"] = {
 ["sidebar"] = {
 "all",
@@ -101,8 +100,7 @@ Bagnon_Sets = {
 },
 },
 ["point"] = "TOPRIGHT",
-["activeRules"] = {
-},
+["bagToggle"] = false,
 ["money"] = false,
 ["skin"] = "Bagnonium",
 ["alpha"] = 1,
@@ -110,46 +108,48 @@ Bagnon_Sets = {
 },
 ["y"] = -419.5704434817847,
 ["x"] = -695.3835681626961,
-["sort"] = true,
+["search"] = true,
 ["borderColor"] = {
 },
 ["options"] = false,
 ["broker"] = false,
-["bagToggle"] = false,
-["search"] = true,
+["activeRules"] = {
+},
+["color"] = {
+},
 },
 },
 ["countGuild"] = false,
 ["color"] = {
 ["quiver"] = {
 },
-["herb"] = {
+["account"] = {
 },
-["normal"] = {
+["enchant"] = {
 },
 ["soul"] = {
 },
-["leather"] = {
+["reagent"] = {
 },
 ["mine"] = {
 },
-["gem"] = {
+["engineer"] = {
 },
 ["inscribe"] = {
 },
-["reagent"] = {
+["fridge"] = {
 },
-["engineer"] = {
+["gem"] = {
 },
 ["key"] = {
 },
 ["tackle"] = {
 },
-["fridge"] = {
+["leather"] = {
 },
-["enchant"] = {
+["normal"] = {
 },
-["account"] = {
+["herb"] = {
 },
 },
 ["countCurrency"] = true,
@@ -161,8 +161,8 @@ Bagnon_Sets = {
 ["customRules"] = {
 },
 ["slotBackground"] = 2,
-["countPerFaction"] = true,
 ["glowAlpha"] = 0.1,
+["countPerFaction"] = true,
 ["display"] = {
 },
 }

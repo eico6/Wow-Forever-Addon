@@ -30,11 +30,10 @@ WSTProfileDB = {
 },
 ["warnedMissingLegacy"] = true,
 },
-["Robbery Inc"] = {
+["Micheel - "] = {
 ["migratedLegacy"] = {
-["Robbery - "] = true,
+["Micheel - "] = true,
 },
-["warnedMissingLegacy"] = true,
 },
 ["Aox Naasen"] = {
 ["migratedLegacy"] = {
@@ -47,10 +46,11 @@ WSTProfileDB = {
 },
 ["warnedMissingLegacy"] = true,
 },
-["Micheel - "] = {
+["Robbery Inc"] = {
 ["migratedLegacy"] = {
-["Micheel - "] = true,
+["Robbery - "] = true,
 },
+["warnedMissingLegacy"] = true,
 },
 },
 ["profileKeys"] = {
@@ -59,13 +59,55 @@ WSTProfileDB = {
 ["Baby Boyen"] = "Baby - ",
 ["Eivind Naasen"] = "Eivind - ",
 ["Micheel Wackson"] = "Micheel - ",
-["Robbery Inc"] = "Robbery - ",
+["Micheel - "] = "Micheel - ",
 ["Aox Naasen"] = "Aox - ",
 ["Badboy Jim"] = "Default",
-["Micheel - "] = "Micheel - ",
+["Robbery Inc"] = "Robbery - ",
 },
 ["profiles"] = {
 ["Aox - "] = {
+["core"] = {
+["welcome_message"] = false,
+},
+["player"] = {
+["ooc_alpha"] = 0,
+["show_border"] = true,
+["main_g"] = 0.615686297416687,
+["queued_b"] = 0.1843137294054031,
+["show_left_text"] = false,
+["width"] = 160,
+["is_locked"] = true,
+["y_offset"] = -159,
+["main_b"] = 0.8039215803146362,
+["queued_g"] = 0.686274528503418,
+["height"] = 8,
+["show_right_text"] = false,
+["show_offhand"] = false,
+["main_r"] = 0.2078431397676468,
+},
+["castbar"] = {
+["is_locked"] = true,
+},
+["target"] = {
+["ooc_alpha"] = 0,
+["show_border"] = true,
+["main_g"] = 0.294117659330368,
+["show_left_text"] = false,
+["width"] = 160,
+["y_offset"] = -178,
+["main_b"] = 0.07058823853731155,
+["is_locked"] = true,
+["height"] = 8,
+["show_right_text"] = false,
+["show_offhand"] = false,
+["main_r"] = 0.800000011920929,
+},
+["hunter"] = {
+["enabled"] = false,
+["is_locked"] = true,
+},
+},
+["Default"] = {
 ["core"] = {
 ["welcome_message"] = false,
 },
@@ -106,8 +148,53 @@ WSTProfileDB = {
 ["enabled"] = false,
 ["is_locked"] = true,
 },
+["range"] = {
+["is_locked"] = true,
 },
-["Default"] = {
+},
+["Robbery - "] = {
+["core"] = {
+["welcome_message"] = false,
+},
+["player"] = {
+["ooc_alpha"] = 0,
+["show_border"] = true,
+["main_g"] = 0.615686297416687,
+["queued_b"] = 0.1843137294054031,
+["show_left_text"] = false,
+["width"] = 160,
+["is_locked"] = true,
+["y_offset"] = -159,
+["main_b"] = 0.8039215803146362,
+["queued_g"] = 0.686274528503418,
+["height"] = 8,
+["show_right_text"] = false,
+["show_offhand"] = false,
+["main_r"] = 0.2078431397676468,
+},
+["castbar"] = {
+["is_locked"] = true,
+},
+["target"] = {
+["ooc_alpha"] = 0,
+["show_border"] = true,
+["main_g"] = 0.294117659330368,
+["show_left_text"] = false,
+["width"] = 160,
+["y_offset"] = -178,
+["main_b"] = 0.07058823853731155,
+["is_locked"] = true,
+["height"] = 8,
+["show_right_text"] = false,
+["show_offhand"] = false,
+["main_r"] = 0.800000011920929,
+},
+["hunter"] = {
+["enabled"] = false,
+["is_locked"] = true,
+},
+},
+["Micheel - "] = {
 ["core"] = {
 ["welcome_message"] = false,
 },
@@ -149,90 +236,6 @@ WSTProfileDB = {
 ["is_locked"] = true,
 },
 ["range"] = {
-["is_locked"] = true,
-},
-},
-["Robbery - "] = {
-["core"] = {
-["welcome_message"] = false,
-},
-["player"] = {
-["ooc_alpha"] = 0,
-["show_border"] = true,
-["main_g"] = 0.615686297416687,
-["queued_b"] = 0.1843137294054031,
-["show_left_text"] = false,
-["width"] = 160,
-["show_right_text"] = false,
-["y_offset"] = -159,
-["main_b"] = 0.8039215803146362,
-["queued_g"] = 0.686274528503418,
-["height"] = 8,
-["is_locked"] = true,
-["show_offhand"] = false,
-["main_r"] = 0.2078431397676468,
-},
-["castbar"] = {
-["is_locked"] = true,
-},
-["target"] = {
-["ooc_alpha"] = 0,
-["show_border"] = true,
-["main_g"] = 0.294117659330368,
-["show_left_text"] = false,
-["width"] = 160,
-["y_offset"] = -178,
-["main_b"] = 0.07058823853731155,
-["show_right_text"] = false,
-["height"] = 8,
-["is_locked"] = true,
-["show_offhand"] = false,
-["main_r"] = 0.800000011920929,
-},
-["hunter"] = {
-["enabled"] = false,
-["is_locked"] = true,
-},
-},
-["Eivind - "] = {
-["core"] = {
-["welcome_message"] = false,
-},
-["player"] = {
-["ooc_alpha"] = 0,
-["show_border"] = true,
-["main_g"] = 0.615686297416687,
-["queued_b"] = 0.1843137294054031,
-["show_left_text"] = false,
-["width"] = 160,
-["is_locked"] = true,
-["y_offset"] = -159,
-["main_b"] = 0.8039215803146362,
-["queued_g"] = 0.686274528503418,
-["height"] = 8,
-["show_right_text"] = false,
-["show_offhand"] = false,
-["main_r"] = 0.2078431397676468,
-},
-["castbar"] = {
-["is_locked"] = true,
-},
-["target"] = {
-["ooc_alpha"] = 0,
-["show_border"] = true,
-["main_g"] = 0.294117659330368,
-["show_left_text"] = false,
-["width"] = 160,
-["y_offset"] = -178,
-["main_b"] = 0.07058823853731155,
-["is_locked"] = true,
-["height"] = 8,
-["show_right_text"] = false,
-["show_offhand"] = false,
-["main_r"] = 0.800000011920929,
-},
-["hunter"] = {
-["enabled"] = false,
 ["is_locked"] = true,
 },
 },
@@ -278,7 +281,7 @@ WSTProfileDB = {
 ["is_locked"] = true,
 },
 },
-["Micheel - "] = {
+["Eivind - "] = {
 ["core"] = {
 ["welcome_message"] = false,
 },
@@ -319,9 +322,6 @@ WSTProfileDB = {
 ["enabled"] = false,
 ["is_locked"] = true,
 },
-["range"] = {
-["is_locked"] = true,
-},
 },
 ["Baby - "] = {
 ["core"] = {
@@ -334,12 +334,12 @@ WSTProfileDB = {
 ["queued_b"] = 0.1843137294054031,
 ["show_left_text"] = false,
 ["width"] = 160,
-["is_locked"] = true,
+["show_right_text"] = false,
 ["y_offset"] = -159,
 ["main_b"] = 0.8039215803146362,
 ["queued_g"] = 0.686274528503418,
 ["height"] = 8,
-["show_right_text"] = false,
+["is_locked"] = true,
 ["show_offhand"] = false,
 ["main_r"] = 0.2078431397676468,
 },
@@ -354,9 +354,9 @@ WSTProfileDB = {
 ["width"] = 160,
 ["y_offset"] = -178,
 ["main_b"] = 0.07058823853731155,
-["is_locked"] = true,
-["height"] = 8,
 ["show_right_text"] = false,
+["height"] = 8,
+["is_locked"] = true,
 ["show_offhand"] = false,
 ["main_r"] = 0.800000011920929,
 },

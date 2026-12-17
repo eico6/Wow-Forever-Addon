@@ -10,15 +10,16 @@ WT_Crafting = {
 ["recipeSourcePins"] = {
 },
 ["selectedProfessions"] = {
+[171] = true,
 [182] = true,
 },
 ["selectedSources"] = {
 ["world_object"] = false,
 ["trainer"] = true,
 ["drop"] = false,
-["quest"] = true,
 ["crafted"] = false,
 ["vendor"] = true,
+["quest"] = true,
 },
 ["settings"] = {
 ["showMerchantsFavorRecipes"] = false,

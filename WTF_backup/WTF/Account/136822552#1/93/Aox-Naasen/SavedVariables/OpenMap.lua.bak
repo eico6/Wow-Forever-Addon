@@ -9,15 +9,15 @@ OpenMapCharDB = {
 ["name"] = "The Crossroads",
 ["y"] = 0.2992323637008667,
 },
-["flightsKnown"] = {
-["Thunder Bluff, Mulgore"] = true,
-["Orgrimmar, Durotar"] = true,
-["Crossroads, The Barrens"] = true,
-["Camp Taurajo, The Barrens"] = true,
-},
+["flightsKnownV"] = 2,
 ["entered"] = {
 [389] = true,
 },
-["flightsKnownV"] = 2,
+["flightsKnown"] = {
+["Orgrimmar, Durotar"] = true,
+["Thunder Bluff, Mulgore"] = true,
+["Crossroads, The Barrens"] = true,
+["Camp Taurajo, The Barrens"] = true,
+},
 },
 }
