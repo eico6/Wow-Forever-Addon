@@ -1360,12 +1360,10 @@ BetterBlizzPlatesDB = {
 ["showCircleOnArenaID"] = false,
 ["castBarFullTextWidth"] = false,
 ["bitfields"] = {
-["nameplateCastBarDisplay"] = {
+["nameplateEnemyPlayerAuraDisplay"] = {
 ["1"] = true,
-["3"] = false,
+["3"] = true,
 ["2"] = true,
-["5"] = false,
-["4"] = false,
 },
 ["nameplateSimplifiedTypes"] = {
 ["1"] = false,
@@ -1378,10 +1376,12 @@ BetterBlizzPlatesDB = {
 ["3"] = false,
 ["2"] = true,
 },
-["nameplateEnemyNpcAuraDisplay"] = {
+["nameplateCastBarDisplay"] = {
 ["1"] = true,
-["3"] = true,
+["3"] = false,
 ["2"] = true,
+["5"] = false,
+["4"] = false,
 },
 ["nameplateThreatDisplay"] = {
 ["1"] = false,
@@ -1397,7 +1397,7 @@ BetterBlizzPlatesDB = {
 ["1"] = true,
 ["2"] = true,
 },
-["nameplateEnemyPlayerAuraDisplay"] = {
+["nameplateEnemyNpcAuraDisplay"] = {
 ["1"] = true,
 ["3"] = true,
 ["2"] = true,
@@ -1464,7 +1464,7 @@ BetterBlizzPlatesDB = {
 ["classIndicatorInCity"] = true,
 ["healerIndicator"] = false,
 ["partyPointerHealer"] = false,
-["wasOnLoadingScreen"] = false,
+["wasOnLoadingScreen"] = true,
 ["nameplateBoxHeight"] = 55,
 ["enableNpNonFocusAlpha"] = false,
 ["targetTextAlwaysShow"] = false,

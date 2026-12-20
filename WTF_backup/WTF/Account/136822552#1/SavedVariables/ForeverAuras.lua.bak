@@ -1,8 +1,16 @@
 
 ForeverAurasSaved = {
-["dynamicIconCache"] = {
+["totemSpells"] = {
+[8075] = 2,
+[3599] = 1,
+[2484] = 2,
+[8071] = 2,
+[5730] = 2,
 },
 ["editor_tab_spaces"] = 4,
+["editor_font_size"] = 12,
+["dynamicIconCache"] = {
+},
 ["displays"] = {
 ["Battle Shout"] = {
 ["iconSource"] = -1,
@@ -115,13 +123,13 @@ ForeverAurasSaved = {
 1,
 },
 ["text_font"] = "Friz Quadrata TT",
+["text_shadowYOffset"] = 0,
 ["text_anchorYOffset"] = -6,
-["text_alpha"] = 1,
 ["text_visible"] = true,
 ["text_wordWrap"] = "WordWrap",
 ["text_fontType"] = "OUTLINE",
 ["text_text_format_p_time_format"] = -3,
-["text_shadowYOffset"] = 0,
+["text_alpha"] = 1,
 ["anchor_point"] = "CENTER",
 ["text_fontSize"] = 10,
 ["text_text_format_p_time_dynamic_threshold"] = 0,
@@ -182,15 +190,15 @@ ForeverAurasSaved = {
 ["cooldown"] = true,
 ["displayIcon"] = 132333,
 ["keepAspectRatio"] = false,
-["useCooldownModRate"] = true,
+["alpha"] = 1,
 ["width"] = 20,
 ["cooldownTextDisabled"] = true,
-["alpha"] = 1,
+["frameStrata"] = 1,
 ["authorOptions"] = {
 },
 ["id"] = "Battle Shout",
 ["icon"] = true,
-["frameStrata"] = 1,
+["useCooldownModRate"] = true,
 ["anchorFrameType"] = "SCREEN",
 ["blizzardAuraDisplay"] = {
 ["auraStart"] = {
@@ -531,13 +539,13 @@ ForeverAurasSaved = {
 1,
 },
 ["text_font"] = "Friz Quadrata TT",
+["text_alpha"] = 1,
 ["text_anchorYOffset"] = 0,
-["text_shadowYOffset"] = 0,
 ["text_text_format_p_format"] = "timed",
 ["text_wordWrap"] = "WordWrap",
 ["text_visible"] = true,
 ["text_fontType"] = "OUTLINE",
-["text_alpha"] = 1,
+["text_shadowYOffset"] = 0,
 ["anchor_point"] = "CENTER",
 ["text_fontSize"] = 14,
 ["anchorXOffset"] = 0,
@@ -704,7 +712,9 @@ ForeverAurasSaved = {
 ["use_genericShowOn"] = true,
 ["genericShowOn"] = "showOnCooldown",
 ["unit"] = "player",
-["auraspellids"] = {
+["auraRankSpellIDs"] = {
+"8072",
+"Strength of Earth",
 },
 ["use_weapon"] = true,
 ["enchantKind"] = "any",
@@ -714,12 +724,10 @@ ForeverAurasSaved = {
 ["subeventPrefix"] = "SPELL",
 ["type"] = "secretAura",
 ["use_enchant"] = true,
-["auraRankSpellIDs"] = {
-"8072",
-"Strength of Earth",
+["auraspellids"] = {
 },
-["use_enchantKind"] = true,
 ["use_showOn"] = true,
+["use_enchantKind"] = true,
 ["use_itemName"] = true,
 ["secretUseRankSpellIDs"] = true,
 ["subeventSuffix"] = "_CAST_START",
@@ -775,13 +783,13 @@ ForeverAurasSaved = {
 1,
 },
 ["text_font"] = "Friz Quadrata TT",
+["text_anchorYOffset"] = -6,
 ["text_alpha"] = 1,
-["text_shadowYOffset"] = 0,
 ["text_fontType"] = "OUTLINE",
 ["text_wordWrap"] = "WordWrap",
 ["text_visible"] = false,
 ["text_text_format_p_time_format"] = 1,
-["text_anchorYOffset"] = -6,
+["text_shadowYOffset"] = 0,
 ["anchor_point"] = "CENTER",
 ["text_fontSize"] = 10,
 ["text_text_format_p_time_dynamic_threshold"] = 0,
@@ -872,15 +880,15 @@ ForeverAurasSaved = {
 ["easeType"] = "none",
 },
 },
-["useCooldownModRate"] = true,
+["alpha"] = 1,
 ["anchorFrameType"] = "SCREEN",
 ["zoom"] = 0,
-["alpha"] = 1,
+["frameStrata"] = 5,
 ["icon"] = true,
 ["id"] = "Earth",
 ["authorOptions"] = {
 },
-["frameStrata"] = 5,
+["useCooldownModRate"] = true,
 ["width"] = 22,
 ["blizzardAuraDisplay"] = {
 ["auraStart"] = {
@@ -1008,13 +1016,13 @@ ForeverAurasSaved = {
 1,
 },
 ["text_font"] = "Friz Quadrata TT",
+["text_anchorYOffset"] = 0,
 ["text_shadowYOffset"] = 0,
-["text_alpha"] = 1,
 ["text_visible"] = true,
 ["text_wordWrap"] = "WordWrap",
 ["text_fontType"] = "OUTLINE",
 ["text_text_format_p_format"] = "timed",
-["text_anchorYOffset"] = 0,
+["text_alpha"] = 1,
 ["anchor_point"] = "CENTER",
 ["text_fontSize"] = 18,
 ["text_text_format_p_time_dynamic_threshold"] = 0,
@@ -1072,23 +1080,22 @@ ForeverAurasSaved = {
 },
 },
 ["useAdjustededMax"] = false,
-["xOffset"] = 0,
+["icon"] = true,
 ["useAdjustededMin"] = false,
 ["regionType"] = "icon",
+["xOffset"] = 0,
+["selfPoint"] = "CENTER",
 ["keepAspectRatio"] = false,
-["authorOptions"] = {
-},
-["icon"] = true,
 ["cooldown"] = true,
 ["cooldownTextDisabled"] = true,
 ["config"] = {
 },
 ["zoom"] = 0,
-["frameStrata"] = 1,
+["useCooldownModRate"] = true,
 ["width"] = 26,
 ["id"] = "Blood Fury",
-["useCooldownModRate"] = true,
 ["alpha"] = 1,
+["frameStrata"] = 1,
 ["anchorFrameType"] = "SCREEN",
 ["blizzardAuraDisplay"] = {
 ["actionSounds"] = true,
@@ -1096,7 +1103,7 @@ ForeverAurasSaved = {
 },
 ["uid"] = "aKLm7D3ykPl",
 ["inverse"] = false,
-["selfPoint"] = "CENTER",
+["parent"] = "2. shaman",
 ["conditions"] = {
 {
 ["check"] = {
@@ -1121,7 +1128,8 @@ ForeverAurasSaved = {
 },
 ["information"] = {
 },
-["parent"] = "2. shaman",
+["authorOptions"] = {
+},
 },
 ["Aura"] = {
 ["iconSource"] = -1,
@@ -1152,9 +1160,7 @@ ForeverAurasSaved = {
 ["genericShowOn"] = "showOnCooldown",
 ["names"] = {
 },
-["auraRankSpellIDs"] = {
-"Devotion Aura",
-},
+["subeventSuffix"] = "_CAST_START",
 ["use_weapon"] = true,
 ["enchantKind"] = "any",
 ["subeventPrefix"] = "SPELL",
@@ -1162,10 +1168,12 @@ ForeverAurasSaved = {
 ["use_enchant"] = true,
 ["type"] = "secretAura",
 ["unit"] = "player",
-["subeventSuffix"] = "_CAST_START",
-["use_showOn"] = true,
-["auraspellids"] = {
+["auraRankSpellIDs"] = {
+"Devotion Aura",
+"Retribution Aura",
 },
+["use_showOn"] = true,
+["useExactSpellId"] = true,
 ["use_itemName"] = true,
 ["secretUseRankSpellIDs"] = true,
 ["use_enchantKind"] = true,
@@ -1173,7 +1181,8 @@ ForeverAurasSaved = {
 },
 ["event"] = "Weapon Enchant",
 ["showOn"] = "showOnActive",
-["useExactSpellId"] = true,
+["auraspellids"] = {
+},
 ["secretUseSpellIDs"] = false,
 ["weapon"] = "main",
 },
@@ -1221,13 +1230,13 @@ ForeverAurasSaved = {
 1,
 },
 ["text_font"] = "Friz Quadrata TT",
+["text_alpha"] = 1,
 ["text_shadowYOffset"] = 0,
-["text_anchorYOffset"] = -6,
 ["text_visible"] = true,
 ["text_wordWrap"] = "WordWrap",
 ["text_fontType"] = "OUTLINE",
 ["text_text_format_p_time_format"] = -3,
-["text_alpha"] = 1,
+["text_anchorYOffset"] = -6,
 ["anchor_point"] = "CENTER",
 ["text_fontSize"] = 10,
 ["text_text_format_p_time_dynamic_threshold"] = 0,
@@ -1318,15 +1327,15 @@ ForeverAurasSaved = {
 ["conditions"] = {
 },
 ["keepAspectRatio"] = false,
-["frameStrata"] = 1,
+["useCooldownModRate"] = true,
 ["anchorFrameType"] = "SCREEN",
 ["cooldownTextDisabled"] = true,
-["useCooldownModRate"] = true,
+["alpha"] = 1,
 ["icon"] = true,
 ["id"] = "Aura",
 ["authorOptions"] = {
 },
-["alpha"] = 1,
+["frameStrata"] = 1,
 ["width"] = 20,
 ["blizzardAuraDisplay"] = {
 ["auraStart"] = {
@@ -1498,13 +1507,13 @@ ForeverAurasSaved = {
 1,
 },
 ["text_font"] = "Friz Quadrata TT",
+["text_shadowYOffset"] = 0,
 ["text_anchorYOffset"] = -6,
-["text_alpha"] = 1,
 ["text_visible"] = true,
 ["text_wordWrap"] = "WordWrap",
 ["text_fontType"] = "OUTLINE",
 ["text_text_format_p_time_format"] = 1,
-["text_shadowYOffset"] = 0,
+["text_alpha"] = 1,
 ["anchor_point"] = "CENTER",
 ["text_fontSize"] = 10,
 ["text_text_format_p_time_dynamic_threshold"] = 0,
@@ -1584,15 +1593,15 @@ ForeverAurasSaved = {
 },
 },
 ["keepAspectRatio"] = false,
-["alpha"] = 1,
+["frameStrata"] = 1,
 ["anchorFrameType"] = "SCREEN",
 ["cooldownTextDisabled"] = true,
-["frameStrata"] = 1,
+["useCooldownModRate"] = true,
 ["icon"] = true,
 ["id"] = "Weapon Buff",
 ["authorOptions"] = {
 },
-["useCooldownModRate"] = true,
+["alpha"] = 1,
 ["width"] = 20,
 ["blizzardAuraDisplay"] = {
 ["actionSounds"] = true,
@@ -1710,10 +1719,10 @@ ForeverAurasSaved = {
 ["borderSize"] = 2,
 ["blizzardFlow"] = true,
 ["borderEdge"] = "Square Full White",
-["borderPixelPerfect"] = true,
-["blizzardFlowOrigin"] = "group",
-["parent"] = "WARRIOR",
 ["selfPoint"] = "CENTER",
+["blizzardFlowOrigin"] = "group",
+["borderPixelPerfect"] = true,
+["parent"] = "WARRIOR",
 ["blizzardFlowSpacing"] = 4,
 ["blizzardFlowGrowth"] = "RIGHT",
 ["alpha"] = 1,
@@ -1774,18 +1783,18 @@ ForeverAurasSaved = {
 ["names"] = {
 },
 ["type"] = "secretAura",
-["auraRankSpellIDs"] = {
-"Righteous Fury",
+["auraspellids"] = {
 },
-["useExactSpellId"] = true,
-["use_showOn"] = true,
 ["subeventSuffix"] = "_CAST_START",
+["use_showOn"] = true,
+["useExactSpellId"] = true,
 ["event"] = "Weapon Enchant",
 ["secretUseRankSpellIDs"] = true,
 ["use_enchantKind"] = true,
 ["spellIds"] = {
 },
-["auraspellids"] = {
+["auraRankSpellIDs"] = {
+"Righteous Fury",
 },
 ["showOn"] = "showOnActive",
 ["use_enchant"] = true,
@@ -1831,13 +1840,13 @@ ForeverAurasSaved = {
 1,
 },
 ["text_font"] = "Friz Quadrata TT",
+["text_shadowYOffset"] = 0,
 ["text_anchorYOffset"] = -6,
-["text_alpha"] = 1,
 ["text_text_format_p_time_format"] = -3,
 ["text_wordWrap"] = "WordWrap",
 ["text_fontType"] = "OUTLINE",
 ["text_visible"] = true,
-["text_shadowYOffset"] = 0,
+["text_alpha"] = 1,
 ["anchor_point"] = "CENTER",
 ["text_fontSize"] = 10,
 ["anchorXOffset"] = 0,
@@ -1925,15 +1934,15 @@ ForeverAurasSaved = {
 ["cooldown"] = true,
 ["displayIcon"] = 135893,
 ["parent"] = "1. paladin",
-["alpha"] = 1,
+["frameStrata"] = 1,
 ["width"] = 20,
 ["zoom"] = 0,
-["frameStrata"] = 1,
+["useCooldownModRate"] = true,
 ["authorOptions"] = {
 },
 ["id"] = "Righteous Fury",
 ["icon"] = true,
-["useCooldownModRate"] = true,
+["alpha"] = 1,
 ["anchorFrameType"] = "SCREEN",
 ["blizzardAuraDisplay"] = {
 ["auraStart"] = {
@@ -2289,13 +2298,13 @@ ForeverAurasSaved = {
 1,
 },
 ["text_font"] = "Friz Quadrata TT",
+["text_alpha"] = 1,
 ["text_anchorYOffset"] = 0,
-["text_shadowYOffset"] = 0,
 ["text_text_format_p_format"] = "timed",
 ["text_wordWrap"] = "WordWrap",
 ["text_visible"] = true,
 ["text_fontType"] = "OUTLINE",
-["text_alpha"] = 1,
+["text_shadowYOffset"] = 0,
 ["anchor_point"] = "CENTER",
 ["text_fontSize"] = 18,
 ["anchorXOffset"] = 0,
@@ -2448,7 +2457,7 @@ ForeverAurasSaved = {
 ["use_genericShowOn"] = true,
 ["genericShowOn"] = "showOnCooldown",
 ["subeventPrefix"] = "SPELL",
-["use_showOn"] = true,
+["use_enchantKind"] = true,
 ["use_weapon"] = true,
 ["enchantKind"] = "any",
 ["names"] = {
@@ -2456,13 +2465,13 @@ ForeverAurasSaved = {
 ["debuffType"] = "HELPFUL",
 ["use_enchant"] = true,
 ["type"] = "secretAura",
-["auraspellids"] = {
-},
 ["auraRankSpellIDs"] = {
 "Lightning Shield",
 },
-["use_enchantKind"] = true,
 ["useExactSpellId"] = true,
+["use_showOn"] = true,
+["auraspellids"] = {
+},
 ["event"] = "Weapon Enchant",
 ["secretUseRankSpellIDs"] = true,
 ["subeventSuffix"] = "_CAST_START",
@@ -2519,13 +2528,13 @@ ForeverAurasSaved = {
 1,
 },
 ["text_font"] = "Friz Quadrata TT",
+["text_anchorYOffset"] = -5,
 ["text_alpha"] = 1,
-["text_shadowYOffset"] = 0,
 ["text_fontType"] = "OUTLINE",
 ["text_wordWrap"] = "WordWrap",
 ["text_visible"] = true,
 ["text_text_format_p_time_format"] = -3,
-["text_anchorYOffset"] = -5,
+["text_shadowYOffset"] = 0,
 ["anchor_point"] = "CENTER",
 ["text_fontSize"] = 13,
 ["text_text_format_p_time_dynamic_threshold"] = 0,
@@ -2566,15 +2575,15 @@ ForeverAurasSaved = {
 ["multi"] = {
 },
 },
+["class"] = {
+["multi"] = {
+},
+},
 ["spec"] = {
 ["multi"] = {
 },
 },
 ["use_class_and_spec"] = true,
-["class"] = {
-["multi"] = {
-},
-},
 ["size"] = {
 ["multi"] = {
 },
@@ -2598,15 +2607,15 @@ ForeverAurasSaved = {
 1,
 1,
 },
-["useCooldownModRate"] = true,
+["alpha"] = 1,
 ["anchorFrameType"] = "SCREEN",
 ["cooldownTextDisabled"] = true,
-["alpha"] = 1,
+["frameStrata"] = 1,
 ["icon"] = true,
 ["id"] = "Lightning Shield",
 ["authorOptions"] = {
 },
-["frameStrata"] = 1,
+["useCooldownModRate"] = true,
 ["width"] = 20,
 ["blizzardAuraDisplay"] = {
 ["auraStart"] = {
@@ -2917,9 +2926,9 @@ ForeverAurasSaved = {
 ["type"] = "secretAura",
 ["auraspellids"] = {
 },
-["subeventSuffix"] = "_CAST_START",
-["use_enchantKind"] = true,
 ["useExactSpellId"] = true,
+["use_showOn"] = true,
+["subeventSuffix"] = "_CAST_START",
 ["event"] = "Weapon Enchant",
 ["secretUseRankSpellIDs"] = true,
 ["auraRankSpellIDs"] = {
@@ -2927,7 +2936,7 @@ ForeverAurasSaved = {
 },
 ["spellIds"] = {
 },
-["use_showOn"] = true,
+["use_enchantKind"] = true,
 ["showOn"] = "showOnActive",
 ["names"] = {
 },
@@ -2978,13 +2987,13 @@ ForeverAurasSaved = {
 1,
 },
 ["text_font"] = "Friz Quadrata TT",
+["text_anchorYOffset"] = -6,
 ["text_alpha"] = 1,
-["text_shadowYOffset"] = 0,
 ["text_fontType"] = "OUTLINE",
 ["text_wordWrap"] = "WordWrap",
 ["text_visible"] = true,
 ["text_text_format_p_time_format"] = -3,
-["text_anchorYOffset"] = -6,
+["text_shadowYOffset"] = 0,
 ["anchor_point"] = "CENTER",
 ["text_fontSize"] = 10,
 ["text_text_format_p_time_dynamic_threshold"] = 0,
@@ -3075,15 +3084,15 @@ ForeverAurasSaved = {
 ["easeType"] = "none",
 },
 },
-["useCooldownModRate"] = true,
+["alpha"] = 1,
 ["anchorFrameType"] = "SCREEN",
 ["zoom"] = 0,
-["alpha"] = 1,
+["frameStrata"] = 1,
 ["icon"] = true,
 ["id"] = "Blessing of Might",
 ["authorOptions"] = {
 },
-["frameStrata"] = 1,
+["useCooldownModRate"] = true,
 ["width"] = 20,
 ["blizzardAuraDisplay"] = {
 ["auraStart"] = {
@@ -3254,19 +3263,19 @@ ForeverAurasSaved = {
 ["debuffType"] = "HELPFUL",
 ["use_enchant"] = true,
 ["type"] = "secretAura",
-["useExactSpellId"] = true,
-["auraspellids"] = {
-},
-["use_enchantKind"] = true,
+["subeventSuffix"] = "_CAST_START",
 ["auraRankSpellIDs"] = {
 "Lightning Shield",
+},
+["use_enchantKind"] = true,
+["auraspellids"] = {
 },
 ["use_itemName"] = true,
 ["secretUseRankSpellIDs"] = true,
 ["use_showOn"] = true,
 ["spellIds"] = {
 },
-["subeventSuffix"] = "_CAST_START",
+["useExactSpellId"] = true,
 ["showOn"] = "showOnActive",
 ["subeventPrefix"] = "SPELL",
 ["secretUseSpellIDs"] = false,
@@ -3317,13 +3326,13 @@ ForeverAurasSaved = {
 1,
 },
 ["text_font"] = "Friz Quadrata TT",
+["text_alpha"] = 1,
 ["text_shadowYOffset"] = 0,
-["text_anchorYOffset"] = -7,
 ["text_text_format_p_time_format"] = -3,
 ["text_wordWrap"] = "WordWrap",
 ["text_visible"] = true,
 ["text_fontType"] = "OUTLINE",
-["text_alpha"] = 1,
+["text_anchorYOffset"] = -7,
 ["anchor_point"] = "CENTER",
 ["text_fontSize"] = 16,
 ["anchorXOffset"] = 0,
@@ -3364,12 +3373,12 @@ ForeverAurasSaved = {
 ["multi"] = {
 },
 },
-["use_class_and_spec"] = true,
-["class"] = {
+["spec"] = {
 ["multi"] = {
 },
 },
-["spec"] = {
+["use_class_and_spec"] = true,
+["class"] = {
 ["multi"] = {
 },
 },
@@ -3388,15 +3397,15 @@ ForeverAurasSaved = {
 ["cooldown"] = true,
 ["displayIcon"] = 136051,
 ["parent"] = "2. shaman",
-["frameStrata"] = 1,
+["useCooldownModRate"] = true,
 ["width"] = 26,
 ["cooldownTextDisabled"] = true,
-["useCooldownModRate"] = true,
+["alpha"] = 1,
 ["authorOptions"] = {
 },
 ["id"] = "___Lightning Shield",
 ["icon"] = true,
-["alpha"] = 1,
+["frameStrata"] = 1,
 ["anchorFrameType"] = "SCREEN",
 ["blizzardAuraDisplay"] = {
 ["auraStart"] = {
@@ -3436,26 +3445,18 @@ ForeverAurasSaved = {
 ["texYOffset"] = 0,
 },
 },
-["totemSpells"] = {
-[8075] = 2,
-[3599] = 1,
-[2484] = 2,
-[8071] = 2,
-[5730] = 2,
-},
-["login_squelch_time"] = 10,
 ["lastArchiveClear"] = 1797253029,
 ["minimap"] = {
 ["minimapPos"] = 204.7091480695568,
 ["hide"] = true,
 },
-["historyCutoff"] = 730,
+["lastUpgrade"] = 1797189643,
 ["dbVersion"] = 94,
 ["migrationCutoff"] = 730,
-["features"] = {
+["registered"] = {
 },
-["editor_font_size"] = 12,
-["lastUpgrade"] = 1797189643,
+["login_squelch_time"] = 10,
+["historyCutoff"] = 730,
 ["totemNames"] = {
 ["Stoneclaw Totem"] = 2,
 ["Searing Totem"] = 1,
@@ -3463,6 +3464,6 @@ ForeverAurasSaved = {
 ["Stoneskin Totem"] = 2,
 ["Earthbind Totem"] = 2,
 },
-["registered"] = {
+["features"] = {
 },
 }

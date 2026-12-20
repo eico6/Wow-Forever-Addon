@@ -4,17 +4,23 @@ OpenMapCharDB = {
 ["cvars"] = {
 },
 ["hearthstone"] = {
-["map"] = 1454,
-["x"] = 0.5417557954788208,
-["name"] = "Orgrimmar",
-["y"] = 0.6833752393722534,
+["map"] = 1421,
+["x"] = 0.4318578243255615,
+["name"] = "The Sepulcher",
+["y"] = 0.4135662913322449,
+},
+["flightsKnownV"] = 2,
+["entered"] = {
+[389] = true,
+[2999] = true,
 },
 ["flightsKnown"] = {
 ["Orgrimmar, Durotar"] = true,
+["Crossroads, The Barrens"] = true,
+["Camp Taurajo, The Barrens"] = true,
+["Thunder Bluff, Mulgore"] = true,
+["Undercity, Tirisfal"] = true,
+["The Sepulcher, Silverpine Forest"] = true,
 },
-["entered"] = {
-[389] = true,
-},
-["flightsKnownV"] = 2,
 },
 }

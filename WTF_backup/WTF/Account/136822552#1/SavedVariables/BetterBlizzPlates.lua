@@ -1390,7 +1390,7 @@ BetterBlizzPlatesDB = {
 ["threatColorRoleOnly"] = false,
 ["castBarFullTextWidth"] = false,
 ["bitfields"] = {
-["nameplateEnemyPlayerAuraDisplay"] = {
+["nameplateEnemyNpcAuraDisplay"] = {
 ["1"] = true,
 ["3"] = true,
 ["2"] = true,
@@ -1406,12 +1406,10 @@ BetterBlizzPlatesDB = {
 ["3"] = false,
 ["2"] = true,
 },
-["nameplateCastBarDisplay"] = {
+["nameplateEnemyPlayerAuraDisplay"] = {
 ["1"] = true,
-["3"] = false,
+["3"] = true,
 ["2"] = true,
-["5"] = false,
-["4"] = false,
 },
 ["nameplateStackingTypes"] = {
 ["1"] = true,
@@ -1427,10 +1425,12 @@ BetterBlizzPlatesDB = {
 ["3"] = false,
 ["2"] = false,
 },
-["nameplateEnemyNpcAuraDisplay"] = {
+["nameplateCastBarDisplay"] = {
 ["1"] = true,
-["3"] = true,
+["3"] = false,
 ["2"] = true,
+["5"] = false,
+["4"] = false,
 },
 },
 ["defaultLargeNamePlateFont"] = "Fonts\\FRIZQT__.TTF",

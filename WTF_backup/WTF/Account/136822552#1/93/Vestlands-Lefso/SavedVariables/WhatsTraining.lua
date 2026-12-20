@@ -11,9 +11,9 @@ WT_Crafting = {
 },
 ["selectedProfessions"] = {
 [186] = true,
+[185] = true,
 [202] = true,
 [129] = true,
-[185] = true,
 },
 ["selectedSources"] = {
 ["world_object"] = false,
@@ -23,7 +23,10 @@ WT_Crafting = {
 ["vendor"] = true,
 ["quest"] = true,
 },
-["collapsedSections"] = {
+["settings"] = {
+["showMerchantsFavorRecipes"] = false,
+["showOtherFactionRecipes"] = false,
+["showReputationRecipes"] = false,
 },
 ["expandedProfessions"] = {
 {
@@ -43,10 +46,7 @@ WT_Crafting = {
 {
 },
 },
-["settings"] = {
-["showOtherFactionRecipes"] = false,
-["showMerchantsFavorRecipes"] = false,
-["showReputationRecipes"] = false,
+["collapsedSections"] = {
 },
 }
 WT_Collapsed = nil
