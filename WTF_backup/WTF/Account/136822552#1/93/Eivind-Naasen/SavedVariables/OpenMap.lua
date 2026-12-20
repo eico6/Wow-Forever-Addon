@@ -14,20 +14,20 @@ OpenMapCharDB = {
 ["name"] = "Deepwater Tavern",
 ["y"] = 0.6093758344650269,
 },
+["flightsKnownV"] = 2,
+["cvars"] = {
+},
+["unexplored"] = "hide",
 ["flightsKnown"] = {
 ["Southshore, Hillsbrad"] = true,
 ["Sentinel Hill, Westfall"] = true,
 ["Auberdine, Darkshore"] = true,
 ["Thelsamar, Loch Modan"] = true,
 ["Ironforge, Dun Morogh"] = true,
+["Stormwind, Elwynn"] = true,
 ["Menethil Harbor, Wetlands"] = true,
 ["Darkshire, Duskwood"] = true,
 ["Refuge Pointe, Arathi"] = true,
-["Stormwind, Elwynn"] = true,
 },
-["unexplored"] = "hide",
-["cvars"] = {
-},
-["flightsKnownV"] = 2,
 },
 }

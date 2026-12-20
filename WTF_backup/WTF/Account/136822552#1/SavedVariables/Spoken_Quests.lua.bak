@@ -1,0 +1,17 @@
+
+SpokenQuestsSettings = {
+["profileKeys"] = {
+["Storm Ankerhansen"] = "Storm Ankerhansen",
+},
+["global"] = {
+["startedOnlyDefaultOn"] = true,
+["Compendium"] = {
+},
+},
+["profiles"] = {
+["Storm Ankerhansen"] = {
+["Developer"] = {
+},
+},
+},
+}

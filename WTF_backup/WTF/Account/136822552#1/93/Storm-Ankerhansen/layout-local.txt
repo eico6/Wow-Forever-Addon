@@ -1,13 +1,13 @@
 Version: 1
 Frame: SettingsPanel
 FrameLevel: 1
-Anchor: RIGHT
-X: -203
-Y: 45
+Anchor: CENTER
+X: 0
+Y: 104
 W: 920
 H: 724
 Frame: ColorPickerFrame
-FrameLevel: 1
+FrameLevel: 23
 Anchor: RIGHT
 X: -409
 Y: -65
@@ -19,4 +19,4 @@ Anchor: BOTTOMRIGHT
 X: -211
 Y: 220
 W: 412
-H: 177
+H: 255

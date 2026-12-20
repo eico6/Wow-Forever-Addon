@@ -1,0 +1,141 @@
+
+ForeverDungeonJournalCharacterDB = {
+["trackedDungeons"] = {
+},
+["rpgOwner"] = {
+["class"] = "PALADIN",
+["race"] = "Scourge",
+["faction"] = "Horde",
+},
+["rpgMaps"] = {
+},
+["rpgKills"] = {
+},
+["runLog"] = {
+["nextID"] = 2,
+["runs"] = {
+{
+["deathTimes"] = {
+},
+["lastSeen"] = 1797633329,
+["itemValue"] = 301,
+["dungeon"] = "Ragefire Chasm",
+["kills"] = {
+{
+["m"] = "Earthborer",
+["t"] = 1797633075,
+["x"] = 160,
+},
+{
+["a"] = 1,
+["t"] = 1797633128,
+["x"] = 160,
+["m"] = "Earthborer",
+},
+{
+["a"] = 1,
+["t"] = 1797633232,
+["x"] = 84,
+["m"] = "Molten Elemental",
+},
+{
+["a"] = 1,
+["t"] = 1797633317,
+["x"] = 80,
+["m"] = "Earthborer",
+},
+},
+["killedG"] = {
+},
+["created"] = 1797633075,
+["deaths"] = 0,
+["id"] = 1,
+["firstKill"] = 1797633075,
+["needs"] = {
+},
+["outside"] = {
+["why"] = "stepped",
+["t"] = 1797633329,
+},
+["map"] = 389,
+["party"] = {
+["Vestlands-Lefso"] = "PALADIN",
+["Ond-Diugh"] = "PRIEST",
+},
+["otherXP"] = 0,
+["exits"] = {
+{
+["why"] = "stepped",
+["t"] = 1797633329,
+},
+},
+["seen"] = {
+},
+["instanceName"] = "Ragefire Chasm",
+["firstTrash"] = 1797633075,
+},
+},
+},
+["arrowChains"] = {
+},
+["shownDungeons"] = {
+},
+["favouriteItems"] = {
+},
+["realLastCount"] = 0,
+["trackerSlots"] = {
+},
+["flightPointsVersion"] = 2,
+["arrowDone"] = {
+},
+["flightPoints"] = {
+["orgrimmar, durotar"] = true,
+},
+["rpgTrash"] = {
+["Ragefire Chasm"] = {
+["seen"] = {
+["Creature-0-46162-389-16104409-11320-BDE2C18E71"] = true,
+["Creature-0-54779-389-9698674-11320-140096BD10"] = true,
+},
+["n"] = 2,
+},
+},
+["runTracker"] = {
+["dismissedUntilEnter"] = true,
+["dismissedRun"] = 1,
+},
+["lootFilter"] = {
+["enabled"] = false,
+["stats"] = {
+},
+["weaponTypes"] = {
+},
+["schools"] = {
+},
+["wskills"] = {
+},
+["matchAll"] = true,
+["resists"] = {
+},
+["recipes"] = false,
+["classOnly"] = false,
+["armorTypes"] = {
+},
+},
+["hiddenDungeons"] = {
+},
+["journalMode"] = "gamer",
+["hearthSpot"] = {
+["y"] = 0.6833752393722534,
+["mapID"] = 1454,
+["name"] = "Orgrimmar",
+["x"] = 0.5417557954788208,
+["v"] = 2,
+},
+["rpgQuests"] = {
+[5725] = true,
+[92422] = true,
+[5728] = true,
+[5761] = true,
+},
+}

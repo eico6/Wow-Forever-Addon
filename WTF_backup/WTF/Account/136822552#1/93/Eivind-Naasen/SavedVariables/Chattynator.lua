@@ -1,23 +1,6 @@
 
 CHATTYNATOR_CURRENT_PROFILE = "DEFAULT"
 CHATTYNATOR_COMMAND_HISTORY = {
-"/bow",
-"/s ah darn",
-"/s u right",
-"/s thanks for the duel",
-"/s shiii xD",
-"/s sorry for killing your pet sir",
-"/s :D",
-"/s good luck out there sir",
-"/salute",
-"/cheer",
-"/1 hogger?",
-"/cw Splinter Turtlemaster found him :D",
-"/s ty",
-"/s :D",
-"/s ty",
-"/s damn son",
-"/s be careful",
 "/m",
 "/s ty",
 "/s :D",

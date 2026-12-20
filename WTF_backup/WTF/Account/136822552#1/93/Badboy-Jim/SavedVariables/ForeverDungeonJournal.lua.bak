@@ -4,13 +4,34 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["favouriteItems"] = {
 },
+["rpgOwner"] = {
+["class"] = "ROGUE",
+["race"] = "Gnome",
+["faction"] = "Alliance",
+},
 ["trackedDungeons"] = {
 },
 ["trackerSlots"] = {
 },
+["lootFilter"] = {
+["armorTypes"] = {
+},
+["stats"] = {
+},
+["recipes"] = false,
+["schools"] = {
+},
+["matchAll"] = true,
+["resists"] = {
+},
+["weaponTypes"] = {
+},
+["enabled"] = false,
+["classOnly"] = false,
+},
 ["arrowDone"] = {
 },
-["rpgQuests"] = {
+["arrowChains"] = {
 },
 ["hearthSpot"] = {
 ["y"] = 0.5241011381149292,
@@ -31,6 +52,6 @@ ForeverDungeonJournalCharacterDB = {
 ["runs"] = {
 },
 },
-["arrowChains"] = {
+["rpgQuests"] = {
 },
 }

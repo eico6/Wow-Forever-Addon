@@ -1,0 +1,8 @@
+
+SpokenPlacesCharacter = {
+["heard"] = {
+},
+["visited"] = {
+},
+}
+SpokenZonesCharacter = nil

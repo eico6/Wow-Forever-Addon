@@ -11,15 +11,15 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["rpgMaps"] = {
 ["The Deadmines"] = true,
+["Hall of Thanes"] = true,
 ["Ruins of Lordaeron"] = true,
 ["Shadowfang Keep"] = true,
-["Hall of Thanes"] = true,
 },
 ["rpgKills"] = {
 ["The Deadmines"] = true,
+["Hall of Thanes"] = true,
 ["Shadowfang Keep"] = true,
 ["Ruins of Lordaeron"] = true,
-["Hall of Thanes"] = true,
 },
 ["runLog"] = {
 ["nextID"] = 10,
@@ -40,14 +40,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796557634,
-["m"] = "Enraged Apparition",
 ["x"] = 74,
+["m"] = "Enraged Apparition",
 },
 {
 ["a"] = 1,
 ["t"] = 1796557635,
-["m"] = "Enraged Apparition",
 ["x"] = 74,
+["m"] = "Enraged Apparition",
 },
 {
 ["a"] = 1,
@@ -56,14 +56,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796557673,
-["m"] = "Tormented Soul",
 ["x"] = 60,
+["m"] = "Tormented Soul",
 },
 {
 ["a"] = 1,
 ["t"] = 1796557676,
-["m"] = "Enraged Apparition",
 ["x"] = 74,
+["m"] = "Enraged Apparition",
 },
 {
 ["m"] = "Enraged Apparition",
@@ -78,26 +78,26 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796557729,
-["m"] = "Enraged Apparition",
 ["x"] = 60,
+["m"] = "Enraged Apparition",
 },
 {
 ["a"] = 1,
 ["t"] = 1796557733,
-["m"] = "Tormented Soul",
 ["x"] = 74,
+["m"] = "Tormented Soul",
 },
 {
 ["a"] = 1,
 ["t"] = 1796557753,
-["m"] = "Tormented Soul",
 ["x"] = 60,
+["m"] = "Tormented Soul",
 },
 {
 ["a"] = 1,
 ["t"] = 1796557755,
-["m"] = "Enraged Apparition",
 ["x"] = 60,
+["m"] = "Enraged Apparition",
 },
 {
 ["a"] = 1,
@@ -106,26 +106,26 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796557808,
-["m"] = "Enraged Apparition",
 ["x"] = 74,
+["m"] = "Enraged Apparition",
 },
 {
 ["a"] = 1,
 ["t"] = 1796557815,
-["m"] = "Tormented Soul",
 ["x"] = 60,
+["m"] = "Tormented Soul",
 },
 {
 ["a"] = 1,
 ["t"] = 1796557816,
-["m"] = "Enraged Apparition",
 ["x"] = 74,
+["m"] = "Enraged Apparition",
 },
 {
 ["a"] = 1,
 ["t"] = 1796557818,
-["m"] = "Tormented Soul",
 ["x"] = 60,
+["m"] = "Tormented Soul",
 },
 {
 ["a"] = 1,
@@ -134,13 +134,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["name"] = "Miss Gilli",
 ["k"] = "need",
+["name"] = "Miss Gilli",
 ["n"] = 36,
 },
 {
-["name"] = "Eivinds Diugh",
 ["k"] = "need",
+["name"] = "Eivinds Diugh",
 ["n"] = 22,
 },
 },
@@ -169,44 +169,44 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796557900,
-["m"] = "Tormented Soul",
 ["x"] = 74,
+["m"] = "Tormented Soul",
 },
 {
 ["a"] = 1,
 ["t"] = 1796557924,
-["m"] = "Tormented Soul",
 ["x"] = 74,
+["m"] = "Tormented Soul",
 },
 {
 ["a"] = 1,
 ["t"] = 1796557933,
-["m"] = "Enraged Apparition",
 ["x"] = 74,
+["m"] = "Enraged Apparition",
 },
 {
 ["a"] = 1,
 ["t"] = 1796557954,
-["m"] = "Enraged Apparition",
 ["x"] = 74,
+["m"] = "Enraged Apparition",
 },
 {
 ["a"] = 1,
 ["t"] = 1796557960,
-["m"] = "Enraged Apparition",
 ["x"] = 60,
+["m"] = "Enraged Apparition",
 },
 {
 ["a"] = 1,
 ["t"] = 1796557993,
-["m"] = "Enraged Apparition",
 ["x"] = 74,
+["m"] = "Enraged Apparition",
 },
 {
 ["a"] = 1,
 ["t"] = 1796557995,
-["m"] = "Tormented Soul",
 ["x"] = 60,
+["m"] = "Tormented Soul",
 },
 {
 ["m"] = "Enraged Apparition",
@@ -221,8 +221,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796558024,
-["m"] = "Bloodhound Runt",
 ["x"] = 36,
+["m"] = "Bloodhound Runt",
 },
 {
 ["a"] = 1,
@@ -231,14 +231,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796558042,
-["m"] = "Bloodhound Runt",
 ["x"] = 36,
+["m"] = "Bloodhound Runt",
 },
 {
 ["a"] = 1,
 ["t"] = 1796558052,
-["m"] = "Bloodhound Runt",
 ["x"] = 30,
+["m"] = "Bloodhound Runt",
 },
 {
 ["m"] = "Dark Iron Looter",
@@ -248,8 +248,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796558090,
-["m"] = "Dark Iron Looter",
 ["x"] = 74,
+["m"] = "Dark Iron Looter",
 },
 {
 ["m"] = "Bloodhound Runt",
@@ -259,8 +259,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796558102,
-["m"] = "Dark Iron Looter",
 ["x"] = 88,
+["m"] = "Dark Iron Looter",
 },
 {
 ["m"] = "Bloodhound Runt",
@@ -270,38 +270,38 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796558127,
-["m"] = "Bloodhound Runt",
 ["x"] = 36,
+["m"] = "Bloodhound Runt",
 },
 {
 ["a"] = 1,
 ["t"] = 1796558134,
-["m"] = "Bloodhound Runt",
 ["x"] = 36,
+["m"] = "Bloodhound Runt",
 },
 {
 ["a"] = 1,
 ["t"] = 1796558139,
-["m"] = "Dark Iron Looter",
 ["x"] = 74,
+["m"] = "Dark Iron Looter",
 },
 {
 ["a"] = 1,
 ["t"] = 1796558178,
-["m"] = "Dark Iron Looter",
 ["x"] = 88,
+["m"] = "Dark Iron Looter",
 },
 {
 ["a"] = 1,
 ["t"] = 1796558181,
-["m"] = "Bloodhound Runt",
 ["x"] = 36,
+["m"] = "Bloodhound Runt",
 },
 {
 ["a"] = 1,
 ["t"] = 1796558186,
-["m"] = "Dark Iron Looter",
 ["x"] = 74,
+["m"] = "Dark Iron Looter",
 },
 {
 ["a"] = 1,
@@ -310,20 +310,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796558212,
-["m"] = "Dark Iron Looter",
 ["x"] = 74,
+["m"] = "Dark Iron Looter",
 },
 {
 ["a"] = 1,
 ["t"] = 1796558214,
-["m"] = "Bloodhound Runt",
 ["x"] = 30,
+["m"] = "Bloodhound Runt",
 },
 {
 ["a"] = 1,
 ["t"] = 1796558251,
-["m"] = "Dark Iron Summoner",
 ["x"] = 88,
+["m"] = "Dark Iron Summoner",
 },
 {
 ["m"] = "Fiery Assistant",
@@ -341,8 +341,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796558628,
-["x"] = 74,
 ["m"] = "Dark Iron Looter",
+["x"] = 74,
 },
 {
 ["m"] = "Dark Iron Engineer",
@@ -352,32 +352,32 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796558665,
-["x"] = 30,
 ["m"] = "Bloodhound Runt",
+["x"] = 30,
 },
 {
 ["a"] = 1,
 ["t"] = 1796558670,
-["x"] = 36,
 ["m"] = "Bloodhound Runt",
+["x"] = 36,
 },
 {
 ["a"] = 1,
 ["t"] = 1796558671,
-["x"] = 36,
 ["m"] = "Bloodhound Runt",
+["x"] = 36,
 },
 {
 ["a"] = 1,
 ["t"] = 1796558723,
-["x"] = 88,
 ["m"] = "Dark Iron Looter",
+["x"] = 88,
 },
 {
 ["a"] = 1,
 ["t"] = 1796558728,
-["x"] = 88,
 ["m"] = "Dark Iron Summoner",
+["x"] = 88,
 },
 {
 ["m"] = "Fiery Assistant",
@@ -392,32 +392,32 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796558782,
-["x"] = 30,
 ["m"] = "Bloodhound Runt",
+["x"] = 30,
 },
 {
 ["a"] = 1,
 ["t"] = 1796558788,
-["x"] = 74,
 ["m"] = "Dark Iron Engineer",
+["x"] = 74,
 },
 {
 ["a"] = 1,
 ["t"] = 1796558789,
-["x"] = 36,
 ["m"] = "Bloodhound Runt",
+["x"] = 36,
 },
 {
 ["a"] = 1,
 ["t"] = 1796558795,
-["x"] = 88,
 ["m"] = "Dark Iron Looter",
+["x"] = 88,
 },
 {
 ["a"] = 1,
 ["t"] = 1796558823,
-["x"] = 88,
 ["m"] = "Dark Iron Engineer",
+["x"] = 88,
 },
 {
 ["m"] = "Dark Iron Summoner",
@@ -430,8 +430,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Neoma Eventide",
+["k"] = "need",
 ["n"] = 12,
 },
 },
@@ -455,14 +455,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796558876,
-["x"] = 36,
 ["m"] = "Fiery Assistant",
+["x"] = 36,
 },
 {
 ["a"] = 1,
 ["t"] = 1796558890,
-["x"] = 74,
 ["m"] = "Dark Iron Summoner",
+["x"] = 74,
 },
 {
 ["m"] = "Dark Iron Engineer",
@@ -472,8 +472,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796558929,
-["x"] = 88,
 ["m"] = "Dark Iron Engineer",
+["x"] = 88,
 },
 {
 ["m"] = "Dark Iron Engineer",
@@ -487,38 +487,38 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796558999,
-["x"] = 36,
 ["m"] = "Bloodhound Runt",
+["x"] = 36,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559007,
-["x"] = 36,
 ["m"] = "Bloodhound Runt",
+["x"] = 36,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559009,
-["x"] = 30,
 ["m"] = "Bloodhound Runt",
+["x"] = 30,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559011,
-["x"] = 88,
 ["m"] = "Dark Iron Summoner",
+["x"] = 88,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559047,
-["x"] = 74,
 ["m"] = "Dark Iron Looter",
+["x"] = 74,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559067,
-["x"] = 74,
 ["m"] = "Dark Iron Looter",
+["x"] = 74,
 },
 {
 ["m"] = "Dark Iron Engineer",
@@ -533,8 +533,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796559075,
-["x"] = 74,
 ["m"] = "Dark Iron Looter",
+["x"] = 74,
 },
 {
 ["m"] = "Dark Iron Summoner",
@@ -563,50 +563,50 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796559193,
-["x"] = 37,
 ["m"] = "Dark Iron Looter",
+["x"] = 37,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559200,
-["x"] = 44,
 ["m"] = "Dark Iron Engineer",
+["x"] = 44,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559203,
-["x"] = 44,
 ["m"] = "Dark Iron Looter",
+["x"] = 44,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559260,
-["x"] = 44,
 ["m"] = "Dark Iron Looter",
+["x"] = 44,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559262,
-["x"] = 18,
 ["m"] = "Bloodhound Runt",
+["x"] = 18,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559269,
-["x"] = 44,
 ["m"] = "Dark Iron Looter",
+["x"] = 44,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559271,
-["x"] = 15,
 ["m"] = "Bloodhound Runt",
+["x"] = 15,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559326,
-["x"] = 36,
 ["m"] = "Lesser Stone Golem",
+["x"] = 36,
 },
 {
 ["m"] = "Dark Iron Looter",
@@ -634,13 +634,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Miss Gilli",
+["k"] = "need",
 ["n"] = 80,
 },
 {
-["k"] = "need",
 ["name"] = "Eivinds Diugh",
+["k"] = "need",
 ["n"] = 78,
 },
 },
@@ -664,32 +664,32 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796559482,
-["x"] = 43,
 ["m"] = "Lesser Stone Golem",
+["x"] = 43,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559491,
-["x"] = 36,
 ["m"] = "Lesser Stone Golem",
+["x"] = 36,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559524,
-["x"] = 36,
 ["m"] = "Dark Iron Looter",
+["x"] = 36,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559541,
-["x"] = 36,
 ["m"] = "Lesser Stone Golem",
+["x"] = 36,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559544,
-["x"] = 36,
 ["m"] = "Dark Iron Summoner",
+["x"] = 36,
 },
 {
 ["x"] = 102,
@@ -697,18 +697,18 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Markycz Sirlolek",
+["k"] = "need",
 ["n"] = 49,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 14,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 14,
 },
 },
@@ -733,20 +733,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796559634,
-["x"] = 36,
 ["m"] = "Lesser Stone Golem",
+["x"] = 36,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559638,
-["x"] = 43,
 ["m"] = "Lesser Stone Golem",
+["x"] = 43,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559649,
-["x"] = 43,
 ["m"] = "Dark Iron Looter",
+["x"] = 43,
 },
 {
 ["m"] = "Dark Iron Looter",
@@ -756,26 +756,26 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796559728,
-["x"] = 36,
 ["m"] = "Dark Iron Looter",
+["x"] = 36,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559953,
-["x"] = 43,
 ["m"] = "Dark Iron Looter",
+["x"] = 43,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559964,
-["x"] = 36,
 ["m"] = "Dark Iron Engineer",
+["x"] = 36,
 },
 {
 ["a"] = 1,
 ["t"] = 1796559968,
-["x"] = 36,
 ["m"] = "Dark Iron Looter",
+["x"] = 36,
 },
 {
 ["a"] = 1,
@@ -786,11 +786,11 @@ ForeverDungeonJournalCharacterDB = {
 ["t"] = 1796560055,
 },
 },
-["firstTrash"] = 1796557620,
+["lastBoss"] = 1796559607,
 ["created"] = 1796557620,
 ["deaths"] = 1,
-["seenN"] = 114,
-["finalKill"] = 1796559607,
+["map"] = 3065,
+["money"] = 616,
 ["id"] = 1,
 ["firstKill"] = 1796557620,
 ["needs"] = {
@@ -798,13 +798,13 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1796559027,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 65,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 65,
 },
 },
@@ -819,18 +819,18 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1796559655,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Markycz Sirlolek",
+["k"] = "need",
 ["n"] = 49,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 14,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 14,
 },
 },
@@ -844,15 +844,6 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["closed"] = true,
 ["completed"] = true,
-["instanceName"] = "The Hall of Thanes",
-["party"] = {
-["Neoma-Eventide"] = "HUNTER",
-["Miss-Gilli"] = "MAGE",
-["Eivind-Naasen"] = "WARRIOR",
-["Eivinds-Diugh"] = "PRIEST",
-["Markycz-Sirlolek"] = "WARRIOR",
-},
-["otherXP"] = 0,
 ["exits"] = {
 {
 ["why"] = "released",
@@ -860,9 +851,18 @@ ForeverDungeonJournalCharacterDB = {
 ["back"] = 1796558508,
 },
 },
-["money"] = 616,
-["map"] = 3065,
-["lastBoss"] = 1796559607,
+["otherXP"] = 0,
+["party"] = {
+["Neoma-Eventide"] = "HUNTER",
+["Miss-Gilli"] = "MAGE",
+["Eivind-Naasen"] = "WARRIOR",
+["Eivinds-Diugh"] = "PRIEST",
+["Markycz-Sirlolek"] = "WARRIOR",
+},
+["instanceName"] = "The Hall of Thanes",
+["finalKill"] = 1796559607,
+["seenN"] = 114,
+["firstTrash"] = 1796557620,
 },
 {
 ["deathTimes"] = {
@@ -880,20 +880,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796560146,
-["x"] = 36,
 ["m"] = "Tormented Soul",
+["x"] = 36,
 },
 {
 ["a"] = 1,
 ["t"] = 1796560152,
-["x"] = 30,
 ["m"] = "Enraged Apparition",
+["x"] = 30,
 },
 {
 ["a"] = 1,
 ["t"] = 1796560162,
-["x"] = 30,
 ["m"] = "Tormented Soul",
+["x"] = 30,
 },
 },
 ["created"] = 1796560116,
@@ -904,6 +904,16 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["closed"] = true,
 ["seenN"] = 4,
+["map"] = 3065,
+["firstKill"] = 1796560116,
+["instanceName"] = "The Hall of Thanes",
+["exits"] = {
+{
+["why"] = "stepped",
+["t"] = 1796560179,
+},
+},
+["money"] = 19,
 ["party"] = {
 ["Neoma-Eventide"] = "HUNTER",
 ["Miss-Gilli"] = "MAGE",
@@ -911,16 +921,6 @@ ForeverDungeonJournalCharacterDB = {
 ["Eivinds-Diugh"] = "PRIEST",
 ["Markycz-Sirlolek"] = "WARRIOR",
 },
-["money"] = 19,
-["exits"] = {
-{
-["why"] = "stepped",
-["t"] = 1796560179,
-},
-},
-["instanceName"] = "The Hall of Thanes",
-["firstKill"] = 1796560116,
-["map"] = 3065,
 ["firstTrash"] = 1796560116,
 },
 {
@@ -940,14 +940,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796937084,
-["x"] = 70,
 ["m"] = "Defias Miner",
+["x"] = 70,
 },
 {
 ["a"] = 1,
 ["t"] = 1796937112,
-["x"] = 60,
 ["m"] = "Defias Miner",
+["x"] = 60,
 },
 {
 ["a"] = 1,
@@ -956,14 +956,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1796937439,
-["x"] = 176,
 ["m"] = "Defias Evoker",
+["x"] = 176,
 },
 {
 ["a"] = 1,
 ["t"] = 1796937461,
-["x"] = 104,
 ["m"] = "Defias Miner",
+["x"] = 104,
 },
 },
 ["created"] = 1796937056,
@@ -974,11 +974,9 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["closed"] = true,
 ["seenN"] = 6,
-["party"] = {
-["Eivinds-Diugh"] = "PRIEST",
-["Eivind-Naasen"] = "WARRIOR",
-},
-["map"] = 36,
+["money"] = 90,
+["otherXP"] = 0,
+["instanceName"] = "Deadmines",
 ["exits"] = {
 {
 ["why"] = "released",
@@ -995,9 +993,11 @@ ForeverDungeonJournalCharacterDB = {
 ["t"] = 1796937714,
 },
 },
-["instanceName"] = "Deadmines",
-["otherXP"] = 0,
-["money"] = 90,
+["map"] = 36,
+["party"] = {
+["Eivinds-Diugh"] = "PRIEST",
+["Eivind-Naasen"] = "WARRIOR",
+},
 ["firstTrash"] = 1796937056,
 },
 {
@@ -1018,14 +1018,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797072963,
-["x"] = 21,
 ["m"] = "Defias Miner",
+["x"] = 21,
 },
 {
 ["a"] = 1,
 ["t"] = 1797072978,
-["x"] = 21,
 ["m"] = "Defias Miner",
+["x"] = 21,
 },
 {
 ["m"] = "Defias Overseer",
@@ -1035,20 +1035,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797072982,
-["x"] = 21,
 ["m"] = "Defias Miner",
+["x"] = 21,
 },
 {
 ["a"] = 1,
 ["t"] = 1797072986,
-["x"] = 21,
 ["m"] = "Defias Miner",
+["x"] = 21,
 },
 {
 ["a"] = 1,
 ["t"] = 1797072998,
-["x"] = 43,
 ["m"] = "Defias Overseer",
+["x"] = 43,
 },
 {
 ["m"] = "Defias Overseer",
@@ -1058,20 +1058,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073012,
-["x"] = 17,
 ["m"] = "Defias Miner",
+["x"] = 17,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073014,
-["x"] = 21,
 ["m"] = "Defias Miner",
+["x"] = 21,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073025,
-["x"] = 17,
 ["m"] = "Defias Miner",
+["x"] = 17,
 },
 {
 ["m"] = "Defias Miner",
@@ -1086,8 +1086,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073055,
-["x"] = 51,
 ["m"] = "Defias Overseer",
+["x"] = 51,
 },
 {
 ["m"] = "Defias Miner",
@@ -1102,38 +1102,38 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073083,
-["x"] = 20,
 ["m"] = "Defias Miner",
+["x"] = 20,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073083,
+["m"] = "Defias Miner",
 ["x"] = 17,
-["m"] = "Defias Miner",
 },
 {
 ["a"] = 1,
 ["t"] = 1797073083,
+["m"] = "Defias Miner",
 ["x"] = 17,
-["m"] = "Defias Miner",
 },
 {
 ["a"] = 1,
 ["t"] = 1797073083,
-["x"] = 20,
 ["m"] = "Defias Miner",
+["x"] = 20,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073083,
-["x"] = 20,
 ["m"] = "Defias Miner",
+["x"] = 20,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073084,
-["x"] = 17,
 ["m"] = "Defias Miner",
+["x"] = 17,
 },
 {
 ["a"] = 1,
@@ -1142,8 +1142,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073090,
-["x"] = 43,
 ["m"] = "Defias Evoker",
+["x"] = 43,
 },
 {
 ["m"] = "Defias Miner",
@@ -1153,38 +1153,38 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073115,
-["x"] = 17,
 ["m"] = "Defias Miner",
+["x"] = 17,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073116,
-["x"] = 20,
 ["m"] = "Defias Miner",
+["x"] = 20,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073117,
-["x"] = 20,
 ["m"] = "Defias Miner",
+["x"] = 20,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073122,
-["x"] = 17,
 ["m"] = "Defias Miner",
+["x"] = 17,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073170,
-["x"] = 34,
 ["m"] = "Defias Watchman",
+["x"] = 34,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073191,
-["x"] = 34,
 ["m"] = "Defias Watchman",
+["x"] = 34,
 },
 {
 ["a"] = 1,
@@ -1193,13 +1193,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Freya Stormfist",
+["k"] = "need",
 ["n"] = 85,
 },
 {
-["k"] = "need",
 ["name"] = "Eivinds Diugh",
+["k"] = "need",
 ["n"] = 54,
 },
 },
@@ -1218,8 +1218,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073248,
-["x"] = 20,
 ["m"] = "Defias Miner",
+["x"] = 20,
 },
 {
 ["m"] = "Defias Evoker",
@@ -1234,20 +1234,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073270,
+["m"] = "Defias Miner",
 ["x"] = 20,
-["m"] = "Defias Miner",
 },
 {
 ["a"] = 1,
 ["t"] = 1797073273,
-["x"] = 49,
 ["m"] = "Defias Overseer",
+["x"] = 49,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073273,
-["x"] = 19,
 ["m"] = "Defias Miner",
+["x"] = 19,
 },
 {
 ["m"] = "Defias Miner",
@@ -1257,62 +1257,62 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073280,
-["x"] = 19,
 ["m"] = "Defias Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073282,
-["x"] = 17,
 ["m"] = "Defias Miner",
+["x"] = 17,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073313,
-["x"] = 17,
 ["m"] = "Defias Miner",
+["x"] = 17,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073316,
-["x"] = 17,
 ["m"] = "Defias Miner",
+["x"] = 17,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073319,
-["x"] = 17,
 ["m"] = "Defias Miner",
+["x"] = 17,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073336,
-["x"] = 49,
 ["m"] = "Defias Evoker",
+["x"] = 49,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073338,
-["x"] = 42,
 ["m"] = "Defias Overseer",
+["x"] = 42,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073352,
-["x"] = 19,
 ["m"] = "Defias Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073354,
-["x"] = 17,
 ["m"] = "Defias Miner",
+["x"] = 17,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073368,
-["x"] = 17,
 ["m"] = "Defias Miner",
+["x"] = 17,
 },
 {
 ["a"] = 1,
@@ -1321,14 +1321,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073376,
-["x"] = 19,
 ["m"] = "Defias Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073380,
-["x"] = 19,
 ["m"] = "Defias Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
@@ -1337,13 +1337,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 48,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 48,
 },
 },
@@ -1363,14 +1363,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073422,
-["x"] = 17,
 ["m"] = "Defias Miner",
+["x"] = 17,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073430,
-["x"] = 42,
 ["m"] = "Defias Overseer",
+["x"] = 42,
 },
 {
 ["m"] = "Defias Miner",
@@ -1390,20 +1390,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073502,
-["x"] = 56,
 ["m"] = "Goblin Woodcarver",
+["x"] = 56,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073510,
-["x"] = 56,
 ["m"] = "Goblin Woodcarver",
+["x"] = 56,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073510,
+["m"] = "Goblin Woodcarver",
 ["x"] = 49,
-["m"] = "Goblin Woodcarver",
 },
 {
 ["m"] = "Goblin Woodcarver",
@@ -1413,32 +1413,32 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073553,
-["x"] = 56,
 ["m"] = "Goblin Woodcarver",
+["x"] = 56,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073555,
-["x"] = 56,
 ["m"] = "Goblin Woodcarver",
+["x"] = 56,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073612,
-["x"] = 56,
 ["m"] = "Goblin Woodcarver",
+["x"] = 56,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073630,
-["x"] = 56,
 ["m"] = "Goblin Woodcarver",
+["x"] = 56,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073634,
-["x"] = 49,
 ["m"] = "Goblin Woodcarver",
+["x"] = 49,
 },
 {
 ["c"] = 1,
@@ -1449,8 +1449,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Bérangère Lasecrétaire",
+["k"] = "need",
 ["n"] = 70,
 },
 },
@@ -1470,13 +1470,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 92,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 92,
 },
 },
@@ -1495,50 +1495,50 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["m"] = "Sneed's Shredder",
 ["t"] = 1797073686,
-["x"] = 128,
 ["p"] = 1,
+["x"] = 128,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073750,
-["x"] = 49,
 ["m"] = "Goblin Woodcarver",
+["x"] = 49,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073755,
-["x"] = 49,
 ["m"] = "Defias Wizard",
+["x"] = 49,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073762,
-["x"] = 49,
 ["m"] = "Defias Taskmaster",
+["x"] = 49,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073763,
-["x"] = 22,
 ["m"] = "Defias Strip Miner",
+["x"] = 22,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073764,
-["x"] = 22,
 ["m"] = "Defias Strip Miner",
+["x"] = 22,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073776,
-["x"] = 49,
 ["m"] = "Defias Taskmaster",
+["x"] = 49,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073778,
-["x"] = 22,
 ["m"] = "Defias Strip Miner",
+["x"] = 22,
 },
 {
 ["m"] = "Defias Strip Miner",
@@ -1548,20 +1548,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073813,
-["x"] = 22,
 ["m"] = "Defias Strip Miner",
+["x"] = 22,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073817,
-["x"] = 22,
 ["m"] = "Defias Strip Miner",
+["x"] = 22,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073819,
-["x"] = 49,
 ["m"] = "Goblin Woodcarver",
+["x"] = 49,
 },
 {
 ["a"] = 1,
@@ -1570,8 +1570,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073836,
-["x"] = 49,
 ["m"] = "Defias Evoker",
+["x"] = 49,
 },
 {
 ["m"] = "Defias Overseer",
@@ -1581,68 +1581,68 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797073854,
-["x"] = 19,
 ["m"] = "Defias Strip Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073858,
-["x"] = 19,
 ["m"] = "Defias Strip Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073875,
+["m"] = "Defias Strip Miner",
 ["x"] = 19,
-["m"] = "Defias Strip Miner",
 },
 {
 ["a"] = 1,
 ["t"] = 1797073880,
-["x"] = 49,
 ["m"] = "Goblin Woodcarver",
+["x"] = 49,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073880,
-["x"] = 22,
 ["m"] = "Defias Strip Miner",
+["x"] = 22,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073918,
-["x"] = 56,
 ["m"] = "Goblin Craftsman",
+["x"] = 56,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073924,
-["x"] = 49,
 ["m"] = "Goblin Craftsman",
+["x"] = 49,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073960,
-["x"] = 49,
 ["m"] = "Goblin Craftsman",
+["x"] = 49,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073969,
-["x"] = 56,
 ["m"] = "Goblin Craftsman",
+["x"] = 56,
 },
 {
 ["a"] = 1,
 ["t"] = 1797073972,
-["x"] = 56,
 ["m"] = "Goblin Craftsman",
+["x"] = 56,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074031,
-["x"] = 49,
 ["m"] = "Goblin Craftsman",
+["x"] = 49,
 },
 {
 ["a"] = 1,
@@ -1651,8 +1651,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797074042,
-["x"] = 49,
 ["m"] = "Goblin Engineer",
+["x"] = 49,
 },
 {
 ["a"] = 1,
@@ -1661,20 +1661,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797074070,
-["x"] = 56,
 ["m"] = "Goblin Engineer",
+["x"] = 56,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074078,
-["x"] = 49,
 ["m"] = "Goblin Engineer",
+["x"] = 49,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074079,
-["x"] = 49,
 ["m"] = "Goblin Craftsman",
+["x"] = 49,
 },
 {
 ["a"] = 1,
@@ -1687,32 +1687,32 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797074108,
-["x"] = 49,
 ["m"] = "Goblin Engineer",
+["x"] = 49,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074145,
-["x"] = 56,
 ["m"] = "Goblin Craftsman",
+["x"] = 56,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074166,
-["x"] = 49,
 ["m"] = "Goblin Craftsman",
+["x"] = 49,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074193,
-["x"] = 49,
 ["m"] = "Goblin Engineer",
+["x"] = 49,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074196,
-["x"] = 56,
 ["m"] = "Goblin Craftsman",
+["x"] = 56,
 },
 {
 ["a"] = 1,
@@ -1726,8 +1726,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797074258,
-["x"] = 56,
 ["m"] = "Goblin Craftsman",
+["x"] = 56,
 },
 {
 ["x"] = 128,
@@ -1735,8 +1735,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Bérangère Lasecrétaire",
+["k"] = "need",
 ["n"] = 14,
 },
 },
@@ -1755,14 +1755,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797074307,
-["x"] = 19,
 ["m"] = "Defias Strip Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074309,
-["x"] = 19,
 ["m"] = "Defias Strip Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
@@ -1771,20 +1771,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797074320,
-["x"] = 49,
 ["m"] = "Defias Taskmaster",
+["x"] = 49,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074324,
-["x"] = 22,
 ["m"] = "Defias Strip Miner",
+["x"] = 22,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074336,
-["x"] = 56,
 ["m"] = "Goblin Engineer",
+["x"] = 56,
 },
 {
 ["a"] = 1,
@@ -1793,104 +1793,104 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797074376,
-["x"] = 19,
 ["m"] = "Defias Strip Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074382,
-["x"] = 19,
 ["m"] = "Defias Strip Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074387,
-["x"] = 48,
 ["m"] = "Defias Wizard",
+["x"] = 48,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074387,
-["x"] = 19,
 ["m"] = "Defias Strip Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074388,
-["x"] = 22,
 ["m"] = "Defias Strip Miner",
+["x"] = 22,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074394,
-["x"] = 19,
 ["m"] = "Defias Strip Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074398,
-["x"] = 19,
 ["m"] = "Defias Strip Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074400,
-["x"] = 19,
 ["m"] = "Defias Strip Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074405,
-["x"] = 22,
 ["m"] = "Defias Strip Miner",
+["x"] = 22,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074406,
-["x"] = 19,
 ["m"] = "Defias Strip Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074415,
-["x"] = 22,
 ["m"] = "Defias Strip Miner",
+["x"] = 22,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074421,
-["x"] = 22,
 ["m"] = "Defias Strip Miner",
+["x"] = 22,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074426,
-["x"] = 19,
 ["m"] = "Defias Strip Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074428,
-["x"] = 19,
 ["m"] = "Defias Strip Miner",
+["x"] = 19,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074474,
-["x"] = 48,
 ["m"] = "Defias Overseer",
+["x"] = 48,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074499,
-["x"] = 48,
 ["m"] = "Defias Taskmaster",
+["x"] = 48,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074506,
-["x"] = 48,
 ["m"] = "Defias Wizard",
+["x"] = 48,
 },
 {
 ["m"] = "Defias Taskmaster",
@@ -1900,20 +1900,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797074566,
-["x"] = 63,
 ["m"] = "Defias Squallshaper",
+["x"] = 63,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074579,
-["x"] = 55,
 ["m"] = "Defias Squallshaper",
+["x"] = 55,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074584,
-["x"] = 55,
 ["m"] = "Defias Pirate",
+["x"] = 55,
 },
 {
 ["a"] = 1,
@@ -1927,20 +1927,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797074638,
-["x"] = 63,
 ["m"] = "Defias Pirate",
+["x"] = 63,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074648,
-["x"] = 55,
 ["m"] = "Defias Pirate",
+["x"] = 55,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074654,
-["x"] = 55,
 ["m"] = "Defias Pirate",
+["x"] = 55,
 },
 {
 ["a"] = 1,
@@ -1949,14 +1949,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797074687,
-["x"] = 55,
 ["m"] = "Defias Pirate",
+["x"] = 55,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074696,
-["x"] = 63,
 ["m"] = "Defias Squallshaper",
+["x"] = 63,
 },
 {
 ["m"] = "Defias Pirate",
@@ -1974,26 +1974,26 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797074764,
-["x"] = 63,
 ["m"] = "Defias Pirate",
+["x"] = 63,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074765,
-["x"] = 63,
 ["m"] = "Defias Pirate",
+["x"] = 63,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074834,
-["x"] = 63,
 ["m"] = "Defias Blackguard",
+["x"] = 63,
 },
 {
 ["a"] = 1,
 ["t"] = 1797074845,
-["x"] = 55,
 ["m"] = "Defias Blackguard",
+["x"] = 55,
 },
 {
 ["a"] = 1,
@@ -2002,23 +2002,23 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 44,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 44,
 },
 {
-["k"] = "need",
 ["name"] = "Freya Stormfist",
+["k"] = "need",
 ["n"] = 23,
 },
 {
-["k"] = "need",
 ["name"] = "Bérangère Lasecrétaire",
+["k"] = "need",
 ["n"] = 16,
 },
 },
@@ -2042,8 +2042,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797074939,
-["x"] = 63,
 ["m"] = "Defias Pirate",
+["x"] = 63,
 },
 {
 ["m"] = "Defias Squallshaper",
@@ -2053,32 +2053,32 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797074979,
-["x"] = 63,
 ["m"] = "Goblin Shipbuilder",
+["x"] = 63,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075001,
-["x"] = 63,
 ["m"] = "Defias Squallshaper",
+["x"] = 63,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075020,
-["x"] = 55,
 ["m"] = "Defias Squallshaper",
+["x"] = 55,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075028,
-["x"] = 55,
 ["m"] = "Goblin Shipbuilder",
+["x"] = 55,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075053,
-["x"] = 63,
 ["m"] = "Defias Squallshaper",
+["x"] = 63,
 },
 {
 ["a"] = 1,
@@ -2087,8 +2087,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797075071,
-["x"] = 55,
 ["m"] = "Defias Pirate",
+["x"] = 55,
 },
 {
 ["a"] = 1,
@@ -2097,30 +2097,30 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797075107,
-["x"] = 55,
 ["m"] = "Goblin Shipbuilder",
+["x"] = 55,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075113,
-["x"] = 63,
 ["m"] = "Goblin Shipbuilder",
+["x"] = 63,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075118,
+["m"] = "Defias Pirate",
 ["x"] = 55,
+},
+{
+["a"] = 1,
+["t"] = 1797075152,
+},
+{
+["a"] = 1,
+["t"] = 1797075152,
 ["m"] = "Defias Pirate",
-},
-{
-["a"] = 1,
-["t"] = 1797075152,
-},
-{
-["a"] = 1,
-["t"] = 1797075152,
 ["x"] = 63,
-["m"] = "Defias Pirate",
 },
 {
 ["m"] = "Defias Pirate",
@@ -2130,14 +2130,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797075172,
-["x"] = 55,
 ["m"] = "Defias Pirate",
+["x"] = 55,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075189,
-["x"] = 63,
 ["m"] = "Goblin Shipbuilder",
+["x"] = 63,
 },
 {
 ["a"] = 1,
@@ -2156,14 +2156,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797075259,
-["x"] = 63,
 ["m"] = "Goblin Shipbuilder",
+["x"] = 63,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075268,
-["x"] = 55,
 ["m"] = "Defias Pirate",
+["x"] = 55,
 },
 {
 ["a"] = 1,
@@ -2172,20 +2172,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797075304,
-["x"] = 63,
 ["m"] = "Defias Pirate",
+["x"] = 63,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075345,
-["x"] = 55,
 ["m"] = "Defias Pirate",
+["x"] = 55,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075346,
-["x"] = 55,
 ["m"] = "Defias Pirate",
+["x"] = 55,
 },
 {
 ["a"] = 1,
@@ -2194,8 +2194,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797075416,
-["x"] = 55,
 ["m"] = "Defias Squallshaper",
+["x"] = 55,
 },
 {
 ["a"] = 1,
@@ -2204,8 +2204,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Valeria Rising",
+["k"] = "need",
 ["n"] = 79,
 },
 },
@@ -2224,20 +2224,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797075434,
-["x"] = 55,
 ["m"] = "Defias Pirate",
+["x"] = 55,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075491,
-["x"] = 63,
 ["m"] = "Defias Blackguard",
+["x"] = 63,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075510,
-["x"] = 55,
 ["m"] = "Defias Blackguard",
+["x"] = 55,
 },
 {
 ["x"] = 186,
@@ -2245,13 +2245,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Bérangère Lasecrétaire",
+["k"] = "need",
 ["n"] = 31,
 },
 {
-["k"] = "need",
 ["name"] = "Valeria Rising",
+["k"] = "need",
 ["n"] = 28,
 },
 },
@@ -2276,14 +2276,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797075527,
-["x"] = 55,
 ["m"] = "Defias Blackguard",
+["x"] = 55,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075531,
-["x"] = 55,
 ["m"] = "Defias Blackguard",
+["x"] = 55,
 },
 {
 ["a"] = 1,
@@ -2292,8 +2292,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivinds Diugh",
+["k"] = "need",
 ["n"] = 11,
 },
 },
@@ -2317,27 +2317,27 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797075617,
-["x"] = 55,
 ["m"] = "Defias Pirate",
+["x"] = 55,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075624,
-["x"] = 63,
 ["m"] = "Goblin Shipbuilder",
+["x"] = 63,
 },
 {
 ["a"] = 1,
 ["t"] = 1797075629,
-["x"] = 63,
 ["m"] = "Defias Squallshaper",
+["x"] = 63,
 },
 },
-["lastBoss"] = 1797075601,
+["firstTrash"] = 1797072957,
 ["created"] = 1797072957,
 ["deaths"] = 0,
-["seenN"] = 187,
-["finalKill"] = 1797075601,
+["money"] = 2506,
+["otherXP"] = 0,
 ["id"] = 4,
 ["firstKill"] = 1797072957,
 ["needs"] = {
@@ -2345,13 +2345,13 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1797073097,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 49,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 49,
 },
 },
@@ -2366,13 +2366,13 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1797073394,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 48,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 48,
 },
 },
@@ -2387,13 +2387,13 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1797073698,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 92,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 92,
 },
 },
@@ -2408,13 +2408,13 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1797074149,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 97,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 97,
 },
 },
@@ -2429,23 +2429,23 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1797074899,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 44,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 44,
 },
 {
-["k"] = "need",
 ["name"] = "Freya Stormfist",
+["k"] = "need",
 ["n"] = 23,
 },
 {
-["k"] = "need",
 ["name"] = "Bérangère Lasecrétaire",
+["k"] = "need",
 ["n"] = 16,
 },
 },
@@ -2459,9 +2459,7 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["closed"] = true,
 ["completed"] = true,
-["exits"] = {
-},
-["map"] = 36,
+["instanceName"] = "Deadmines",
 ["party"] = {
 ["Bérangère-Lasecrétaire"] = "ROGUE",
 ["Eivind-Naasen"] = "WARRIOR",
@@ -2469,10 +2467,12 @@ ForeverDungeonJournalCharacterDB = {
 ["Eivinds-Diugh"] = "PRIEST",
 ["Valeria-Rising"] = "HUNTER",
 },
-["instanceName"] = "Deadmines",
-["otherXP"] = 0,
-["money"] = 2506,
-["firstTrash"] = 1797072957,
+["map"] = 36,
+["exits"] = {
+},
+["finalKill"] = 1797075601,
+["seenN"] = 187,
+["lastBoss"] = 1797075601,
 },
 {
 ["deathTimes"] = {
@@ -2495,20 +2495,20 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["closed"] = true,
 ["seenN"] = 1,
-["party"] = {
-["Eivinds-Diugh"] = "PRIEST",
-["Eivind-Naasen"] = "WARRIOR",
-},
-["otherXP"] = 0,
-["instanceName"] = "Stormwind Stockade",
+["money"] = 59,
+["map"] = 34,
 ["exits"] = {
 {
 ["why"] = "stepped",
 ["t"] = 1797079300,
 },
 },
-["map"] = 34,
-["money"] = 59,
+["instanceName"] = "Stormwind Stockade",
+["otherXP"] = 0,
+["party"] = {
+["Eivinds-Diugh"] = "PRIEST",
+["Eivind-Naasen"] = "WARRIOR",
+},
 ["firstTrash"] = 1797079284,
 },
 {
@@ -2526,110 +2526,110 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797084955,
-["x"] = 314,
 ["m"] = "Venom Lurker",
+["x"] = 314,
 },
 {
 ["a"] = 1,
 ["t"] = 1797084976,
-["x"] = 94,
 ["m"] = "Deep Widow",
+["x"] = 94,
 },
 {
 ["a"] = 1,
 ["t"] = 1797084983,
-["x"] = 30,
 ["m"] = "Broodling",
+["x"] = 30,
 },
 {
 ["a"] = 1,
 ["t"] = 1797084989,
-["x"] = 94,
 ["m"] = "Deep Widow",
+["x"] = 94,
 },
 {
 ["a"] = 1,
 ["t"] = 1797084992,
-["x"] = 94,
 ["m"] = "Deep Widow",
+["x"] = 94,
 },
 {
 ["a"] = 1,
 ["t"] = 1797084996,
-["x"] = 30,
 ["m"] = "Broodling",
+["x"] = 30,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085008,
-["x"] = 30,
 ["m"] = "Broodling",
+["x"] = 30,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085008,
-["x"] = 116,
 ["m"] = "Spider",
+["x"] = 116,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085011,
-["x"] = 69,
 ["m"] = "Deep Widow",
+["x"] = 69,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085038,
-["x"] = 69,
 ["m"] = "Tarantula",
+["x"] = 69,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085048,
-["x"] = 15,
 ["m"] = "Broodling",
+["x"] = 15,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085052,
-["x"] = 15,
 ["m"] = "Broodling",
+["x"] = 15,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085054,
-["x"] = 15,
 ["m"] = "Broodling",
+["x"] = 15,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085089,
-["x"] = 58,
 ["m"] = "Spider",
+["x"] = 58,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085094,
-["x"] = 47,
 ["m"] = "Spider",
+["x"] = 47,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085098,
-["x"] = 47,
 ["m"] = "Spider",
+["x"] = 47,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085146,
-["x"] = 15,
 ["m"] = "Broodling",
+["x"] = 15,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085160,
-["x"] = 15,
 ["m"] = "Broodling",
+["x"] = 15,
 },
 {
 ["a"] = 1,
@@ -2638,13 +2638,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 79,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 79,
 },
 },
@@ -2663,128 +2663,128 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797085167,
-["x"] = 58,
 ["m"] = "Spider",
+["x"] = 58,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085330,
-["x"] = 157,
 ["m"] = "Venom Lurker",
+["x"] = 157,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085338,
-["x"] = 58,
 ["m"] = "Spider",
+["x"] = 58,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085340,
+["m"] = "Spider",
 ["x"] = 47,
-["m"] = "Spider",
 },
 {
 ["a"] = 1,
 ["t"] = 1797085340,
-["x"] = 58,
 ["m"] = "Spider",
+["x"] = 58,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085342,
-["x"] = 15,
 ["m"] = "Broodling",
+["x"] = 15,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085345,
-["x"] = 15,
 ["m"] = "Broodling",
+["x"] = 15,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085376,
-["x"] = 47,
 ["m"] = "Spider",
+["x"] = 47,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085391,
-["x"] = 157,
 ["m"] = "Venom Lurker",
+["x"] = 157,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085398,
-["x"] = 47,
 ["m"] = "Deep Widow",
+["x"] = 47,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085402,
-["x"] = 47,
 ["m"] = "Spider",
+["x"] = 47,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085404,
-["x"] = 58,
 ["m"] = "Spider",
+["x"] = 58,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085412,
-["x"] = 58,
 ["m"] = "Spider",
+["x"] = 58,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085450,
-["x"] = 129,
 ["m"] = "Skeletal Soldier",
+["x"] = 129,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085470,
-["x"] = 129,
 ["m"] = "Skeletal Soldier",
+["x"] = 129,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085528,
-["x"] = 129,
 ["m"] = "Skeletal Soldier",
+["x"] = 129,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085539,
-["x"] = 129,
 ["m"] = "Skeletal Soldier",
+["x"] = 129,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085544,
-["x"] = 129,
 ["m"] = "Skeletal Soldier",
+["x"] = 129,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085624,
-["x"] = 140,
 ["m"] = "Mangled Cadaver",
+["x"] = 140,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085624,
-["x"] = 129,
 ["m"] = "Skeletal Soldier",
+["x"] = 129,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085635,
-["x"] = 115,
 ["m"] = "Mangled Cadaver",
+["x"] = 115,
 },
 {
 ["a"] = 1,
@@ -2793,13 +2793,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 39,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 39,
 },
 },
@@ -2818,248 +2818,248 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797085802,
-["x"] = 129,
 ["m"] = "Skeletal Soldier",
+["x"] = 129,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085806,
-["x"] = 129,
 ["m"] = "Skeletal Soldier",
+["x"] = 129,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085818,
-["x"] = 129,
 ["m"] = "Skeletal Soldier",
+["x"] = 129,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085860,
-["x"] = 157,
 ["m"] = "Shrieking Banshee",
+["x"] = 157,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085872,
-["x"] = 157,
 ["m"] = "Shrieking Banshee",
+["x"] = 157,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085923,
-["x"] = 157,
 ["m"] = "Shrieking Banshee",
+["x"] = 157,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085937,
-["x"] = 208,
 ["m"] = "Skeletal Mage",
+["x"] = 208,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085938,
-["x"] = 157,
 ["m"] = "Shrieking Banshee",
+["x"] = 157,
 },
 {
 ["a"] = 1,
 ["t"] = 1797085966,
-["x"] = 58,
 ["m"] = "Living Monstrosity",
+["x"] = 58,
 },
 {
 ["a"] = 1,
 ["t"] = 1797086029,
-["m"] = "Ragged Ghoul",
 ["x"] = 157,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086041,
-["m"] = "Ghoul",
 ["x"] = 58,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086052,
-["m"] = "Ghoul",
 ["x"] = 58,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086387,
-["m"] = "Flesh Golem",
 ["x"] = 140,
+["m"] = "Flesh Golem",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086411,
-["m"] = "Flesh Golem",
 ["x"] = 140,
+["m"] = "Flesh Golem",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086450,
-["m"] = "Fallen Berserker",
 ["x"] = 187,
+["m"] = "Fallen Berserker",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086468,
-["m"] = "Fallen Berserker",
 ["x"] = 157,
+["m"] = "Fallen Berserker",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086544,
-["m"] = "Skeleton",
 ["x"] = 19,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086546,
-["m"] = "Skeletal Soldier",
 ["x"] = 129,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086557,
-["m"] = "Fallen Necromancer",
 ["x"] = 175,
+["m"] = "Fallen Necromancer",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086564,
-["m"] = "Skeleton",
 ["x"] = 23,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086598,
-["m"] = "Skeleton",
 ["x"] = 19,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086606,
-["m"] = "Skeleton",
 ["x"] = 23,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086606,
-["m"] = "Skeleton",
 ["x"] = 23,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086609,
-["m"] = "Skeleton",
 ["x"] = 19,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086610,
-["m"] = "Skeleton",
 ["x"] = 19,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086636,
-["m"] = "Skeleton",
 ["x"] = 23,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086647,
-["m"] = "Mindless Undead",
 ["x"] = 58,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086659,
-["m"] = "Skeletal Soldier",
 ["x"] = 129,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086667,
-["m"] = "Skeleton",
 ["x"] = 23,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086679,
-["m"] = "Mindless Undead",
 ["x"] = 58,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086683,
-["m"] = "Skeleton",
 ["x"] = 23,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086689,
-["m"] = "Skeletal Soldier",
 ["x"] = 129,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086708,
-["m"] = "Mindless Undead",
 ["x"] = 58,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086716,
-["m"] = "Mindless Undead",
 ["x"] = 58,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086724,
-["m"] = "Mindless Undead",
 ["x"] = 58,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086745,
-["m"] = "Mindless Undead",
 ["x"] = 58,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086769,
-["m"] = "Mindless Undead",
 ["x"] = 58,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086789,
-["m"] = "Plague Ghoul",
 ["x"] = 157,
+["m"] = "Plague Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086797,
-["m"] = "Skeleton",
 ["x"] = 23,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086841,
-["m"] = "Ragged Ghoul",
 ["x"] = 129,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086873,
-["m"] = "Flesh Golem",
 ["x"] = 140,
+["m"] = "Flesh Golem",
 },
 {
 ["m"] = "Skeleton",
@@ -3074,20 +3074,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797086898,
-["m"] = "Fallen Necromancer",
 ["x"] = 175,
+["m"] = "Fallen Necromancer",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086903,
-["m"] = "Skeleton",
 ["x"] = 23,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797086909,
-["m"] = "Skeletal Mage",
 ["x"] = 208,
+["m"] = "Skeletal Mage",
 },
 {
 ["a"] = 1,
@@ -3096,13 +3096,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["name"] = "Eivind",
 ["k"] = "greed",
+["name"] = "Eivind",
 ["n"] = 49,
 },
 {
-["name"] = "Eivind Naasen",
 ["k"] = "greed",
+["name"] = "Eivind Naasen",
 ["n"] = 49,
 },
 },
@@ -3121,86 +3121,86 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797087334,
-["m"] = "Skeleton",
 ["x"] = 23,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797087340,
-["m"] = "Skeleton",
 ["x"] = 19,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797087340,
-["m"] = "Skeleton",
 ["x"] = 23,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797087342,
-["m"] = "Skeleton",
 ["x"] = 19,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797087342,
-["m"] = "Skeleton",
 ["x"] = 23,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797087345,
-["m"] = "Skeleton",
 ["x"] = 23,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797087352,
-["m"] = "Skeleton",
 ["x"] = 23,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797087358,
-["m"] = "Skeleton",
 ["x"] = 19,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797087382,
-["m"] = "Ghoul",
 ["x"] = 57,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797087396,
-["m"] = "Ghoul",
 ["x"] = 57,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797087406,
-["m"] = "Ghoul",
 ["x"] = 57,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797087412,
-["m"] = "Ghoul",
 ["x"] = 57,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797087538,
-["m"] = "Skeletal Mage",
 ["x"] = 171,
+["m"] = "Skeletal Mage",
 },
 {
 ["a"] = 1,
 ["t"] = 1797087639,
-["m"] = "Plague Ghoul",
 ["x"] = 136,
+["m"] = "Plague Ghoul",
 },
 {
 ["a"] = 1,
@@ -3217,8 +3217,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797087723,
-["m"] = "Ghostly Citizen",
 ["x"] = 24,
+["m"] = "Ghostly Citizen",
 },
 {
 ["a"] = 1,
@@ -3227,14 +3227,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797087862,
-["m"] = "Skeletal Soldier",
 ["x"] = 108,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
 ["t"] = 1797087918,
-["m"] = "Skeletal Soldier",
 ["x"] = 108,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
@@ -3243,8 +3243,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["name"] = "Eivinds Diugh",
 ["k"] = "need",
+["name"] = "Eivinds Diugh",
 ["n"] = 38,
 },
 },
@@ -3263,128 +3263,128 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797088293,
-["m"] = "Skeletal Soldier",
 ["x"] = 108,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088324,
-["m"] = "Skeletal Soldier",
 ["x"] = 108,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088326,
-["m"] = "Skeletal Soldier",
 ["x"] = 108,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088349,
-["m"] = "Skeletal Mage",
 ["x"] = 183,
+["m"] = "Skeletal Mage",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088358,
-["m"] = "Skeletal Mage",
 ["x"] = 151,
+["m"] = "Skeletal Mage",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088377,
-["m"] = "Skeletal Mage",
 ["x"] = 151,
+["m"] = "Skeletal Mage",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088388,
-["m"] = "Skeletal Soldier",
 ["x"] = 108,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088399,
-["m"] = "Skeletal Soldier",
 ["x"] = 108,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088445,
-["m"] = "Skeletal Mage",
 ["x"] = 151,
+["m"] = "Skeletal Mage",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088537,
-["m"] = "Skeletal Soldier",
 ["x"] = 108,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088544,
-["m"] = "Skeleton",
 ["x"] = 20,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088552,
-["m"] = "Skeleton",
 ["x"] = 16,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088560,
-["m"] = "Skeletal Mage",
 ["x"] = 183,
+["m"] = "Skeletal Mage",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088634,
-["m"] = "Plague Ghoul",
 ["x"] = 136,
+["m"] = "Plague Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088645,
-["m"] = "Plague Ghoul",
 ["x"] = 136,
+["m"] = "Plague Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088741,
-["m"] = "Ragged Ghoul",
 ["x"] = 136,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088744,
-["m"] = "Ghoul",
 ["x"] = 50,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088749,
-["m"] = "Ghoul",
 ["x"] = 50,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088819,
-["m"] = "Ragged Ghoul",
 ["x"] = 108,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088837,
-["m"] = "Ragged Ghoul",
 ["x"] = 108,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797088844,
-["m"] = "Ragged Ghoul",
 ["x"] = 108,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
@@ -3393,13 +3393,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["name"] = "Eivind",
 ["k"] = "need",
+["name"] = "Eivind",
 ["n"] = 35,
 },
 {
-["name"] = "Eivind Naasen",
 ["k"] = "need",
+["name"] = "Eivind Naasen",
 ["n"] = 35,
 },
 },
@@ -3418,98 +3418,98 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797089079,
-["m"] = "Ghoul",
 ["x"] = 50,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089091,
-["m"] = "Ghoul",
 ["x"] = 50,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089111,
-["m"] = "Ghoul",
 ["x"] = 50,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089120,
-["m"] = "Ragged Ghoul",
 ["x"] = 108,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089130,
-["m"] = "Ragged Ghoul",
 ["x"] = 136,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089182,
-["m"] = "Ragged Ghoul",
 ["x"] = 136,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089194,
-["m"] = "Ghoul",
 ["x"] = 50,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089210,
-["m"] = "Ragged Ghoul",
 ["x"] = 136,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089234,
-["m"] = "Ghoul",
 ["x"] = 50,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089249,
-["m"] = "Ragged Ghoul",
 ["x"] = 136,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089352,
-["m"] = "Ghoul",
 ["x"] = 50,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089362,
-["m"] = "Ragged Ghoul",
 ["x"] = 108,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089373,
-["m"] = "Ragged Ghoul",
 ["x"] = 108,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089449,
-["m"] = "Ragged Ghoul",
 ["x"] = 136,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089465,
-["m"] = "Ragged Ghoul",
 ["x"] = 108,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797089467,
-["m"] = "Ghoul",
 ["x"] = 50,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
@@ -3518,8 +3518,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["name"] = "Eivinds Diugh",
 ["k"] = "need",
+["name"] = "Eivinds Diugh",
 ["n"] = 13,
 },
 },
@@ -3539,152 +3539,152 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797089996,
-["m"] = "Stone Watcher",
 ["x"] = 151,
+["m"] = "Stone Watcher",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090041,
-["m"] = "Skeletal Soldier",
 ["x"] = 108,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090066,
-["m"] = "Stone Watcher",
 ["x"] = 183,
+["m"] = "Stone Watcher",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090120,
-["m"] = "Stone Watcher",
 ["x"] = 183,
+["m"] = "Stone Watcher",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090332,
-["m"] = "Mindless Undead",
 ["x"] = 50,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090348,
-["m"] = "Mindless Undead",
 ["x"] = 50,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090360,
-["m"] = "Fallen Berserker",
 ["x"] = 165,
+["m"] = "Fallen Berserker",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090374,
-["m"] = "Fallen Berserker",
 ["x"] = 136,
+["m"] = "Fallen Berserker",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090426,
-["m"] = "Mindless Undead",
 ["x"] = 50,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090435,
-["m"] = "Mindless Undead",
 ["x"] = 50,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090444,
-["m"] = "Mindless Undead",
 ["x"] = 50,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090449,
-["m"] = "Mindless Undead",
 ["x"] = 50,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090497,
-["m"] = "Spider",
 ["x"] = 50,
+["m"] = "Spider",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090509,
-["m"] = "Spider",
 ["x"] = 50,
+["m"] = "Spider",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090512,
-["m"] = "Spider",
 ["x"] = 40,
+["m"] = "Spider",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090544,
-["m"] = "Wailing Banshee",
 ["x"] = 133,
+["m"] = "Wailing Banshee",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090751,
-["m"] = "Wailing Banshee",
 ["x"] = 133,
+["m"] = "Wailing Banshee",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090806,
-["m"] = "Venom Lurker",
 ["x"] = 136,
+["m"] = "Venom Lurker",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090815,
-["m"] = "Spider",
 ["x"] = 40,
+["m"] = "Spider",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090828,
-["m"] = "Tarantula",
 ["x"] = 50,
+["m"] = "Tarantula",
 },
 {
 ["a"] = 1,
 ["t"] = 1797090830,
-["m"] = "Spider",
 ["x"] = 50,
+["m"] = "Spider",
 },
 },
 ["rareAck"] = {
 ["Bjork"] = true,
 },
-["lastBoss"] = 1797089607,
+["firstTrash"] = 1797084942,
 ["created"] = 1797084942,
 ["deaths"] = 0,
-["map"] = 2999,
+["seenN"] = 165,
+["finalKill"] = 1797089607,
 ["id"] = 6,
-["money"] = 1096,
 ["firstKill"] = 1797084942,
 ["needs"] = {
 {
 ["at"] = 1797085176,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 79,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 79,
 },
 },
@@ -3699,13 +3699,13 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1797085735,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 39,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 39,
 },
 },
@@ -3720,18 +3720,18 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1797085880,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivinds Diugh",
+["k"] = "need",
 ["n"] = 71,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 55,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 55,
 },
 },
@@ -3746,13 +3746,13 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1797088986,
 ["rolls"] = {
 {
-["name"] = "Eivind",
 ["k"] = "need",
+["name"] = "Eivind",
 ["n"] = 35,
 },
 {
-["name"] = "Eivind Naasen",
 ["k"] = "need",
+["name"] = "Eivind Naasen",
 ["n"] = 35,
 },
 },
@@ -3767,18 +3767,18 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1797089479,
 ["rolls"] = {
 {
-["name"] = "Eivinds Diugh",
 ["k"] = "need",
+["name"] = "Eivinds Diugh",
 ["n"] = 24,
 },
 {
-["name"] = "Eivind",
 ["k"] = "need",
+["name"] = "Eivind",
 ["n"] = 4,
 },
 {
-["name"] = "Eivind Naasen",
 ["k"] = "need",
+["name"] = "Eivind Naasen",
 ["n"] = 4,
 },
 },
@@ -3793,18 +3793,18 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1797090760,
 ["rolls"] = {
 {
-["name"] = "Eivinds Diugh",
 ["k"] = "need",
+["name"] = "Eivinds Diugh",
 ["n"] = 87,
 },
 {
-["name"] = "Eivind",
 ["k"] = "need",
+["name"] = "Eivind",
 ["n"] = 22,
 },
 {
-["name"] = "Eivind Naasen",
 ["k"] = "need",
+["name"] = "Eivind Naasen",
 ["n"] = 22,
 },
 },
@@ -3818,17 +3818,17 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["closed"] = true,
 ["completed"] = true,
-["exits"] = {
-},
-["otherXP"] = 0,
+["instanceName"] = "Ruins of Lordaeron",
 ["party"] = {
 ["Eivinds-Diugh"] = "PRIEST",
 ["Eivind-Naasen"] = "WARRIOR",
 },
-["instanceName"] = "Ruins of Lordaeron",
-["finalKill"] = 1797089607,
-["seenN"] = 165,
-["firstTrash"] = 1797084942,
+["otherXP"] = 0,
+["exits"] = {
+},
+["money"] = 1096,
+["map"] = 2999,
+["lastBoss"] = 1797089607,
 },
 {
 ["deathTimes"] = {
@@ -3846,24 +3846,24 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797091123,
-["m"] = "Spider",
 ["x"] = 40,
-},
-{
-["a"] = 1,
-["t"] = 1797091128,
-},
-{
-["a"] = 1,
-["t"] = 1797091128,
 ["m"] = "Spider",
+},
+{
+["a"] = 1,
+["t"] = 1797091128,
+},
+{
+["a"] = 1,
+["t"] = 1797091128,
 ["x"] = 50,
+["m"] = "Spider",
 },
 {
 ["a"] = 1,
 ["t"] = 1797091134,
-["m"] = "Spider",
 ["x"] = 40,
+["m"] = "Spider",
 },
 {
 ["a"] = 1,
@@ -3872,14 +3872,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797091184,
-["m"] = "Deep Widow",
 ["x"] = 40,
+["m"] = "Deep Widow",
 },
 {
 ["a"] = 1,
 ["t"] = 1797091197,
-["m"] = "Spider",
 ["x"] = 50,
+["m"] = "Spider",
 },
 {
 ["a"] = 1,
@@ -3896,32 +3896,32 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797091257,
-["m"] = "Skeletal Soldier",
 ["x"] = 108,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
 ["t"] = 1797091269,
-["m"] = "Mangled Cadaver",
 ["x"] = 121,
+["m"] = "Mangled Cadaver",
 },
 {
 ["a"] = 1,
 ["t"] = 1797091330,
-["m"] = "Mangled Cadaver",
 ["x"] = 121,
+["m"] = "Mangled Cadaver",
 },
 {
 ["a"] = 1,
 ["t"] = 1797091332,
-["m"] = "Ragged Ghoul",
 ["x"] = 108,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797091343,
-["m"] = "Skeletal Soldier",
 ["x"] = 108,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
@@ -3930,13 +3930,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["name"] = "Eivind",
 ["k"] = "greed",
+["name"] = "Eivind",
 ["n"] = 70,
 },
 {
-["name"] = "Eivind Naasen",
 ["k"] = "greed",
+["name"] = "Eivind Naasen",
 ["n"] = 70,
 },
 },
@@ -3955,14 +3955,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797091667,
-["m"] = "Wailing Banshee",
 ["x"] = 133,
+["m"] = "Wailing Banshee",
 },
 {
 ["a"] = 1,
 ["t"] = 1797091669,
-["m"] = "Ghostly Citizen",
 ["x"] = 24,
+["m"] = "Ghostly Citizen",
 },
 {
 ["a"] = 1,
@@ -3975,50 +3975,50 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797091698,
-["m"] = "Shrieking Banshee",
 ["x"] = 136,
+["m"] = "Shrieking Banshee",
 },
 {
 ["a"] = 1,
 ["t"] = 1797091765,
-["m"] = "Ghoul",
 ["x"] = 50,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797091768,
-["m"] = "Ghoul",
 ["x"] = 50,
+["m"] = "Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797091783,
-["m"] = "Ragged Ghoul",
 ["x"] = 108,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797091864,
-["m"] = "Fallen Berserker",
 ["x"] = 136,
+["m"] = "Fallen Berserker",
 },
 {
 ["a"] = 1,
 ["t"] = 1797091889,
-["m"] = "Fallen Berserker",
 ["x"] = 165,
+["m"] = "Fallen Berserker",
 },
 {
 ["a"] = 1,
 ["t"] = 1797091911,
-["m"] = "Mindless Undead",
 ["x"] = 50,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797091934,
-["m"] = "Mindless Undead",
 ["x"] = 50,
+["m"] = "Mindless Undead",
 },
 {
 ["m"] = "Skeleton",
@@ -4028,8 +4028,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797091950,
-["m"] = "Skeletal Soldier",
 ["x"] = 108,
+["m"] = "Skeletal Soldier",
 },
 {
 ["m"] = "Skeleton",
@@ -4039,8 +4039,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797091966,
-["m"] = "Fallen Necromancer",
 ["x"] = 120,
+["m"] = "Fallen Necromancer",
 },
 {
 ["m"] = "Skeleton",
@@ -4050,128 +4050,128 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797091975,
-["m"] = "Skeleton",
 ["x"] = 20,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092003,
-["m"] = "Flesh Golem",
 ["x"] = 121,
+["m"] = "Flesh Golem",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092104,
-["m"] = "Skeleton",
 ["x"] = 16,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092104,
-["m"] = "Skeleton",
 ["x"] = 20,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092109,
-["m"] = "Skeleton",
 ["x"] = 16,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092112,
-["m"] = "Skeleton",
 ["x"] = 16,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092119,
-["m"] = "Skeleton",
 ["x"] = 16,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092163,
-["m"] = "Skeleton",
 ["x"] = 16,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092167,
-["m"] = "Skeleton",
 ["x"] = 20,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092171,
-["m"] = "Skeleton",
 ["x"] = 16,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092178,
-["m"] = "Skeletal Soldier",
 ["x"] = 108,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092252,
-["m"] = "Skeletal Soldier",
 ["x"] = 108,
+["m"] = "Skeletal Soldier",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092275,
-["m"] = "Mindless Undead",
 ["x"] = 50,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092300,
-["m"] = "Mindless Undead",
 ["x"] = 50,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092305,
-["m"] = "Mindless Undead",
 ["x"] = 50,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092314,
-["m"] = "Mindless Undead",
 ["x"] = 50,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092430,
-["m"] = "Mindless Undead",
 ["x"] = 50,
+["m"] = "Mindless Undead",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092458,
-["m"] = "Plague Ghoul",
 ["x"] = 136,
+["m"] = "Plague Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092471,
-["m"] = "Ragged Ghoul",
 ["x"] = 108,
+["m"] = "Ragged Ghoul",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092552,
-["m"] = "Skeleton",
 ["x"] = 20,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092584,
-["m"] = "Skeletal Mage",
 ["x"] = 183,
+["m"] = "Skeletal Mage",
 },
 {
 ["m"] = "Skeleton",
@@ -4181,26 +4181,26 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797092603,
-["m"] = "Skeleton",
 ["x"] = 16,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092609,
-["m"] = "Fallen Necromancer",
 ["x"] = 120,
+["m"] = "Fallen Necromancer",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092621,
-["m"] = "Skeleton",
 ["x"] = 20,
+["m"] = "Skeleton",
 },
 {
 ["a"] = 1,
 ["t"] = 1797092696,
-["m"] = "Flesh Golem",
 ["x"] = 96,
+["m"] = "Flesh Golem",
 },
 {
 ["a"] = 1,
@@ -4209,13 +4209,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["name"] = "Eivind",
 ["k"] = "need",
+["name"] = "Eivind",
 ["n"] = 57,
 },
 {
-["name"] = "Eivind Naasen",
 ["k"] = "need",
+["name"] = "Eivind Naasen",
 ["n"] = 57,
 },
 },
@@ -4234,22 +4234,22 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["created"] = 1797091110,
 ["deaths"] = 0,
-["firstTrash"] = 1797091110,
+["lastBoss"] = 1797092783,
+["seenN"] = 59,
 ["money"] = 400,
-["id"] = 7,
 ["firstKill"] = 1797091110,
 ["needs"] = {
 {
 ["at"] = 1797092826,
 ["rolls"] = {
 {
-["name"] = "Eivind",
 ["k"] = "need",
+["name"] = "Eivind",
 ["n"] = 57,
 },
 {
-["name"] = "Eivind Naasen",
 ["k"] = "need",
+["name"] = "Eivind Naasen",
 ["n"] = 57,
 },
 },
@@ -4262,22 +4262,22 @@ ForeverDungeonJournalCharacterDB = {
 },
 },
 ["closed"] = true,
-["otherXP"] = 0,
-["instanceName"] = "Ruins of Lordaeron",
-["party"] = {
-["Eivinds-Diugh"] = "PRIEST",
-["Eivind-Naasen"] = "WARRIOR",
-},
-["map"] = 2999,
+["resetAt"] = 1797092979,
 ["exits"] = {
 {
 ["why"] = "stepped",
 ["t"] = 1797092935,
 },
 },
-["resetAt"] = 1797092979,
-["seenN"] = 59,
-["lastBoss"] = 1797092783,
+["map"] = 2999,
+["party"] = {
+["Eivinds-Diugh"] = "PRIEST",
+["Eivind-Naasen"] = "WARRIOR",
+},
+["instanceName"] = "Ruins of Lordaeron",
+["otherXP"] = 0,
+["id"] = 7,
+["firstTrash"] = 1797091110,
 },
 {
 ["deathTimes"] = {
@@ -4296,8 +4296,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797162577,
-["x"] = 134,
 ["m"] = "Bleak Worg",
+["x"] = 134,
 },
 {
 ["a"] = 1,
@@ -4306,38 +4306,38 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797162637,
-["x"] = 132,
 ["m"] = "Shadowfang Whitescalp",
+["x"] = 132,
 },
 {
 ["a"] = 1,
 ["t"] = 1797162651,
-["x"] = 108,
 ["m"] = "Bleak Worg",
+["x"] = 108,
 },
 {
 ["a"] = 1,
 ["t"] = 1797162687,
-["x"] = 108,
 ["m"] = "Shadowfang Whitescalp",
+["x"] = 108,
 },
 {
 ["a"] = 1,
 ["t"] = 1797162701,
-["x"] = 132,
 ["m"] = "Bleak Worg",
+["x"] = 132,
 },
 {
 ["a"] = 1,
 ["t"] = 1797162708,
-["x"] = 108,
 ["m"] = "Shadowfang Whitescalp",
+["x"] = 108,
 },
 {
 ["a"] = 1,
 ["t"] = 1797162714,
-["x"] = 132,
 ["m"] = "Bleak Worg",
+["x"] = 132,
 },
 {
 ["a"] = 1,
@@ -4346,32 +4346,32 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797162777,
-["x"] = 108,
 ["m"] = "Shadowfang Whitescalp",
+["x"] = 108,
 },
 {
 ["a"] = 1,
 ["t"] = 1797162789,
-["x"] = 132,
 ["m"] = "Bleak Worg",
+["x"] = 132,
 },
 {
 ["a"] = 1,
 ["t"] = 1797162822,
-["x"] = 132,
 ["m"] = "Shadowfang Whitescalp",
+["x"] = 132,
 },
 {
 ["a"] = 1,
 ["t"] = 1797162898,
-["x"] = 108,
 ["m"] = "Shadowfang Whitescalp",
+["x"] = 108,
 },
 {
 ["a"] = 1,
 ["t"] = 1797162916,
-["x"] = 108,
 ["m"] = "Bleak Worg",
+["x"] = 108,
 },
 {
 ["a"] = 1,
@@ -4380,8 +4380,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivinds Diugh",
+["k"] = "need",
 ["n"] = 91,
 },
 },
@@ -4400,128 +4400,128 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797162920,
-["x"] = 66,
 ["m"] = "Bleak Worg",
+["x"] = 66,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163003,
-["x"] = 54,
 ["m"] = "Deathstalker Adamant",
+["x"] = 54,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163041,
-["x"] = 54,
 ["m"] = "Slavering Worg",
+["x"] = 54,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163075,
-["x"] = 78,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163085,
-["x"] = 66,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 66,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163103,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163112,
-["x"] = 54,
 ["m"] = "Slavering Worg",
+["x"] = 54,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163181,
-["x"] = 66,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 66,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163183,
-["x"] = 54,
 ["m"] = "Slavering Worg",
+["x"] = 54,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163221,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163226,
-["x"] = 54,
 ["m"] = "Slavering Worg",
+["x"] = 54,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163229,
-["x"] = 78,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163322,
-["x"] = 54,
 ["m"] = "Slavering Worg",
+["x"] = 54,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163342,
-["x"] = 90,
 ["m"] = "Haunted Servitor",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163352,
-["x"] = 78,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163354,
-["x"] = 66,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 66,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163424,
-["x"] = 78,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163438,
-["x"] = 66,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 66,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163451,
-["x"] = 78,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163488,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163495,
-["x"] = 90,
 ["m"] = "Haunted Servitor",
+["x"] = 90,
 },
 {
 ["a"] = 1,
@@ -4538,14 +4538,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797163570,
-["x"] = 90,
 ["m"] = "Haunted Servitor",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163581,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
@@ -4554,13 +4554,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 45,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 45,
 },
 },
@@ -4587,8 +4587,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797163669,
-["x"] = 104,
 ["m"] = "Shadowfang Glutton",
+["x"] = 104,
 },
 {
 ["a"] = 1,
@@ -4609,8 +4609,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797163751,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
@@ -4623,8 +4623,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797163764,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
@@ -4633,26 +4633,26 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797163776,
-["x"] = 90,
 ["m"] = "Shadowfang Glutton",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163823,
-["x"] = 104,
 ["m"] = "Shadowfang Glutton",
+["x"] = 104,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163835,
-["x"] = 90,
 ["m"] = "Haunted Servitor",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163859,
-["x"] = 104,
 ["m"] = "Shadowfang Glutton",
+["x"] = 104,
 },
 {
 ["a"] = 1,
@@ -4661,20 +4661,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797163893,
-["x"] = 90,
 ["m"] = "Haunted Servitor",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163896,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797163929,
-["x"] = 90,
 ["m"] = "Haunted Servitor",
+["x"] = 90,
 },
 {
 ["a"] = 1,
@@ -4687,13 +4687,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 25,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 25,
 },
 },
@@ -4716,86 +4716,86 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797164119,
-["x"] = 78,
 ["m"] = "Shadowfang Wolfguard",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164204,
-["x"] = 90,
 ["m"] = "Shadowfang Darksoul",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164226,
-["x"] = 90,
 ["m"] = "Shadowfang Darksoul",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164243,
-["x"] = 90,
 ["m"] = "Shadowfang Darksoul",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164290,
-["x"] = 90,
 ["m"] = "Shadowfang Darksoul",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164310,
-["x"] = 90,
 ["m"] = "Shadowfang Darksoul",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164339,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164401,
-["x"] = 104,
 ["m"] = "Wailing Guardsman",
+["x"] = 104,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164407,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164410,
-["x"] = 104,
 ["m"] = "Wailing Guardsman",
+["x"] = 104,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164484,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164494,
-["x"] = 104,
 ["m"] = "Wailing Guardsman",
+["x"] = 104,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164530,
-["x"] = 104,
 ["m"] = "Wailing Guardsman",
+["x"] = 104,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164585,
-["x"] = 104,
 ["m"] = "Wailing Guardsman",
+["x"] = 104,
 },
 {
 ["a"] = 1,
@@ -4808,13 +4808,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 81,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 81,
 },
 },
@@ -4833,8 +4833,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797164653,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
@@ -4843,50 +4843,50 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797164726,
-["x"] = 78,
 ["m"] = "Shadowfang Wolfguard",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164887,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164900,
-["x"] = 104,
 ["m"] = "Wailing Guardsman",
+["x"] = 104,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164944,
-["x"] = 104,
 ["m"] = "Wailing Guardsman",
+["x"] = 104,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164956,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797164969,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797165048,
-["x"] = 104,
 ["m"] = "Vile Bat",
+["x"] = 104,
 },
 {
 ["a"] = 1,
 ["t"] = 1797165072,
-["x"] = 118,
 ["m"] = "Blood Seeker",
+["x"] = 118,
 },
 {
 ["a"] = 1,
@@ -4895,8 +4895,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivinds Diugh",
+["k"] = "need",
 ["n"] = 41,
 },
 },
@@ -4915,50 +4915,50 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797165207,
-["x"] = 118,
 ["m"] = "Tormented Officer",
+["x"] = 118,
 },
 {
 ["a"] = 1,
 ["t"] = 1797165224,
-["x"] = 124,
 ["m"] = "Tormented Officer",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797165250,
-["x"] = 124,
 ["m"] = "Tormented Officer",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797165392,
-["x"] = 124,
 ["m"] = "Tormented Officer",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797165405,
-["x"] = 118,
 ["m"] = "Tormented Officer",
+["x"] = 118,
 },
 {
 ["a"] = 1,
 ["t"] = 1797165411,
-["x"] = 118,
 ["m"] = "Tormented Officer",
+["x"] = 118,
 },
 {
 ["a"] = 1,
 ["t"] = 1797165508,
-["x"] = 124,
 ["m"] = "Shadowfang Ragetooth",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797165519,
-["x"] = 118,
 ["m"] = "Shadowfang Ragetooth",
+["x"] = 118,
 },
 {
 ["a"] = 1,
@@ -4967,38 +4967,38 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797165568,
-["x"] = 118,
 ["m"] = "Shadowfang Ragetooth",
+["x"] = 118,
 },
 {
 ["a"] = 1,
 ["t"] = 1797165592,
-["x"] = 130,
 ["m"] = "Son of Arugal",
+["x"] = 130,
 },
 {
 ["a"] = 1,
 ["t"] = 1797165687,
-["x"] = 118,
 ["m"] = "Shadowfang Ragetooth",
+["x"] = 118,
 },
 {
 ["a"] = 1,
 ["t"] = 1797165707,
-["x"] = 130,
 ["m"] = "Lupine Horror",
+["x"] = 130,
 },
 {
 ["a"] = 1,
 ["t"] = 1797166199,
-["x"] = 54,
 ["m"] = "Slavering Worg",
+["x"] = 54,
 },
 {
 ["a"] = 1,
 ["t"] = 1797166212,
-["x"] = 78,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 78,
 },
 {
 ["a"] = 1,
@@ -5007,8 +5007,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797166495,
-["m"] = "Lupine Horror",
 ["x"] = 130,
+["m"] = "Lupine Horror",
 },
 {
 ["a"] = 1,
@@ -5017,44 +5017,44 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797166541,
-["m"] = "Shadowfang Ragetooth",
 ["x"] = 118,
+["m"] = "Shadowfang Ragetooth",
 },
 {
 ["a"] = 1,
 ["t"] = 1797166696,
-["m"] = "Son of Arugal",
 ["x"] = 130,
+["m"] = "Son of Arugal",
 },
 {
 ["a"] = 1,
 ["t"] = 1797166743,
-["m"] = "Lupine Horror",
 ["x"] = 130,
+["m"] = "Lupine Horror",
 },
 {
 ["a"] = 1,
 ["t"] = 1797166773,
-["m"] = "Lupine Horror",
 ["x"] = 124,
+["m"] = "Lupine Horror",
 },
 {
 ["a"] = 1,
 ["t"] = 1797166995,
-["m"] = "Shadowfang Ragetooth",
 ["x"] = 124,
+["m"] = "Shadowfang Ragetooth",
 },
 {
 ["a"] = 1,
 ["t"] = 1797167070,
-["m"] = "Lupine Horror",
 ["x"] = 124,
+["m"] = "Lupine Horror",
 },
 {
 ["a"] = 1,
 ["t"] = 1797167180,
-["m"] = "Son of Arugal",
 ["x"] = 124,
+["m"] = "Son of Arugal",
 },
 {
 ["a"] = 1,
@@ -5063,20 +5063,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797167235,
-["m"] = "Lupine Horror",
 ["x"] = 124,
+["m"] = "Lupine Horror",
 },
 {
 ["a"] = 1,
 ["t"] = 1797167356,
-["m"] = "Son of Arugal",
 ["x"] = 130,
+["m"] = "Son of Arugal",
 },
 {
 ["a"] = 1,
 ["t"] = 1797167398,
-["m"] = "Shadowfang Ragetooth",
 ["x"] = 124,
+["m"] = "Shadowfang Ragetooth",
 },
 {
 ["a"] = 1,
@@ -5085,13 +5085,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["name"] = "Eivind",
 ["k"] = "need",
+["name"] = "Eivind",
 ["n"] = 15,
 },
 {
-["name"] = "Eivind Naasen",
 ["k"] = "need",
+["name"] = "Eivind Naasen",
 ["n"] = 15,
 },
 },
@@ -5138,14 +5138,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797167745,
-["m"] = "Shadowfang Ragetooth",
 ["x"] = 124,
+["m"] = "Shadowfang Ragetooth",
 },
 {
 ["a"] = 1,
 ["t"] = 1797167880,
-["m"] = "Son of Arugal",
 ["x"] = 124,
+["m"] = "Son of Arugal",
 },
 {
 ["a"] = 1,
@@ -5154,20 +5154,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797168010,
-["m"] = "Slavering Worg",
 ["x"] = 54,
+["m"] = "Slavering Worg",
 },
 {
 ["a"] = 1,
 ["t"] = 1797168026,
-["m"] = "Bleak Worg",
 ["x"] = 66,
+["m"] = "Bleak Worg",
 },
 {
 ["a"] = 1,
 ["t"] = 1797168050,
-["m"] = "Lupine Horror",
 ["x"] = 124,
+["m"] = "Lupine Horror",
 },
 {
 ["a"] = 1,
@@ -5176,8 +5176,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797169118,
-["m"] = "Bleak Worg",
 ["x"] = 54,
+["m"] = "Bleak Worg",
 },
 {
 ["a"] = 1,
@@ -5186,13 +5186,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["name"] = "Eivind",
 ["k"] = "greed",
+["name"] = "Eivind",
 ["n"] = 38,
 },
 {
-["name"] = "Eivind Naasen",
 ["k"] = "greed",
+["name"] = "Eivind Naasen",
 ["n"] = 38,
 },
 },
@@ -5211,32 +5211,32 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797169190,
-["m"] = "Slavering Worg",
 ["x"] = 54,
+["m"] = "Slavering Worg",
 },
 {
 ["a"] = 1,
 ["t"] = 1797169214,
-["m"] = "Bleak Worg",
 ["x"] = 66,
+["m"] = "Bleak Worg",
 },
 {
 ["a"] = 1,
 ["t"] = 1797169452,
-["m"] = "Son of Arugal",
 ["x"] = 130,
+["m"] = "Son of Arugal",
 },
 {
 ["a"] = 1,
 ["t"] = 1797169507,
-["m"] = "Son of Arugal",
 ["x"] = 130,
+["m"] = "Son of Arugal",
 },
 {
 ["a"] = 1,
 ["t"] = 1797169571,
-["m"] = "Son of Arugal",
 ["x"] = 130,
+["m"] = "Son of Arugal",
 },
 {
 ["a"] = 1,
@@ -5245,82 +5245,81 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797170190,
-["m"] = "Shadowfang Whitescalp",
 ["x"] = 66,
+["m"] = "Shadowfang Whitescalp",
 },
 {
 ["a"] = 1,
 ["t"] = 1797170199,
-["m"] = "Bleak Worg",
 ["x"] = 54,
+["m"] = "Bleak Worg",
 },
 {
 ["a"] = 1,
 ["t"] = 1797170220,
-["m"] = "Shadowfang Whitescalp",
 ["x"] = 54,
+["m"] = "Shadowfang Whitescalp",
 },
 {
 ["a"] = 1,
 ["t"] = 1797170225,
-["m"] = "Bleak Worg",
 ["x"] = 66,
+["m"] = "Bleak Worg",
 },
 {
 ["a"] = 1,
 ["t"] = 1797170266,
-["m"] = "Bleak Worg",
 ["x"] = 54,
+["m"] = "Bleak Worg",
 },
 {
 ["a"] = 1,
 ["t"] = 1797170291,
-["m"] = "Shadowfang Whitescalp",
 ["x"] = 66,
+["m"] = "Shadowfang Whitescalp",
 },
 {
 ["a"] = 1,
 ["t"] = 1797170294,
-["m"] = "Bleak Worg",
 ["x"] = 54,
+["m"] = "Bleak Worg",
 },
 {
 ["a"] = 1,
 ["t"] = 1797170311,
-["m"] = "Shadowfang Whitescalp",
 ["x"] = 66,
+["m"] = "Shadowfang Whitescalp",
 },
 {
 ["a"] = 1,
 ["t"] = 1797170366,
-["m"] = "Slavering Worg",
 ["x"] = 54,
+["m"] = "Slavering Worg",
 },
 {
 ["a"] = 1,
 ["t"] = 1797170414,
-["m"] = "Haunted Servitor",
 ["x"] = 90,
+["m"] = "Haunted Servitor",
 },
 },
-["seenN"] = 141,
 ["created"] = 1797162570,
 ["deaths"] = 1,
+["firstTrash"] = 1797162570,
 ["money"] = 2681,
-["lastBoss"] = 1797169157,
-["id"] = 8,
+["otherXP"] = 383,
 ["needs"] = {
 {
 ["at"] = 1797163644,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 45,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 45,
 },
 },
@@ -5335,13 +5334,13 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1797164045,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 25,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 25,
 },
 },
@@ -5356,13 +5355,13 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1797164664,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 81,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 81,
 },
 },
@@ -5377,13 +5376,13 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1797166216,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 58,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 58,
 },
 },
@@ -5398,13 +5397,13 @@ ForeverDungeonJournalCharacterDB = {
 ["at"] = 1797167554,
 ["rolls"] = {
 {
-["name"] = "Eivind",
 ["k"] = "need",
+["name"] = "Eivind",
 ["n"] = 15,
 },
 {
-["name"] = "Eivind Naasen",
 ["k"] = "need",
+["name"] = "Eivind Naasen",
 ["n"] = 15,
 },
 },
@@ -5417,6 +5416,12 @@ ForeverDungeonJournalCharacterDB = {
 },
 },
 ["closed"] = true,
+["firstKill"] = 1797162570,
+["instanceName"] = "Shadowfang Keep",
+["party"] = {
+["Eivinds-Diugh"] = "PRIEST",
+["Eivind-Naasen"] = "WARRIOR",
+},
 ["map"] = 33,
 ["exits"] = {
 {
@@ -5439,14 +5444,9 @@ ForeverDungeonJournalCharacterDB = {
 ["t"] = 1797171348,
 },
 },
-["otherXP"] = 383,
-["party"] = {
-["Eivinds-Diugh"] = "PRIEST",
-["Eivind-Naasen"] = "WARRIOR",
-},
-["instanceName"] = "Shadowfang Keep",
-["firstKill"] = 1797162570,
-["firstTrash"] = 1797162570,
+["id"] = 8,
+["seenN"] = 141,
+["lastBoss"] = 1797169157,
 },
 {
 ["deathTimes"] = {
@@ -5462,38 +5462,38 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797192109,
-["x"] = 132,
 ["m"] = "Bleak Worg",
+["x"] = 132,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192115,
-["x"] = 132,
 ["m"] = "Shadowfang Whitescalp",
+["x"] = 132,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192145,
-["x"] = 108,
 ["m"] = "Shadowfang Whitescalp",
+["x"] = 108,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192164,
-["x"] = 108,
 ["m"] = "Bleak Worg",
+["x"] = 108,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192172,
-["x"] = 132,
 ["m"] = "Shadowfang Whitescalp",
+["x"] = 132,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192181,
-["x"] = 132,
 ["m"] = "Bleak Worg",
+["x"] = 132,
 },
 {
 ["a"] = 1,
@@ -5502,38 +5502,38 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797192224,
-["x"] = 132,
 ["m"] = "Shadowfang Whitescalp",
+["x"] = 132,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192227,
-["x"] = 108,
 ["m"] = "Bleak Worg",
+["x"] = 108,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192262,
-["x"] = 108,
 ["m"] = "Shadowfang Whitescalp",
+["x"] = 108,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192278,
-["x"] = 132,
 ["m"] = "Shadowfang Whitescalp",
+["x"] = 132,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192289,
-["x"] = 132,
 ["m"] = "Bleak Worg",
+["x"] = 132,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192348,
-["x"] = 108,
 ["m"] = "Bleak Worg",
+["x"] = 108,
 },
 {
 ["a"] = 1,
@@ -5542,8 +5542,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivinds Diugh",
+["k"] = "need",
 ["n"] = 32,
 },
 },
@@ -5562,38 +5562,38 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797192377,
-["x"] = 94,
 ["m"] = "Shadowfang Whitescalp",
+["x"] = 94,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192380,
-["x"] = 54,
 ["m"] = "Bleak Worg",
+["x"] = 54,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192507,
-["x"] = 78,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192524,
-["x"] = 78,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192534,
-["x"] = 54,
 ["m"] = "Slavering Worg",
+["x"] = 54,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192535,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
@@ -5610,8 +5610,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797192592,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
@@ -5620,14 +5620,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797192604,
-["x"] = 66,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 66,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192619,
-["x"] = 54,
 ["m"] = "Slavering Worg",
+["x"] = 54,
 },
 {
 ["a"] = 1,
@@ -5636,14 +5636,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797192627,
-["x"] = 66,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 66,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192629,
-["x"] = 54,
 ["m"] = "Slavering Worg",
+["x"] = 54,
 },
 {
 ["a"] = 1,
@@ -5652,14 +5652,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797192642,
-["x"] = 90,
 ["m"] = "Haunted Servitor",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192646,
-["x"] = 78,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 78,
 },
 {
 ["a"] = 1,
@@ -5680,26 +5680,26 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797192714,
-["x"] = 66,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 66,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192724,
-["x"] = 78,
 ["m"] = "Shadowfang Moonwalker",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192754,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192761,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
@@ -5712,14 +5712,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797192809,
-["x"] = 90,
 ["m"] = "Haunted Servitor",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192816,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
@@ -5732,8 +5732,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivinds Diugh",
+["k"] = "need",
 ["n"] = 17,
 },
 },
@@ -5752,26 +5752,26 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797192939,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192955,
-["x"] = 90,
 ["m"] = "Shadowfang Glutton",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192974,
-["x"] = 90,
 ["m"] = "Shadowfang Glutton",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797192976,
-["x"] = 90,
 ["m"] = "Haunted Servitor",
+["x"] = 90,
 },
 {
 ["a"] = 1,
@@ -5788,38 +5788,38 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797193027,
-["x"] = 104,
 ["m"] = "Shadowfang Glutton",
+["x"] = 104,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193038,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193065,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193076,
-["x"] = 78,
 ["m"] = "Haunted Servitor",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193102,
-["x"] = 90,
 ["m"] = "Haunted Servitor",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193125,
-["x"] = 104,
 ["m"] = "Shadowfang Glutton",
+["x"] = 104,
 },
 {
 ["a"] = 1,
@@ -5840,8 +5840,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivinds Diugh",
+["k"] = "need",
 ["n"] = 27,
 },
 },
@@ -5860,26 +5860,26 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797193236,
-["x"] = 78,
 ["m"] = "Shadowfang Darksoul",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193264,
-["x"] = 90,
 ["m"] = "Shadowfang Darksoul",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193282,
-["x"] = 90,
 ["m"] = "Shadowfang Darksoul",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193302,
-["x"] = 78,
 ["m"] = "Shadowfang Darksoul",
+["x"] = 78,
 },
 {
 ["a"] = 1,
@@ -5888,62 +5888,62 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797193325,
-["x"] = 78,
 ["m"] = "Shadowfang Wolfguard",
+["x"] = 78,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193346,
-["x"] = 90,
 ["m"] = "Shadowfang Darksoul",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193404,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193420,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193427,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193440,
-["x"] = 90,
 ["m"] = "Haunted Servitor",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193478,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193483,
-["x"] = 90,
 ["m"] = "Haunted Servitor",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193510,
-["x"] = 104,
 ["m"] = "Wailing Guardsman",
+["x"] = 104,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193551,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
@@ -5952,13 +5952,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "greed",
 ["name"] = "Eivind",
+["k"] = "greed",
 ["n"] = 55,
 },
 {
-["k"] = "greed",
 ["name"] = "Eivind Naasen",
+["k"] = "greed",
 ["n"] = 55,
 },
 },
@@ -5981,50 +5981,50 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797193627,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193669,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193702,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193721,
-["x"] = 104,
 ["m"] = "Wailing Guardsman",
+["x"] = 104,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193729,
-["x"] = 90,
 ["m"] = "Wailing Guardsman",
+["x"] = 90,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193765,
-["x"] = 104,
 ["m"] = "Wailing Guardsman",
+["x"] = 104,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193841,
-["x"] = 118,
 ["m"] = "Blood Seeker",
+["x"] = 118,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193849,
-["x"] = 104,
 ["m"] = "Vile Bat",
+["x"] = 104,
 },
 {
 ["a"] = 1,
@@ -6033,13 +6033,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "greed",
 ["name"] = "Eivind",
+["k"] = "greed",
 ["n"] = 48,
 },
 {
-["k"] = "greed",
 ["name"] = "Eivind Naasen",
+["k"] = "greed",
 ["n"] = 48,
 },
 },
@@ -6058,86 +6058,86 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797193934,
-["x"] = 124,
 ["m"] = "Tormented Officer",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193951,
-["x"] = 124,
 ["m"] = "Tormented Officer",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193970,
-["x"] = 118,
 ["m"] = "Tormented Officer",
+["x"] = 118,
 },
 {
 ["a"] = 1,
 ["t"] = 1797193996,
-["x"] = 124,
 ["m"] = "Tormented Officer",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194017,
-["x"] = 124,
 ["m"] = "Tormented Officer",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194027,
-["x"] = 118,
 ["m"] = "Tormented Officer",
+["x"] = 118,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194090,
-["x"] = 124,
 ["m"] = "Shadowfang Ragetooth",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194113,
-["x"] = 124,
 ["m"] = "Shadowfang Ragetooth",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194159,
-["x"] = 130,
 ["m"] = "Son of Arugal",
+["x"] = 130,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194177,
-["x"] = 118,
 ["m"] = "Shadowfang Ragetooth",
+["x"] = 118,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194240,
-["x"] = 118,
 ["m"] = "Shadowfang Ragetooth",
+["x"] = 118,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194265,
-["x"] = 124,
 ["m"] = "Lupine Horror",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194296,
-["x"] = 124,
 ["m"] = "Shadowfang Ragetooth",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194302,
-["x"] = 124,
 ["m"] = "Lupine Horror",
+["x"] = 124,
 },
 {
 ["a"] = 1,
@@ -6146,20 +6146,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797194395,
-["x"] = 124,
 ["m"] = "Son of Arugal",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194430,
-["x"] = 124,
 ["m"] = "Lupine Horror",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194450,
-["x"] = 130,
 ["m"] = "Lupine Horror",
+["x"] = 130,
 },
 {
 ["a"] = 1,
@@ -6168,38 +6168,38 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797194547,
-["x"] = 130,
 ["m"] = "Son of Arugal",
+["x"] = 130,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194584,
-["x"] = 118,
 ["m"] = "Shadowfang Ragetooth",
+["x"] = 118,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194594,
-["x"] = 130,
 ["m"] = "Lupine Horror",
+["x"] = 130,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194627,
-["x"] = 130,
 ["m"] = "Lupine Horror",
+["x"] = 130,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194703,
-["x"] = 130,
 ["m"] = "Son of Arugal",
+["x"] = 130,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194715,
-["x"] = 118,
 ["m"] = "Shadowfang Ragetooth",
+["x"] = 118,
 },
 {
 ["a"] = 1,
@@ -6208,13 +6208,13 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "greed",
 ["name"] = "Eivind",
+["k"] = "greed",
 ["n"] = 77,
 },
 {
-["k"] = "greed",
 ["name"] = "Eivind Naasen",
+["k"] = "greed",
 ["n"] = 77,
 },
 },
@@ -6261,14 +6261,14 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797194928,
-["x"] = 118,
 ["m"] = "Shadowfang Ragetooth",
+["x"] = 118,
 },
 {
 ["a"] = 1,
 ["t"] = 1797194975,
-["x"] = 124,
 ["m"] = "Son of Arugal",
+["x"] = 124,
 },
 {
 ["a"] = 1,
@@ -6277,20 +6277,20 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797195021,
-["x"] = 54,
 ["m"] = "Bleak Worg",
+["x"] = 54,
 },
 {
 ["a"] = 1,
 ["t"] = 1797195028,
-["x"] = 54,
 ["m"] = "Slavering Worg",
+["x"] = 54,
 },
 {
 ["a"] = 1,
 ["t"] = 1797195054,
-["x"] = 124,
 ["m"] = "Lupine Horror",
+["x"] = 124,
 },
 {
 ["a"] = 1,
@@ -6299,8 +6299,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivinds Diugh",
+["k"] = "need",
 ["n"] = 23,
 },
 },
@@ -6319,32 +6319,32 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["a"] = 1,
 ["t"] = 1797195138,
-["x"] = 54,
 ["m"] = "Slavering Worg",
+["x"] = 54,
 },
 {
 ["a"] = 1,
 ["t"] = 1797195144,
-["x"] = 54,
 ["m"] = "Bleak Worg",
+["x"] = 54,
 },
 {
 ["a"] = 1,
 ["t"] = 1797195257,
-["x"] = 124,
 ["m"] = "Son of Arugal",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797195291,
-["x"] = 124,
 ["m"] = "Son of Arugal",
+["x"] = 124,
 },
 {
 ["a"] = 1,
 ["t"] = 1797195332,
-["x"] = 124,
 ["m"] = "Son of Arugal",
+["x"] = 124,
 },
 {
 ["a"] = 1,
@@ -6353,8 +6353,8 @@ ForeverDungeonJournalCharacterDB = {
 {
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivinds Diugh",
+["k"] = "need",
 ["n"] = 71,
 },
 },
@@ -6372,26 +6372,25 @@ ForeverDungeonJournalCharacterDB = {
 ["f"] = 1,
 },
 },
-["seenN"] = 122,
-["lastBoss"] = 1797195999,
+["firstTrash"] = 1797192104,
 ["created"] = 1797192104,
 ["deaths"] = 0,
-["finalKill"] = 1797195999,
-["money"] = 2253,
+["instanceName"] = "Shadowfang Keep",
 ["id"] = 9,
+["money"] = 2253,
 ["firstKill"] = 1797192104,
 ["needs"] = {
 {
 ["at"] = 1797194476,
 ["rolls"] = {
 {
-["k"] = "need",
 ["name"] = "Eivind",
+["k"] = "need",
 ["n"] = 63,
 },
 {
-["k"] = "need",
 ["name"] = "Eivind Naasen",
+["k"] = "need",
 ["n"] = 63,
 },
 },
@@ -6405,16 +6404,17 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["closed"] = true,
 ["completed"] = true,
-["map"] = 33,
+["otherXP"] = 0,
 ["party"] = {
 ["Eivinds-Diugh"] = "PRIEST",
 ["Eivind-Naasen"] = "WARRIOR",
 },
-["otherXP"] = 0,
+["map"] = 33,
 ["exits"] = {
 },
-["instanceName"] = "Shadowfang Keep",
-["firstTrash"] = 1797192104,
+["finalKill"] = 1797195999,
+["seenN"] = 122,
+["lastBoss"] = 1797195999,
 },
 },
 },
@@ -6424,53 +6424,47 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["favouriteItems"] = {
 },
-["lastBossKilled"] = {
-["Shadowfang Keep"] = true,
+["lootFilter"] = {
+["enabled"] = false,
+["classOnly"] = false,
+["weaponTypes"] = {
+},
+["schools"] = {
+},
+["matchAll"] = true,
+["resists"] = {
+},
+["recipes"] = false,
+["stats"] = {
+},
+["armorTypes"] = {
+},
 },
 ["realLastCount"] = 0,
-["rpgQuests"] = {
-[166] = true,
-[2040] = true,
-[96394] = true,
-[167] = true,
-[373] = true,
-[95195] = true,
-[214] = true,
-[2922] = true,
-[2928] = true,
-[391] = true,
-[96393] = true,
-[96395] = true,
-[95250] = true,
-[98815] = true,
-[1275] = true,
-[96403] = true,
-[98423] = true,
-[168] = true,
-[92415] = true,
-[377] = true,
+["rpgTrash"] = {
+["The Stockade"] = {
+["seen"] = {
+["Creature-0-57646-34-13948495-1706-78B94FEF1A"] = true,
+},
+["n"] = 1,
+},
 },
 ["trackerSlots"] = {
 },
-["flightPointsVersion"] = 2,
+["flightPoints"] = {
+["darkshire, duskwood"] = true,
+["refuge pointe, arathi"] = true,
+["ironforge, dun morogh"] = true,
+["sentinel hill, westfall"] = true,
+["menethil harbor, wetlands"] = true,
+["auberdine, darkshore"] = true,
+["southshore, hillsbrad"] = true,
+["stormwind, elwynn"] = true,
+["thelsamar, loch modan"] = true,
+},
 ["arrowDone"] = {
 },
-["journalMode"] = "gamer",
-["rpgOwner"] = {
-["class"] = "WARRIOR",
-["race"] = "Dwarf",
-["faction"] = "Alliance",
-},
-["runTracker"] = {
-["dismissedRun"] = 9,
-["point"] = {
-"RIGHT",
-"RIGHT",
--173.5369415283203,
-124.2725448608398,
-},
-["dismissedUntilEnter"] = true,
-},
+["flightPointsVersion"] = 2,
 ["rpgBosses"] = {
 ["The Deadmines"] = {
 [647] = true,
@@ -6487,10 +6481,19 @@ ForeverDungeonJournalCharacterDB = {
 [643] = true,
 [644] = true,
 ["sneed's shredder"] = true,
-[645] = true,
+[639] = true,
 [646] = true,
 [3586] = true,
-[639] = true,
+[645] = true,
+},
+["Hall of Thanes"] = {
+["faldrim anvilmar"] = true,
+[261306] = true,
+["plunder"] = true,
+[261319] = true,
+["durgen dirgehammer"] = true,
+[261311] = true,
+["magmatus"] = true,
 },
 ["Ruins of Lordaeron"] = {
 [250657] = true,
@@ -6522,55 +6525,53 @@ ForeverDungeonJournalCharacterDB = {
 ["razorclaw the butcher"] = true,
 ["wolf master nandos"] = true,
 ["arugal's voidwalker"] = true,
-[4275] = true,
-[3886] = true,
 ["commander springvale"] = true,
+[3886] = true,
+[4275] = true,
 },
-["Hall of Thanes"] = {
-["faldrim anvilmar"] = true,
-[261306] = true,
-["plunder"] = true,
-[261319] = true,
-["durgen dirgehammer"] = true,
-[261311] = true,
-["magmatus"] = true,
 },
+["runTracker"] = {
+["dismissedRun"] = 9,
+["point"] = {
+"RIGHT",
+"RIGHT",
+-173.5369415283203,
+124.2725448608398,
+},
+["dismissedUntilEnter"] = true,
+},
+["rpgOwner"] = {
+["class"] = "WARRIOR",
+["race"] = "Dwarf",
+["faction"] = "Alliance",
 },
 ["hiddenDungeons"] = {
 },
-["flightPoints"] = {
-["darkshire, duskwood"] = true,
-["refuge pointe, arathi"] = true,
-["ironforge, dun morogh"] = true,
-["sentinel hill, westfall"] = true,
-["menethil harbor, wetlands"] = true,
-["auberdine, darkshore"] = true,
-["southshore, hillsbrad"] = true,
-["stormwind, elwynn"] = true,
-["thelsamar, loch modan"] = true,
+["journalMode"] = "gamer",
+["lastBossKilled"] = {
+["Shadowfang Keep"] = true,
 },
-["rpgTrash"] = {
-["The Stockade"] = {
-["seen"] = {
-["Creature-0-57646-34-13948495-1706-78B94FEF1A"] = true,
-},
-["n"] = 1,
-},
-},
-["lootFilter"] = {
-["enabled"] = false,
-["classOnly"] = false,
-["weaponTypes"] = {
-},
-["schools"] = {
-},
-["matchAll"] = true,
-["resists"] = {
-},
-["armorTypes"] = {
-},
-["stats"] = {
-},
-["recipes"] = false,
+["rpgQuests"] = {
+[166] = true,
+[2040] = true,
+[96394] = true,
+[167] = true,
+[373] = true,
+[95195] = true,
+[214] = true,
+[2922] = true,
+[2928] = true,
+[95647] = true,
+[391] = true,
+[96393] = true,
+[96395] = true,
+[95250] = true,
+[377] = true,
+[92415] = true,
+[96403] = true,
+[168] = true,
+[98423] = true,
+[1275] = true,
+[98815] = true,
 },
 }

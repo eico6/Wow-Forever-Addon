@@ -1,0 +1,10 @@
+
+SpokenReadablesCharacter = {
+["found"] = {
+[337] = true,
+[340] = true,
+},
+["read"] = {
+},
+}
+SpokenBooksCharacter = nil

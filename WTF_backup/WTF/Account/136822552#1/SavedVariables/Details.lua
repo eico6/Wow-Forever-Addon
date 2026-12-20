@@ -35,11 +35,7 @@ _detalhes_global = {
 ["boss_wipe_min_time"] = 20,
 ["plater"] = {
 ["realtime_dps_enabled"] = false,
-["damage_taken_anchor"] = {
-["y"] = 0,
-["x"] = 0,
-["side"] = 7,
-},
+["realtime_dps_size"] = 12,
 ["realtime_dps_player_shadow"] = true,
 ["damage_taken_enabled"] = false,
 ["realtime_dps_player_size"] = 12,
@@ -55,8 +51,12 @@ _detalhes_global = {
 ["x"] = 0,
 ["side"] = 7,
 },
-["realtime_dps_size"] = 12,
 ["damage_taken_shadow"] = true,
+["damage_taken_anchor"] = {
+["y"] = 0,
+["x"] = 0,
+["side"] = 7,
+},
 ["damage_taken_color"] = {
 1,
 1,
@@ -235,7 +235,7 @@ _detalhes_global = {
 ["always_use_profile_name"] = "EKTA",
 ["slashk_dnd"] = false,
 ["immersion_unit_special_icons"] = true,
-["combat_id_global"] = 2853,
+["combat_id_global"] = 3688,
 ["displays_by_spec"] = {
 },
 ["recent_players"] = {
@@ -270,56 +270,67 @@ _detalhes_global = {
 ["details_auras"] = {
 },
 ["__char_profiles"] = {
-["Big-CAMWOW EU5 Realm 2 PvP"] = "Big-CAMWOW EU5 Realm 2 PvP",
+["Amouren-"] = "EKTA",
 ["Eivind-CAMWOW EU5 Realm 2 PvP"] = "Uteligger-CAMWOW EU5 Realm 1 PvE",
 ["Mr-CAMWOW EU5 Realm 1 PvE"] = "Mr-CAMWOW EU5 Realm 1 PvE",
 ["Oldmen-CAMWOW EU5 Realm 1 PvE"] = "EKTA",
 ["Micheel-"] = "EKTA",
 ["Giga-"] = "EKTA",
 ["Oldmen-"] = "EKTA",
-["Uteligger-CAMWOW EU4 Realm 10 RP"] = "Uteligger-CAMWOW EU5 Realm 1 PvE",
-["Baby-"] = "EKTA",
+["Big-CAMWOW EU5 Realm 2 PvP"] = "Big-CAMWOW EU5 Realm 2 PvP",
 ["Badboy-"] = "EKTA",
-["Eivind-"] = "EKTA",
+["Baby-"] = "EKTA",
 ["Uteligger-CAMWOW EU5 Realm 1 PvE"] = "Uteligger-CAMWOW EU5 Realm 1 PvE",
+["Eivind-"] = "EKTA",
+["Vestlands-"] = "EKTA",
 ["Fabiano-CAMWOW EU5 Realm 1 PvE"] = "EKTA",
 ["Badboy-CAMWOW EU5 Realm 1 PvE"] = "EKTA",
 ["Robbery-"] = "EKTA",
 ["Aox-"] = "EKTA",
 ["Odd-"] = "EKTA",
-["Amouren-"] = "EKTA",
+["Uteligger-CAMWOW EU4 Realm 10 RP"] = "Uteligger-CAMWOW EU5 Realm 1 PvE",
 ["Eivind-CAMWOW EU5 Realm 1 PvE"] = "EKTA",
 ["Storm-"] = "EKTA",
 },
 ["report_where"] = "SAY",
-["latest_spell_pool_access"] = 1797498237,
+["latest_spell_pool_access"] = 1797677576,
 ["spell_pool"] = {
 },
 ["arena_debug"] = false,
 ["breakdown_midnight"] = {
 ["players"] = {
-["height"] = 296,
-["width"] = 200,
+["height"] = 360.0000305175781,
+["width"] = 199.9999847412109,
 },
 ["segments"] = {
-["height"] = 228,
-["width"] = 200,
+["height"] = 233.0000152587891,
+["width"] = 199.9999847412109,
 },
 ["compare"] = {
-["height"] = 200,
-["width"] = 231,
+["height"] = 270.0000610351563,
+["width"] = 239.9999694824219,
 },
 ["headers_shown"] = {
 },
 ["headers_width"] = {
+{
+},
+{
+},
+{
+},
+[5] = {
+},
+[6] = {
+},
 },
 ["spells"] = {
-["height"] = 400,
-["width"] = 464,
+["height"] = 366.0000305175781,
+["width"] = 646.0001220703125,
 },
 ["targets"] = {
-["height"] = 170,
-["width"] = 300,
+["height"] = 233.0000152587891,
+["width"] = 618,
 },
 ["spelldetails"] = {
 ["height"] = 261,
@@ -328,40 +339,13 @@ _detalhes_global = {
 },
 ["shield_spellid_cache"] = {
 },
-["latest_encounter_spell_pool_access"] = 1797498237,
+["latest_encounter_spell_pool_access"] = 1797677576,
 ["merge_pet_abilities"] = false,
 ["auto_open_news_window"] = true,
 ["switch_post_apoc"] = true,
 ["got_first_run"] = true,
 ["show_totalhitdamage_on_overkill"] = false,
-["switchSaved"] = {
-["slots"] = 6,
-["table"] = {
-{
-["atributo"] = 1,
-["sub_atributo"] = 1,
-},
-{
-["atributo"] = 2,
-["sub_atributo"] = 1,
-},
-{
-["atributo"] = 4,
-["sub_atributo"] = 3,
-},
-{
-["atributo"] = 4,
-["sub_atributo"] = 4,
-},
-{
-["atributo"] = 1,
-["sub_atributo"] = 3,
-},
-{
-["atributo"] = 2,
-["sub_atributo"] = 3,
-},
-},
+["item_level_pool"] = {
 },
 ["third_party"] = {
 ["openraid_notecache"] = {
@@ -406,13 +390,34 @@ _detalhes_global = {
 ["scale"] = 1,
 ["font_size"] = 10,
 },
-["data_wipes_exp"] = {
-["9"] = false,
-["14"] = false,
-["13"] = false,
-["12"] = false,
-["11"] = false,
-["10"] = false,
+["switchSaved"] = {
+["slots"] = 6,
+["table"] = {
+{
+["atributo"] = 1,
+["sub_atributo"] = 1,
+},
+{
+["atributo"] = 2,
+["sub_atributo"] = 1,
+},
+{
+["atributo"] = 4,
+["sub_atributo"] = 3,
+},
+{
+["atributo"] = 4,
+["sub_atributo"] = 4,
+},
+{
+["atributo"] = 1,
+["sub_atributo"] = 3,
+},
+{
+["atributo"] = 2,
+["sub_atributo"] = 3,
+},
+},
 },
 ["__profiles"] = {
 ["EKTA"] = {
@@ -830,9 +835,9 @@ _detalhes_global = {
 ["__pos"] = {
 ["normal"] = {
 ["y"] = -401.6211547851563,
-["x"] = 689.2958984375,
+["x"] = 689.296142578125,
 ["w"] = 310.0000610351563,
-["h"] = 158.0000915527344,
+["h"] = 158.0001068115234,
 },
 ["solo"] = {
 ["y"] = 2,
@@ -1377,8 +1382,8 @@ false,
 },
 ["rounded_corner_enabled"] = false,
 ["libwindow"] = {
-["y"] = 101.1969757080078,
-["x"] = -190.0474853515625,
+["y"] = 101.1969528198242,
+["x"] = -190.04736328125,
 ["point"] = "BOTTOMRIGHT",
 ["scale"] = 1,
 },
@@ -1435,9 +1440,9 @@ false,
 ["posicao"] = {
 ["normal"] = {
 ["y"] = -401.6211547851563,
-["x"] = 689.2958984375,
+["x"] = 689.296142578125,
 ["w"] = 310.0000610351563,
-["h"] = 158.0000915527344,
+["h"] = 158.0001068115234,
 },
 ["solo"] = {
 ["y"] = 2,
@@ -1468,28 +1473,28 @@ false,
 ["segments_amount"] = 25,
 ["overall_clear_pvp"] = true,
 ["deny_score_messages"] = false,
-["realtimedps_always_arena"] = false,
+["minimum_combat_time"] = 5,
 ["skin"] = "Minimalistic",
 ["override_spellids"] = true,
+["new_window_size"] = {
+["height"] = 158,
+["width"] = 310,
+},
+["realtimedps_always_arena"] = false,
 ["window_clamp"] = {
 -8,
 0,
 21,
 -14,
 },
-["overall_clear_logout"] = false,
-["font_sizes"] = {
-["menus"] = 10,
-},
 ["memory_threshold"] = 3,
-["minimum_combat_time"] = 5,
+["overall_clear_logout"] = false,
 ["segments_amount_to_save"] = 15,
 ["cloud_capture"] = true,
 ["damage_taken_everything"] = false,
 ["scroll_speed"] = 2,
-["new_window_size"] = {
-["height"] = 158,
-["width"] = 310,
+["font_sizes"] = {
+["menus"] = 10,
 },
 ["chat_tab_embed"] = {
 ["enabled"] = false,
@@ -1499,7 +1504,7 @@ false,
 ["single_window"] = false,
 },
 ["deadlog_events"] = 32,
-["trash_auto_remove"] = false,
+["total_abbreviation"] = 2,
 ["close_shields"] = false,
 ["class_coords"] = {
 ["HUNTER"] = {
@@ -1625,9 +1630,7 @@ false,
 },
 ["animation_speed_triggertravel"] = 5,
 ["disable_alldisplays_window"] = false,
-["hotcorner_topleft"] = {
-["hide"] = false,
-},
+["trash_auto_remove"] = false,
 ["segments_boss_wipes_keep_best_performance"] = true,
 ["class_colors"] = {
 ["HUNTER"] = {
@@ -1640,10 +1643,10 @@ false,
 0.61,
 0.43,
 },
-["SHAMAN"] = {
-0,
-0.44,
-0.87,
+["PALADIN"] = {
+0.96,
+0.55,
+0.73,
 },
 ["MAGE"] = {
 0.41,
@@ -1675,20 +1678,20 @@ false,
 0.12,
 0.23,
 },
-["PALADIN"] = {
+["ROGUE"] = {
+1,
 0.96,
-0.55,
-0.73,
+0.41,
 },
 ["ARENA_GREEN"] = {
 0.686,
 0.372,
 0.905,
 },
-["ROGUE"] = {
-1,
-0.96,
-0.41,
+["SHAMAN"] = {
+0,
+0.44,
+0.87,
 },
 ["UNKNOW"] = {
 0.2,
@@ -1747,7 +1750,9 @@ false,
 ["damage"] = "red",
 },
 ["clear_graphic"] = true,
-["total_abbreviation"] = 2,
+["hotcorner_topleft"] = {
+["hide"] = false,
+},
 ["segments_auto_erase"] = 1,
 ["options_group_edit"] = true,
 ["broadcaster_enabled"] = false,
@@ -1923,7 +1928,7 @@ false,
 ["boss_mods_timers"] = {
 ["encounter_timers_bw"] = {
 },
-["latest_boss_mods_access"] = 1797498237,
+["latest_boss_mods_access"] = 1797677576,
 ["encounter_timers_dbm"] = {
 },
 },
@@ -1936,12 +1941,12 @@ false,
 ["class_time_played"] = {
 [0] = {
 ["HUNTER"] = 138.9280000000144,
-["WARRIOR"] = 229957.223,
+["WARRIOR"] = 230233.479,
 ["WARLOCK"] = 646.390000000014,
-["PALADIN"] = 4597.108000000051,
+["PALADIN"] = 42327.931,
 ["MAGE"] = 25429.63099999992,
-["SHAMAN"] = 11393.86199999997,
-["ROGUE"] = 93448.83600000018,
+["SHAMAN"] = 33145.90599999986,
+["ROGUE"] = 93516.91700000019,
 },
 },
 ["mythic_plus"] = {
@@ -1966,8 +1971,14 @@ false,
 ["last_mythicrun_chart"] = {
 },
 },
-["slash_me_used"] = false,
-["latest_npcid_pool_access"] = 1797498237,
+["aura_tracker_frame"] = {
+["scaletable"] = {
+["scale"] = 1,
+},
+["position"] = {
+},
+},
+["latest_npcid_pool_access"] = 1797677576,
 ["debug_options_panel"] = {
 ["position"] = {
 },
@@ -1975,7 +1986,7 @@ false,
 ["scale"] = 1,
 },
 },
-["show_warning_id1"] = true,
+["spell_category_latest_save"] = 0,
 ["run_code"] = {
 ["on_groupchange"] = "\n-- this code runs when the player enter or leave a group",
 ["on_zonechanged"] = "\n-- when the player changes zone, this code will run",
@@ -1992,7 +2003,7 @@ false,
 },
 ["exit_errors"] = {
 },
-["auto_change_to_standard"] = true,
+["show_warning_id1"] = true,
 ["realm_sync"] = true,
 ["cleu_debug_panel"] = {
 ["scaletable"] = {
@@ -2001,12 +2012,21 @@ false,
 ["position"] = {
 },
 },
-["item_level_pool"] = {
+["data_wipes_exp"] = {
+["9"] = false,
+["14"] = false,
+["13"] = false,
+["12"] = false,
+["11"] = false,
+["10"] = false,
 },
+["slash_me_used"] = false,
+["auto_change_to_standard"] = true,
+["last_10days_cache_cleanup"] = 1797797333,
 ["tutorial"] = {
 ["unlock_button"] = 0,
-["main_help_button"] = 386,
-["logons"] = 386,
+["main_help_button"] = 406,
+["logons"] = 406,
 ["version_announce"] = 0,
 ["ctrl_click_close_tutorial"] = false,
 ["WINDOW_LOCK_UNLOCK1"] = true,
@@ -2019,15 +2039,6 @@ false,
 false,
 },
 ["bookmark_tutorial"] = false,
-},
-["spell_category_latest_save"] = 0,
-["last_10days_cache_cleanup"] = 1797797333,
-["aura_tracker_frame"] = {
-["scaletable"] = {
-["scale"] = 1,
-},
-["position"] = {
-},
 },
 ["breakdown_general"] = {
 ["font_size"] = 11,
@@ -2159,11 +2170,11 @@ false,
 ["deathlog_healingdone_min"] = 1,
 }
 __details_backup = {
-["_exit_error"] = {
-},
 ["_instance_backup"] = {
 },
 ["_general_logs"] = {
+},
+["_exit_error"] = {
 },
 }
 __details_debug = {

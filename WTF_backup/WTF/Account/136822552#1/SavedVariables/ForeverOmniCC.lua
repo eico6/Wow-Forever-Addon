@@ -8,6 +8,7 @@ ForeverOmniCCDB = {
 ["Baby - ?"] = "Default",
 ["Storm - ?"] = "Default",
 ["Badboy - ?"] = "Default",
+["Vestlands - ?"] = "Default",
 ["Eivind - ?"] = "Default",
 ["Micheel - ?"] = "Default",
 ["Aox - ?"] = "Default",
@@ -27,6 +28,16 @@ ForeverOmniCCDB = {
 ["opacity"] = 0.8,
 ["overlay"] = true,
 ["spells"] = {
+["SHAMAN"] = {
+["Earth Shock"] = {
+["screen"] = true,
+["glow"] = true,
+},
+["Flame Shock"] = {
+["screen"] = false,
+["glow"] = false,
+},
+},
 ["WARRIOR"] = {
 ["Taunt"] = {
 ["screen"] = false,
@@ -77,14 +88,22 @@ ForeverOmniCCDB = {
 ["glow"] = false,
 },
 },
-["SHAMAN"] = {
-["Earth Shock"] = {
-["screen"] = true,
-["glow"] = true,
-},
-},
 ["ROGUE"] = {
 ["Gouge"] = {
+["screen"] = false,
+["glow"] = false,
+},
+},
+["PALADIN"] = {
+["Holy Strike"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Hammer of Justice"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Judgement"] = {
 ["screen"] = false,
 ["glow"] = false,
 },
@@ -345,13 +364,13 @@ ForeverOmniCCDB = {
 ["finishMin"] = 10,
 ["swipeOpacity"] = 1,
 ["controlNumbers"] = true,
-["font"] = "default",
+["x"] = 0,
 ["bling"] = true,
 ["y"] = 0,
-["x"] = 0,
+["fit"] = true,
 ["colors"] = true,
 ["anchor"] = "CENTER",
-["fit"] = true,
+["font"] = "default",
 ["outline"] = "thin",
 ["enabled"] = true,
 ["finish"] = "shine",

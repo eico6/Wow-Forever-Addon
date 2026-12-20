@@ -29,9 +29,9 @@ Bagnon_Sets = {
 ["money"] = true,
 ["skin"] = "Bagnonium",
 ["itemScale"] = 1,
-["y"] = 219.5962982177734,
+["y"] = 222.0206146240234,
 ["bagBreak"] = 0,
-["x"] = -210.8098376939461,
+["x"] = -214.0418933580086,
 ["search"] = false,
 ["broker"] = false,
 ["reverseSlots"] = false,
@@ -99,20 +99,20 @@ Bagnon_Sets = {
 "miscellaneous",
 },
 },
-["point"] = "TOPRIGHT",
+["point"] = "BOTTOMRIGHT",
 ["bagToggle"] = false,
 ["money"] = false,
-["skin"] = "Bagnonium",
+["borderColor"] = {
+},
 ["alpha"] = 1,
 ["breaks"] = {
 },
-["y"] = -419.5704434817847,
-["x"] = -695.3835681626961,
+["y"] = 241.5303344726563,
+["x"] = -686.7396472642586,
 ["search"] = true,
-["borderColor"] = {
-},
-["options"] = false,
 ["broker"] = false,
+["options"] = false,
+["skin"] = "Bagnonium",
 ["activeRules"] = {
 },
 ["color"] = {
@@ -157,12 +157,12 @@ Bagnon_Sets = {
 },
 ["countItems"] = false,
 ["depositAccount"] = true,
-["locked"] = false,
+["slotBackground"] = 2,
 ["customRules"] = {
 },
-["slotBackground"] = 2,
-["glowAlpha"] = 0.1,
-["countPerFaction"] = true,
 ["display"] = {
 },
+["glowAlpha"] = 0.2,
+["countPerFaction"] = true,
+["locked"] = false,
 }

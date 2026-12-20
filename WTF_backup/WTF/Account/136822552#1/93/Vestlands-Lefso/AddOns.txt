@@ -28,7 +28,10 @@ OpenMap: enabled
 Questie: enabled
 QuestieDB: enabled
 QuestieTrace: enabled
-SimpleWarrior: enabled
+SimpleWarrior: disabled
 WeaponSwingTimer: enabled
 WhatsTraining: enabled
 WhatsTraining_RecipeSources: enabled
+Blizzard_ObjectiveTracker: enabled
+Blizzard_CompactRaidFrames: enabled
+ForeverAurasCompanion: enabled

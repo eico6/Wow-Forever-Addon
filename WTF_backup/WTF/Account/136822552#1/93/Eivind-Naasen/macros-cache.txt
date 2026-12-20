@@ -1,9 +1,3 @@
-VER 3 0100000000000006 " " "134400"
-#showtooltip Shield Bash
-/equipslot 16 item:6323
-/equipslot 17 item:6320
-/cast Shield Bash
-END
 VER 3 0100000000000005 " " "134400"
 #showtooltip Disarm
 /cast Defensive Stance
@@ -24,6 +18,12 @@ VER 3 0100000000000002 " " "134400"
 #showtooltip Revenge
 /startattack
 /cast Revenge
+END
+VER 3 0100000000000006 " " "134400"
+#showtooltip Shield Bash
+/equipslot 16 item:6323
+/equipslot 17 item:6320
+/cast Shield Bash
 END
 VER 3 0100000000000003 "swap" "135578"
 #showtooltip

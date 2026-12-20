@@ -1,0 +1,4 @@
+
+ChattyLittleNpcCharDB = {
+["activeProfile"] = "Default",
+}

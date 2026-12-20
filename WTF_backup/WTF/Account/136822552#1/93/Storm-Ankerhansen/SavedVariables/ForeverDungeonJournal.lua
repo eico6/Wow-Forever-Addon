@@ -1,43 +1,71 @@
 
 ForeverDungeonJournalCharacterDB = {
-["shownDungeons"] = {
-},
-["favouriteItems"] = {
-},
-["rpgQuests"] = {
-},
-["realLastCount"] = 0,
 ["trackedDungeons"] = {
-},
-["hearthSpot"] = {
-["y"] = 0.6884684562683105,
-["mapID"] = 1411,
-["name"] = "Valley of Trials",
-["x"] = 0.4329400062561035,
-["v"] = 2,
 },
 ["rpgOwner"] = {
 ["class"] = "SHAMAN",
 ["race"] = "Orc",
 ["faction"] = "Horde",
 },
-["arrowDone"] = {
-},
-["trackerSlots"] = {
-},
-["runTracker"] = {
+["rpgMaps"] = {
 },
 ["rpgKills"] = {
 },
+["runLog"] = {
+["nextID"] = 2,
+["runs"] = {
+{
+["deathTimes"] = {
+},
+["lastSeen"] = 1797598884,
+["endedAt"] = 1797598884,
+["itemValue"] = 496,
+["dungeon"] = "Ragefire Chasm",
+["kills"] = {
+{
+["m"] = "Earthborer",
+["t"] = 1797598844,
+["x"] = 109,
+},
+{
+["a"] = 1,
+["t"] = 1797598874,
+["m"] = "Earthborer",
+["x"] = 105,
+},
+},
+["created"] = 1797598844,
+["deaths"] = 0,
+["id"] = 1,
+["otherXP"] = 0,
+["needs"] = {
+},
+["closed"] = true,
+["seenN"] = 2,
+["firstKill"] = 1797598844,
+["exits"] = {
+{
+["why"] = "stepped",
+["t"] = 1797598884,
+},
+},
+["instanceName"] = "Ragefire Chasm",
+["map"] = 389,
+["party"] = {
+["Storm-Ankerhansen"] = "SHAMAN",
+},
+["firstTrash"] = 1797598844,
+},
+},
+},
 ["arrowChains"] = {
 },
-["hiddenDungeons"] = {
+["shownDungeons"] = {
 },
-["journalMode"] = "gamer",
-["runLog"] = {
-["nextID"] = 1,
-["runs"] = {
+["favouriteItems"] = {
 },
+["realLastCount"] = 0,
+["trackerSlots"] = {
 },
 ["lootFilter"] = {
 ["armorTypes"] = {
@@ -52,9 +80,45 @@ ForeverDungeonJournalCharacterDB = {
 ["matchAll"] = true,
 ["resists"] = {
 },
+["classOnly"] = false,
+["enabled"] = false,
 ["weaponTypes"] = {
 },
-["enabled"] = false,
-["classOnly"] = false,
+},
+["arrowDone"] = {
+},
+["flightPointsVersion"] = 2,
+["flightPoints"] = {
+["orgrimmar, durotar"] = true,
+["thunder bluff, mulgore"] = true,
+["crossroads, the barrens"] = true,
+["camp taurajo, the barrens"] = true,
+},
+["runTracker"] = {
+},
+["hearthSpot"] = {
+["y"] = 0.455189049243927,
+["mapID"] = 1414,
+["name"] = "Orgrimmar",
+["x"] = 0.5843759179115295,
+["v"] = 2,
+},
+["hiddenDungeons"] = {
+},
+["journalMode"] = "gamer",
+["rpgTrash"] = {
+["Ragefire Chasm"] = {
+["seen"] = {
+["Creature-0-28568-389-6215616-11320-9E1626D6C8"] = true,
+["Creature-0-41251-389-9464655-11320-A6E5AD9F8A"] = true,
+},
+["n"] = 2,
+},
+},
+["rpgQuests"] = {
+[5728] = true,
+[914] = true,
+[5761] = true,
+[962] = true,
 },
 }

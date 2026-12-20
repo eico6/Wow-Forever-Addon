@@ -1,0 +1,2 @@
+
+SimpleWarriorDB = nil

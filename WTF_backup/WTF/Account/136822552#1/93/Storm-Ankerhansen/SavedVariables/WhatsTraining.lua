@@ -10,21 +10,34 @@ WT_Crafting = {
 ["recipeSourcePins"] = {
 },
 ["selectedProfessions"] = {
-[171] = true,
+[129] = true,
 [182] = true,
+[185] = true,
+[171] = true,
 },
 ["selectedSources"] = {
 ["world_object"] = false,
 ["trainer"] = true,
 ["drop"] = false,
-["quest"] = true,
 ["crafted"] = false,
 ["vendor"] = true,
+["quest"] = true,
 },
-["collapsedSections"] = {
+["settings"] = {
+["showMerchantsFavorRecipes"] = false,
+["showOtherFactionRecipes"] = false,
+["showReputationRecipes"] = false,
 },
 ["expandedProfessions"] = {
 {
+[129] = false,
+[185] = false,
+[171] = true,
+},
+{
+},
+{
+[171] = true,
 },
 {
 },
@@ -34,15 +47,8 @@ WT_Crafting = {
 },
 {
 },
-{
 },
-{
-},
-},
-["settings"] = {
-["showOtherFactionRecipes"] = false,
-["showMerchantsFavorRecipes"] = false,
-["showReputationRecipes"] = false,
+["collapsedSections"] = {
 },
 }
 WT_Collapsed = nil

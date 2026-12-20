@@ -11,6 +11,20 @@ ForeverOmniCCDB = {
 ["opacity"] = 0.8,
 ["scale"] = 1,
 ["spells"] = {
+["PALADIN"] = {
+["Holy Strike"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Hammer of Justice"] = {
+["screen"] = false,
+["glow"] = false,
+},
+["Judgement"] = {
+["screen"] = false,
+["glow"] = false,
+},
+},
 ["WARRIOR"] = {
 ["Taunt"] = {
 ["screen"] = false,
@@ -68,6 +82,10 @@ ForeverOmniCCDB = {
 },
 },
 ["SHAMAN"] = {
+["Flame Shock"] = {
+["screen"] = false,
+["glow"] = false,
+},
 ["Earth Shock"] = {
 ["screen"] = true,
 ["glow"] = true,
@@ -332,13 +350,13 @@ ForeverOmniCCDB = {
 ["enabled"] = true,
 ["controlNumbers"] = true,
 ["outline"] = "thin",
-["x"] = 0,
-["y"] = 0,
 ["fit"] = true,
+["y"] = 0,
+["font"] = "default",
 ["colors"] = true,
 ["anchor"] = "CENTER",
 ["bling"] = true,
-["font"] = "default",
+["x"] = 0,
 ["swipeOpacity"] = 1,
 ["finish"] = "shine",
 },
@@ -388,6 +406,7 @@ ForeverOmniCCDB = {
 ["Baby - ?"] = "Default",
 ["Storm - ?"] = "Default",
 ["Badboy - ?"] = "Default",
+["Vestlands - ?"] = "Default",
 ["Eivind - ?"] = "Default",
 ["Robbery - ?"] = "Default",
 ["Aox - ?"] = "Default",

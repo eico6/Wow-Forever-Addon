@@ -1,0 +1,20 @@
+
+OpenMapCharDB = {
+["worldmap"] = {
+["cvars"] = {
+},
+["hearthstone"] = {
+["map"] = 1454,
+["x"] = 0.5417557954788208,
+["name"] = "Orgrimmar",
+["y"] = 0.6833752393722534,
+},
+["flightsKnown"] = {
+["Orgrimmar, Durotar"] = true,
+},
+["entered"] = {
+[389] = true,
+},
+["flightsKnownV"] = 2,
+},
+}
